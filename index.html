@@ -10,11 +10,11 @@
 <style>
 /* VOICE everyday: a player's guide, punchy but clear
    IDEA a crew's run sheet for the last night of jobs in Vice City at sunset
-   PICTURE the chapter as a true-scale timeline, one bar per mission, point of no return marked
+   PICTURE the chapter as a true-scale timeline; in each card, the gameplay itself, cued line by line
    COLOUR sunset coral field, sea teal support, sun yellow accent, white or deep plum-ink ground
    TYPE Barlow Condensed 800 display + Barlow text
-   LAYOUT coral band with title, stats and run sheet; then one self-contained card per mission: facts strip, watch links, three short lists */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150e1b);--ink:light-dark(#1d1326,#f6edf1);--soft:light-dark(#5b4d63,#c4b3c4);--rule:light-dark(#eadde3,#33263b);--panel:light-dark(#ffffff,#1f1527);--tint:light-dark(#fff3ee,#211726);--card:light-dark(#fffaf7,#1b1222);--coral:light-dark(#ff4d6d,#ff5f7c);--sea:light-dark(#08888d,#2cc4c4);--sun:light-dark(#f2a100,#ffc23d);--hot:light-dark(#d81f4a,#ff6f8b);--hero1:light-dark(#ff5a72,#7d1c3c);--hero2:light-dark(#ff9a4d,#9c3d22);--heroInk:light-dark(#1d1326,#fff3f5);--yt:light-dark(#1d1326,#f6edf1);--ytInk:light-dark(#ffffff,#1d1326)}
+   LAYOUT coral band with title, stats and run sheet; then one card per mission: facts strip, then video beside tappable step lists */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150e1b);--ink:light-dark(#1d1326,#f6edf1);--soft:light-dark(#5b4d63,#c4b3c4);--rule:light-dark(#eadde3,#33263b);--panel:light-dark(#ffffff,#1f1527);--tint:light-dark(#fff3ee,#211726);--card:light-dark(#fffaf7,#1b1222);--coral:light-dark(#ff4d6d,#ff5f7c);--sea:light-dark(#08888d,#2cc4c4);--sun:light-dark(#f2a100,#ffc23d);--hot:light-dark(#d81f4a,#ff6f8b);--hero1:light-dark(#ff5a72,#7d1c3c);--hero2:light-dark(#ff9a4d,#9c3d22);--heroInk:light-dark(#1d1326,#fff3f5)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -67,7 +67,7 @@ a{color:inherit}
     <div class="top">
       <div>
         <h1>GTA 6 Chapter 5: the final missions</h1>
-        <p class="lede">The last chapter, <em>Top of the World, Ma</em>, runs seven story missions from Bird in the Hand to The End of the Road. Each card below shows what the job is, where it bites, how long it takes, and a gameplay video and screenshots so you can see it first.</p>
+        <p class="lede">The last chapter, <em>Top of the World, Ma</em>, runs seven story missions from Bird in the Hand to The End of the Road. Each card shows what the job is, where it bites and how long it takes, with the gameplay playing right beside every step.</p>
       </div>
       <div class="stats">
         <div class="stat"><b>7</b><span>story missions, plus a short meeting with Abe</span></div>
@@ -104,7 +104,6 @@ a{color:inherit}
 .how{display:flex;flex-wrap:wrap;gap:8px 24px;color:var(--soft);font-size:15px;margin:0 0 8px}
 .how b{color:var(--ink)}
 .m{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:clamp(18px,3vw,30px);margin-top:22px}
-.mh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:start}
 .num{font:800 15px/1 "Barlow Condensed",sans-serif;color:var(--soft);margin:0 0 6px}
 .m h2{font-size:clamp(30px,4vw,42px)}
 .sum{font-size:18px;font-weight:600;margin:8px 0 2px;max-width:62ch}
@@ -116,21 +115,32 @@ a{color:inherit}
 .facts dd{margin:2px 0 0;font-weight:700;font-size:16px;line-height:1.3}
 .facts dd .big{font:800 24px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
 .chip{display:inline-block;font-size:14px;font-weight:700;padding:2px 10px;border-radius:999px;color:#1d1326}
-.media{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:16px 0 0}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none}
-.btn svg{width:16px;height:16px;flex:none}
-.watch{background:var(--yt);color:var(--ytInk)}
-.shots{background:var(--panel);border:1.5px solid var(--ink)}
-.btn:hover{filter:brightness(1.12)}
-.btn:focus-visible,.clip:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
-.jl{font-size:14px;color:var(--soft);margin-left:4px}
-.clip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 12px;border-radius:10px;background:var(--tint);font-size:14px;font-weight:600;text-decoration:none}
-.clip time{font-variant-numeric:tabular-nums;color:var(--soft);font-weight:400}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 28px;margin-top:20px;padding-top:18px;border-top:1px solid var(--rule)}
-.three h3{font-size:20px;margin-bottom:6px}
-.three ol,.three ul{margin:0;padding-left:1.25em}
-.three li{margin:3px 0}
-.three li b{font-weight:700}
+.play{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px 30px;margin-top:20px;padding-top:20px;border-top:1px solid var(--rule)}
+.player{position:sticky;top:78px;align-self:start}
+.player iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;font-size:14px;color:var(--soft);margin:8px 0 0}
+.cap b{color:var(--ink);font-weight:600}
+.cap a{font-weight:600;color:var(--ink)}
+.lists h3{font-size:20px;margin:16px 0 6px}
+.lists h3:first-child{margin-top:0}
+.lists ol,.lists ul{list-style:none;margin:0;padding:0;counter-reset:s}
+.lists li{border-top:1px solid var(--rule)}
+.lists li:first-child{border-top:0}
+.lists ol>li{counter-increment:s}
+.t,.nt{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:7px 10px;border:0;background:none;color:inherit;font:inherit;text-align:left;border-radius:10px}
+.t{cursor:pointer}
+.t:hover{background:var(--tint)}
+.t:focus-visible{outline:2px solid var(--sea);outline-offset:1px}
+.t[aria-pressed=true]{background:color-mix(in srgb,var(--coral) 18%,transparent)}
+.lists ol .t::before,.lists ol .nt::before{content:counter(s);flex:none;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;display:grid;place-items:center}
+.lists ul .t::before,.lists ul .nt::before{content:"";flex:none;width:8px;height:8px;margin:0 7px;border-radius:50%;background:var(--soft)}
+.t span,.nt span{flex:1}
+.t b{font-weight:700}
+.t time{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;padding:4px 10px;border-radius:999px;background:var(--ink);color:var(--bg);white-space:nowrap}
+.t time::before{content:"";width:0;height:0;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.links{display:flex;flex-wrap:wrap;gap:8px 10px;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--panel);border:1.5px solid var(--ink)}
+.btn:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
 .spoil{margin-top:18px;border:1px solid var(--rule);border-radius:12px;background:var(--tint)}
 .spoil summary{cursor:pointer;font-weight:700;padding:12px 16px;min-height:44px}
 .spoil summary:focus-visible{outline:2px solid var(--sea);outline-offset:2px;border-radius:12px}
@@ -139,121 +149,109 @@ a{color:inherit}
 .gate{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;background:var(--hot);color:#fff;border-radius:14px;padding:16px clamp(16px,3vw,28px);margin:22px 0 0}
 .gate b{font:800 26px/1 "Barlow Condensed",sans-serif}
 .gate span{max-width:70ch}
-@media(max-width:900px){.three{grid-template-columns:repeat(2,minmax(0,1fr))}.three section:first-child{grid-column:1/-1}}
-@media(max-width:640px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--rule)}.three{grid-template-columns:minmax(0,1fr)}.jl{flex-basis:100%;margin:4px 0 0}.btn{padding:8px 13px;font-size:14px;gap:6px}}
+@media(max-width:900px){.play{grid-template-columns:minmax(0,1fr)}.player{top:0;z-index:4;background:var(--card);padding-bottom:8px}}
+@media(max-width:640px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--rule)}.t,.nt{padding:7px 4px;gap:10px}}
 </style>
 <main class="band" style="padding-top:22px">
 <div class="wrap">
-<p class="how"><span><b>Watch:</b> full no-commentary playthrough on YouTube.</span><span><b>Screenshots:</b> an in-game shot of each step, on PowerPyx.</span><span><b>Jump to:</b> a video cued to a key moment.</span></p>
-<p class="how">Choice outcomes and endings are folded away; open them only if you want spoilers. VC Baby and Doggie Bag can be played in either order.</p>
+<p class="how"><span><b>Tap any step with a time</b> to play that exact moment in the card's video.</span><span><b>Screenshots:</b> PowerPyx's picture-by-picture walkthrough.</span></p>
+<p class="how">Gameplay: ZaFrostPet's full Chapter 5 walkthrough on YouTube. Choice outcomes and endings are folded away; VC Baby and Doggie Bag can be played in either order.</p>
 
 <article class="m" id="m-bird">
-  <div class="mh"><div>
-    <p class="num">Mission 1 of 7</p>
-    <h2>Bird in the Hand</h2>
-    <p class="sum">Steal a military helicopter from a coast guard air base for Giorgio.</p>
-    <p class="start">Starts on its own after Chapter 4 ends, in Giorgio's penthouse at Tequesta Retreat.</p>
-  </div></div>
+  <p class="num">Mission 1 of 7</p>
+  <h2>Bird in the Hand</h2>
+  <p class="sum">Steal a military helicopter from a coast guard air base for Giorgio.</p>
+  <p class="start">Starts on its own after Chapter 4 ends, in Giorgio's penthouse at Tequesta Retreat.</p>
   <dl class="facts">
     <div><dt>Time</dt><dd><span class="big">26–29 min</span></dd></div>
     <div><dt>Difficulty</dt><dd><span class="chip d-Medium">Medium</span></dd></div>
     <div><dt>You play</dt><dd>Lucia and Jason</dd></div>
     <div><dt>Reward</dt><dd>None</dd></div>
   </dl>
-  <div class="media">
-    <a class="btn watch" href="https://www.youtube.com/watch?v=C5Evkc3cIrQ"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Watch the mission</a>
-    <a class="btn shots" href="https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/">Screenshots</a>
-    <span class="jl">Jump to:</span>
-    <a class="clip" href="https://www.youtube.com/watch?v=_53Kqb2uUf4&amp;t=362s">Scouting the base <time>6:02</time></a>
-    <a class="clip" href="https://www.youtube.com/watch?v=_53Kqb2uUf4&amp;t=769s">Boarding the boat <time>12:49</time></a>
-  </div>
-  <div class="three">
-    <section><h3>What you do</h3><ol>
-      <li><b>Lucia</b> scouts the base from the air.</li>
-      <li><b>Jason</b> skydives onto a boat, then sneaks in through the sewer.</li>
-      <li>Reach the hangar roof hatch without being seen.</li>
-      <li>Open the hangar, fight off soldiers, take the chopper.</li>
-      <li>Shoot down chasing choppers and two jets.</li>
-    </ol></section>
-    <section><h3>Watch out for</h3><ul>
-      <li>Getting spotted on the way in costs the Professional bonus.</li>
-      <li>Jets: fire only once the lock square turns red.</li>
-      <li>The chopper takes fire as it backs out.</li>
-    </ul></section>
-    <section><h3>Tips</h3><ul>
-      <li>Whistle to lure guards away.</li>
-      <li>Use night vision in the sewer and base.</li>
-      <li>Let passing trucks go by before crossing.</li>
-    </ul></section>
+  <div class="play">
+    <div class="player"><iframe loading="lazy" title="Bird in the Hand gameplay" src="https://www.youtube-nocookie.com/embed/hC5NiYXnrxw?start=0&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-start="0"></iframe>
+      <p class="cap"><span>Now showing: <b>mission start</b></span><a href="https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/">Screenshots</a></p></div>
+    <div class="lists">
+      <h3>What you do</h3><ol>
+        <li><button class="t" data-t="362"><span><b>Lucia</b> scouts the base from the air.</span><time>6:02</time></button></li>
+        <li><button class="t" data-t="769"><span><b>Jason</b> skydives onto a boat, then sneaks in through the sewer.</span><time>12:49</time></button></li>
+        <li><button class="t" data-t="1258"><span>Reach the hangar roof hatch without being seen.</span><time>20:58</time></button></li>
+        <li><button class="t" data-t="1357"><span>Open the hangar, fight off soldiers, take the chopper.</span><time>22:37</time></button></li>
+        <li><button class="t" data-t="1448"><span>Shoot down chasing choppers and two jets.</span><time>24:08</time></button></li>
+      </ol>
+      <h3>Watch out for</h3><ul>
+        <li><button class="t" data-t="1047"><span>Getting spotted on the way in costs the Professional bonus.</span><time>17:27</time></button></li>
+        <li><button class="t" data-t="1448"><span>Jets: fire only once the lock square turns red.</span><time>24:08</time></button></li>
+        <li><button class="t" data-t="1357"><span>The chopper takes fire as it backs out.</span><time>22:37</time></button></li>
+      </ul>
+      <h3>Tips</h3><ul>
+        <li><button class="t" data-t="1047"><span>Whistle to lure guards away.</span><time>17:27</time></button></li>
+        <li><button class="t" data-t="923"><span>Use night vision in the sewer and base.</span><time>15:23</time></button></li>
+        <li><button class="t" data-t="1047"><span>Let passing trucks go by before crossing.</span><time>17:27</time></button></li>
+      </ul>
+    </div>
   </div>
 </article>
 
 <article class="m" id="m-liberties">
-  <div class="mh"><div>
-    <p class="num">Mission 2 of 7</p>
-    <h2>Taking Liberties</h2>
-    <p class="sum">A short story scene: find Giorgio and hear the next plan.</p>
-    <p class="start">Starts on its own after Bird in the Hand, back in the penthouse.</p>
-  </div></div>
+  <p class="num">Mission 2 of 7</p>
+  <h2>Taking Liberties</h2>
+  <p class="sum">A short story scene: find Giorgio and hear the next plan.</p>
+  <p class="start">Starts on its own after Bird in the Hand, back in the penthouse.</p>
   <dl class="facts">
     <div><dt>Time</dt><dd><span class="big">~7 min</span></dd></div>
     <div><dt>Difficulty</dt><dd><span class="chip d-Easy">Easy</span></dd></div>
     <div><dt>You play</dt><dd>Jason or Lucia</dd></div>
     <div><dt>Reward</dt><dd>None</dd></div>
   </dl>
-  <div class="media">
-    <a class="btn watch" href="https://www.youtube.com/watch?v=wT6N0BhY-Rs"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Watch the mission</a>
-    <a class="btn shots" href="https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/">Screenshots</a>
-  </div>
-  <div class="three">
-    <section><h3>What you do</h3><ol>
-      <li>Go to the marked room next to the gym.</li>
-      <li>Talk to Giorgio in the spa.</li>
-      <li>Follow him to his office for the cutscene.</li>
-    </ol></section>
-    <section><h3>Watch out for</h3><ul>
-      <li>Nothing: no combat, no choices, nothing to fail.</li>
-    </ul></section>
-    <section><h3>Tips</h3><ul>
-      <li>It unlocks Vinny's and Mattia's jobs next.</li>
-    </ul></section>
+  <div class="play">
+    <div class="player"><iframe loading="lazy" title="Taking Liberties gameplay" src="https://www.youtube-nocookie.com/embed/hC5NiYXnrxw?start=1629&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-start="1629"></iframe>
+      <p class="cap"><span>Now showing: <b>mission start</b></span><a href="https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/">Screenshots</a></p></div>
+    <div class="lists">
+      <h3>What you do</h3><ol>
+        <li><button class="t" data-t="1629"><span>Go to the marked room next to the gym and talk to Giorgio in the spa.</span><time>27:09</time></button></li>
+        <li><div class="nt"><span>Follow him to his office for the cutscene.</span></div></li>
+      </ol>
+      <h3>Watch out for</h3><ul>
+        <li><div class="nt"><span>Nothing: no combat, no choices, nothing to fail.</span></div></li>
+      </ul>
+      <h3>Tips</h3><ul>
+        <li><div class="nt"><span>It unlocks Vinny's and Mattia's jobs next.</span></div></li>
+      </ul>
+    </div>
   </div>
 </article>
 
 <article class="m" id="m-vcbaby">
-  <div class="mh"><div>
-    <p class="num">Mission 3 of 7</p>
-    <h2>VC Baby</h2>
-    <p class="sum">Kat is in labour. Get Mattia to the hospital in time, or refuse.</p>
-    <p class="start">Mattia calls you over at the penthouse (map card: Talk to Mattia).</p>
-  </div></div>
+  <p class="num">Mission 3 of 7</p>
+  <h2>VC Baby</h2>
+  <p class="sum">Kat is in labour. Get Mattia to the hospital in time, or refuse.</p>
+  <p class="start">Mattia calls you over at the penthouse (map card: Talk to Mattia).</p>
   <dl class="facts">
     <div><dt>Time</dt><dd><span class="big">8–15 min</span> est.</dd></div>
     <div><dt>Difficulty</dt><dd><span class="chip d-Easy">Easy</span></dd></div>
     <div><dt>You play</dt><dd>Jason and Lucia</dd></div>
     <div><dt>Reward</dt><dd>Top bonus for making the birth</dd></div>
   </dl>
-  <div class="media">
-    <a class="btn watch" href="https://www.youtube.com/watch?v=U4yn53msz1s"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Watch the mission</a>
-    <a class="btn shots" href="https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/">Screenshots</a>
-    <span class="jl">Short clip:</span>
-    <a class="clip" href="https://www.youtube.com/shorts/zGxwTCLuTkQ">The choice, both ways <time>spoilers</time></a>
-  </div>
-  <div class="three">
-    <section><h3>What you do</h3><ol>
-      <li>Choose to help or refuse; refusing ends it fast.</li>
-      <li>Wait for Lucia to distract Dardan, then grab his key fob from the couch.</li>
-      <li>Pick any car in Giorgio's garage.</li>
-      <li>Drive to the hospital in under 4 minutes.</li>
-    </ol></section>
-    <section><h3>Watch out for</h3><ul>
-      <li>The window to grab the fob is short.</li>
-      <li>The drive is timed, and police are still looking for Jason.</li>
-    </ul></section>
-    <section><h3>Tips</h3><ul>
-      <li>Save before you answer Mattia.</li>
-      <li>Take a car you handle well; crashing is the real risk.</li>
-    </ul></section>
+  <div class="play">
+    <div class="player"><iframe loading="lazy" title="VC Baby gameplay" src="https://www.youtube-nocookie.com/embed/hC5NiYXnrxw?start=2631&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-start="2631"></iframe>
+      <p class="cap"><span>Now showing: <b>mission start</b></span><a href="https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/">Screenshots</a></p></div>
+    <div class="lists">
+      <h3>What you do</h3><ol>
+        <li><button class="t" data-t="2718"><span>Choose to help or refuse; refusing ends it fast.</span><time>45:18</time></button></li>
+        <li><button class="t" data-t="2777"><span>Wait for Lucia to distract Dardan, then grab his key fob from the couch.</span><time>46:17</time></button></li>
+        <li><button class="t" data-t="2870"><span>Pick any car in Giorgio's garage.</span><time>47:50</time></button></li>
+        <li><button class="t" data-t="2922"><span>Drive to the hospital in under 4 minutes.</span><time>48:42</time></button></li>
+      </ol>
+      <h3>Watch out for</h3><ul>
+        <li><button class="t" data-t="2833"><span>The window to grab the fob is short.</span><time>47:13</time></button></li>
+        <li><button class="t" data-t="2922"><span>The drive is timed, and police are still looking for Jason.</span><time>48:42</time></button></li>
+      </ul>
+      <h3>Tips</h3><ul>
+        <li><div class="nt"><span>Save before you answer Mattia.</span></div></li>
+        <li><button class="t" data-t="2870"><span>Take a car you handle well; crashing is the real risk.</span><time>47:50</time></button></li>
+      </ul>
+    </div>
   </div>
   <details class="spoil"><summary>Spoiler: what the choice changes</summary><div>
     <p>Both answers lead on to Operation Savage Glory. Helping ends with a handshake between Mattia and Jason (GTABase); refusing means someone else drives him and there's no reconciliation. PowerPyx says the choice changes a scene in the credits.</p>
@@ -261,157 +259,139 @@ a{color:inherit}
 </article>
 
 <article class="m" id="m-doggie">
-  <div class="mh"><div>
-    <p class="num">Mission 4 of 7</p>
-    <h2>Doggie Bag</h2>
-    <p class="sum">Sneak onto a cruise ship and steal Rocco, the Coast Guard's top sniffer dog.</p>
-    <p class="start">Talk to Vinny on the penthouse pool balcony.</p>
-  </div></div>
+  <p class="num">Mission 4 of 7</p>
+  <h2>Doggie Bag</h2>
+  <p class="sum">Sneak onto a cruise ship and steal Rocco, the Coast Guard's top sniffer dog.</p>
+  <p class="start">Talk to Vinny on the penthouse pool balcony.</p>
   <dl class="facts">
     <div><dt>Time</dt><dd><span class="big">11–12 min</span></dd></div>
     <div><dt>Difficulty</dt><dd><span class="chip d-Medium">Medium</span></dd></div>
     <div><dt>You play</dt><dd>Lucia</dd></div>
     <div><dt>Reward</dt><dd>None</dd></div>
   </dl>
-  <div class="media">
-    <a class="btn watch" href="https://www.youtube.com/watch?v=4kyWKTmDxwk"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Watch the mission</a>
-    <a class="btn shots" href="https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/">Screenshots</a>
-    <span class="jl">Short clip:</span>
-    <a class="clip" href="https://www.youtube.com/watch?v=VLOYRxanxRs">Where Rocco is <time>quick guide</time></a>
-  </div>
-  <div class="three">
-    <section><h3>What you do</h3><ol>
-      <li>Board the ship and ride up to the top deck.</li>
-      <li>Find Rocco by the pool.</li>
-      <li>Feed him the drugged biscuit and pick him up.</li>
-      <li>Carry him to the helicopter at the ship's southeast end.</li>
-    </ol></section>
-    <section><h3>Watch out for</h3><ul>
-      <li>Guards on the boarding bridge and around the pool.</li>
-      <li>Police flood the decks once you have the dog.</li>
-    </ul></section>
-    <section><h3>Tips</h3><ul>
-      <li>Lucia's silenced pistol is non-lethal; a headshot knocks a guard out.</li>
-      <li>The Snap Gun opens the blue door quietly.</li>
-      <li>Rocco won't eat? Let him come to you first.</li>
-    </ul></section>
+  <div class="play">
+    <div class="player"><iframe loading="lazy" title="Doggie Bag gameplay" src="https://www.youtube-nocookie.com/embed/hC5NiYXnrxw?start=2039&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-start="2039"></iframe>
+      <p class="cap"><span>Now showing: <b>mission start</b></span><a href="https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/">Screenshots</a></p></div>
+    <div class="lists">
+      <h3>What you do</h3><ol>
+        <li><button class="t" data-t="2171"><span>Board the ship and ride up to the top deck.</span><time>36:11</time></button></li>
+        <li><button class="t" data-t="2287"><span>Find Rocco by the pool.</span><time>38:07</time></button></li>
+        <li><button class="t" data-t="2353"><span>Feed him the drugged biscuit and pick him up.</span><time>39:13</time></button></li>
+        <li><button class="t" data-t="2474"><span>Carry him to the helicopter at the ship's southeast end.</span><time>41:14</time></button></li>
+      </ol>
+      <h3>Watch out for</h3><ul>
+        <li><button class="t" data-t="2171"><span>Guards on the boarding bridge and around the pool.</span><time>36:11</time></button></li>
+        <li><button class="t" data-t="2474"><span>Police flood the decks once you have the dog.</span><time>41:14</time></button></li>
+      </ul>
+      <h3>Tips</h3><ul>
+        <li><button class="t" data-t="2171"><span>Lucia's silenced pistol is non-lethal; a headshot knocks a guard out.</span><time>36:11</time></button></li>
+        <li><button class="t" data-t="2171"><span>The Snap Gun opens the blue door quietly.</span><time>36:11</time></button></li>
+        <li><button class="t" data-t="2353"><span>Rocco won't eat? Let him come to you first.</span><time>39:13</time></button></li>
+      </ul>
+    </div>
   </div>
 </article>
 
 <article class="m" id="m-savage">
-  <div class="mh"><div>
-    <p class="num">Mission 5 of 7</p>
-    <h2>Operation Savage Glory</h2>
-    <p class="sum">The big heist: sink a cargo ship, sabotage a bridge and airlift Giorgio's cocaine out of the Coast Guard base.</p>
-    <p class="start">Talk to Vinny upstairs in the penthouse once Doggie Bag and VC Baby are done. Afterwards free roam returns and, per Beebom, Pegassi Residences becomes yours.</p>
-  </div></div>
+  <p class="num">Mission 5 of 7</p>
+  <h2>Operation Savage Glory</h2>
+  <p class="sum">The big heist: sink a cargo ship, sabotage a bridge and airlift Giorgio's cocaine out of the Coast Guard base.</p>
+  <p class="start">Talk to Vinny upstairs in the penthouse once Doggie Bag and VC Baby are done. Afterwards free roam returns and, per Beebom, Pegassi Residences becomes yours.</p>
   <dl class="facts">
     <div><dt>Time</dt><dd><span class="big">~50 min</span> longest</dd></div>
     <div><dt>Difficulty</dt><dd><span class="chip d-Hard">Hard</span></dd></div>
     <div><dt>You play</dt><dd>Lucia and Jason</dd></div>
     <div><dt>Reward</dt><dd>$50,000 and the Snow Storm trophy</dd></div>
   </dl>
-  <div class="media">
-    <a class="btn watch" href="https://www.youtube.com/watch?v=RzO3htiCGu4"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Watch the mission</a>
-    <a class="btn shots" href="https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/">Screenshots</a>
-    <span class="jl">Jump to:</span>
-    <a class="clip" href="https://www.youtube.com/watch?v=rBDCubxlYTM&amp;t=300s">Bridge charges <time>5:00</time></a>
-    <a class="clip" href="https://www.youtube.com/watch?v=rBDCubxlYTM&amp;t=456s">Sniping the ship <time>7:36</time></a>
-    <a class="clip" href="https://www.youtube.com/watch?v=rBDCubxlYTM&amp;t=646s">Following Rocco <time>10:46</time></a>
-  </div>
-  <div class="three">
-    <section><h3>What you do</h3><ol>
-      <li><b>Lucia</b> plants charges on the bridge pillars.</li>
-      <li><b>Jason</b> snipes the ship's deck, follows Rocco, rigs three containers and blows the ship.</li>
-      <li><b>Lucia</b> raises the bridge, dives in with Vinny and sneaks through the Coast Guard offices.</li>
-      <li>Cover the team from the air and winch out the cargo.</li>
-      <li><b>Lucia</b> rides the cargo net out, shooting.</li>
-    </ol></section>
-    <section><h3>Watch out for</h3><ul>
-      <li>Clear every enemy on deck before landing on the ship.</li>
-      <li>Kill the rooftop RPG soldier before he fires.</li>
-      <li>On the net, move right when Kevin warns of a tower or train.</li>
-    </ul></section>
-    <section><h3>Tips</h3><ul>
-      <li>Save first; it can't be restarted from the menu.</li>
-      <li>Kevin marks targets with the searchlight. Listen to him.</li>
-    </ul></section>
+  <div class="play">
+    <div class="player"><iframe loading="lazy" title="Operation Savage Glory gameplay" src="https://www.youtube-nocookie.com/embed/hC5NiYXnrxw?start=3260&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-start="3260"></iframe>
+      <p class="cap"><span>Now showing: <b>mission start</b></span><a href="https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/">Screenshots</a></p></div>
+    <div class="lists">
+      <h3>What you do</h3><ol>
+        <li><button class="t" data-t="3560"><span><b>Lucia</b> plants charges on the bridge pillars.</span><time>59:20</time></button></li>
+        <li><button class="t" data-t="3715"><span><b>Jason</b> snipes the ship's deck, follows Rocco, rigs three containers and blows the ship.</span><time>1:01:55</time></button></li>
+        <li><button class="t" data-t="4390"><span><b>Lucia</b> raises the bridge, dives in with Vinny and sneaks through the Coast Guard offices.</span><time>1:13:10</time></button></li>
+        <li><button class="t" data-t="5049"><span>Cover the team from the air and winch out the cargo.</span><time>1:24:09</time></button></li>
+        <li><button class="t" data-t="5388"><span><b>Lucia</b> rides the cargo net out, shooting.</span><time>1:29:48</time></button></li>
+      </ol>
+      <h3>Watch out for</h3><ul>
+        <li><button class="t" data-t="3715"><span>Clear every enemy on deck before landing on the ship.</span><time>1:01:55</time></button></li>
+        <li><button class="t" data-t="5049"><span>Kill the rooftop RPG soldier before he fires.</span><time>1:24:09</time></button></li>
+        <li><button class="t" data-t="5388"><span>On the net, move right when Kevin warns of a tower or train.</span><time>1:29:48</time></button></li>
+      </ul>
+      <h3>Tips</h3><ul>
+        <li><div class="nt"><span>Save first; it can't be restarted from the menu.</span></div></li>
+        <li><button class="t" data-t="5049"><span>Kevin marks targets with the searchlight. Listen to him.</span><time>1:24:09</time></button></li>
+      </ul>
+    </div>
   </div>
 </article>
 
 <article class="m inter" id="m-abe">
-  <div class="mh"><div>
-    <p class="num">Between missions 5 and 6</p>
-    <h2>Honest Abe and the fee</h2>
-    <p class="sum">A no-combat meeting at Abe's office, then pay his fee before the finale.</p>
-    <p class="start">Starts when you leave the penthouse after Savage Glory.</p>
-  </div></div>
+  <p class="num">Between missions 5 and 6</p>
+  <h2>Honest Abe and the fee</h2>
+  <p class="sum">A no-combat meeting at Abe's office, then pay his fee before the finale.</p>
+  <p class="start">Starts when you leave the penthouse after Savage Glory.</p>
   <dl class="facts">
     <div><dt>Time</dt><dd><span class="big">5–10 min</span> est.</dd></div>
     <div><dt>Difficulty</dt><dd><span class="chip d-Easy">Easy</span></dd></div>
     <div><dt>You play</dt><dd>Jason and Lucia</dd></div>
     <div><dt>Costs</dt><dd>$150,000 via BuckMe</dd></div>
   </dl>
-  <div class="media">
-    <a class="btn watch" href="https://www.youtube.com/watch?v=06vJ_ZIeWI0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Watch the meeting</a>
-    <a class="btn shots" href="https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/">Screenshots</a>
-  </div>
-  <div class="three">
-    <section><h3>What you do</h3><ol>
-      <li>Drive to Abe's office in Downtown Vice City.</li>
-      <li>Send Abe $150,000 through BuckMe.</li>
-      <li>Move spare cash into Family Savings.</li>
-    </ol></section>
-    <section><h3>Watch out for</h3><ul>
-      <li>Cash you carry is lost when the finale starts.</li>
-      <li>Money in Family Savings can't be taken back out.</li>
-    </ul></section>
-    <section><h3>Tips</h3><ul>
-      <li>Free roam is open again: finish side content now.</li>
-    </ul></section>
+  <div class="play">
+    <div class="player"><iframe loading="lazy" title="Honest Abe gameplay" src="https://www.youtube-nocookie.com/embed/hC5NiYXnrxw?start=6198&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-start="6198"></iframe>
+      <p class="cap"><span>Now showing: <b>meeting start</b></span><a href="https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/">Screenshots</a></p></div>
+    <div class="lists">
+      <h3>What you do</h3><ol>
+        <li><button class="t" data-t="6198"><span>Drive to Abe's office in Downtown Vice City.</span><time>1:43:18</time></button></li>
+        <li><button class="t" data-t="6432"><span>Send Abe $150,000 through BuckMe.</span><time>1:47:12</time></button></li>
+        <li><div class="nt"><span>Move spare cash into Family Savings.</span></div></li>
+      </ol>
+      <h3>Watch out for</h3><ul>
+        <li><button class="t" data-t="6198"><span>Cash you carry is lost when the finale starts.</span><time>1:43:18</time></button></li>
+        <li><div class="nt"><span>Money in Family Savings can't be taken back out.</span></div></li>
+      </ul>
+      <h3>Tips</h3><ul>
+        <li><div class="nt"><span>Free roam is open again: finish side content now.</span></div></li>
+      </ul>
+    </div>
   </div>
 </article>
 
 <div class="gate" role="note"><b>Point of no return</b><span>Accepting Protective Custody plays both finale missions back to back with no saving in between. Choose Postpone to keep exploring; the marker stays on the map.</span></div>
 
 <article class="m" id="m-custody">
-  <div class="mh"><div>
-    <p class="num">Mission 6 of 7</p>
-    <h2>Protective Custody</h2>
-    <p class="sum">The finale begins. A cash drop turns into an ambush; break out, regroup and beat Méndez's task force.</p>
-    <p class="start">Accept at Abe's office, Downtown.</p>
-  </div></div>
+  <p class="num">Mission 6 of 7</p>
+  <h2>Protective Custody</h2>
+  <p class="sum">The finale begins. A cash drop turns into an ambush; break out, regroup and beat Méndez's task force.</p>
+  <p class="start">Accept at Abe's office, Downtown.</p>
   <dl class="facts">
     <div><dt>Time</dt><dd><span class="big">40–50 min</span></dd></div>
     <div><dt>Difficulty</dt><dd><span class="chip d-Hard">Hard</span></dd></div>
     <div><dt>You play</dt><dd>Lucia and Jason</dd></div>
     <div><dt>Reward</dt><dd>None</dd></div>
   </dl>
-  <div class="media">
-    <a class="btn watch" href="https://www.youtube.com/watch?v=hZIcLpaDBCM"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Watch the mission</a>
-    <a class="btn shots" href="https://www.powerpyx.com/gta-6-protective-custody-walkthrough/">Screenshots</a>
-    <span class="jl">Jump to:</span>
-    <a class="clip" href="https://www.youtube.com/watch?v=XaroSIGgHcY&amp;t=597s">The 8-ball <time>9:57</time></a>
-    <a class="clip" href="https://www.youtube.com/watch?v=XaroSIGgHcY&amp;t=631s">The drop <time>10:31</time></a>
-    <a class="clip" href="https://www.youtube.com/watch?v=XaroSIGgHcY&amp;t=1350s">Escaping the ambush <time>22:30</time></a>
-  </div>
-  <div class="three">
-    <section><h3>What you do</h3><ol>
-      <li><b>Lucia</b> sinks the 8-ball with three bank shots.</li>
-      <li><b>Jason</b> makes the drop on the Panos Plaza bench.</li>
-      <li>Ambush: <b>Lucia</b> escapes the police transport; <b>Jason</b> breaks out of the precinct with Fitzroy.</li>
-      <li>Hold the armory and warehouse door, then regroup at the warehouse.</li>
-      <li>Take down Méndez's task force.</li>
-    </ol></section>
-    <section><h3>Watch out for</h3><ul>
-      <li>The second half is one long gunfight.</li>
-      <li>The precinct defence and the Méndez fight are the hardest parts.</li>
-      <li>No saving until both finale missions are done; about an hour, per PC Gamer.</li>
-    </ul></section>
-    <section><h3>Tips</h3><ul>
-      <li>Stock armour and ammo before you accept.</li>
-      <li>Make a manual save in a spare slot first.</li>
-    </ul></section>
+  <div class="play">
+    <div class="player"><iframe loading="lazy" title="Protective Custody gameplay" src="https://www.youtube-nocookie.com/embed/hC5NiYXnrxw?start=6463&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-start="6463"></iframe>
+      <p class="cap"><span>Now showing: <b>mission start</b></span><a href="https://www.powerpyx.com/gta-6-protective-custody-walkthrough/">Screenshots</a></p></div>
+    <div class="lists">
+      <h3>What you do</h3><ol>
+        <li><button class="t" data-t="7060"><span><b>Lucia</b> sinks the 8-ball with three bank shots.</span><time>1:57:40</time></button></li>
+        <li><button class="t" data-t="7095"><span><b>Jason</b> makes the drop on the Panos Plaza bench.</span><time>1:58:15</time></button></li>
+        <li><button class="t" data-t="7814"><span>Ambush: <b>Lucia</b> escapes the police transport; <b>Jason</b> breaks out of the precinct with Fitzroy.</span><time>2:10:14</time></button></li>
+        <li><button class="t" data-t="8274"><span>Hold the armory and warehouse door, then regroup at the warehouse.</span><time>2:17:54</time></button></li>
+        <li><button class="t" data-t="8753"><span>Take down Méndez's task force.</span><time>2:25:53</time></button></li>
+      </ol>
+      <h3>Watch out for</h3><ul>
+        <li><button class="t" data-t="8346"><span>The second half is one long gunfight.</span><time>2:19:06</time></button></li>
+        <li><button class="t" data-t="8346"><span>The precinct defence and the Méndez fight are the hardest parts.</span><time>2:19:06</time></button></li>
+        <li><div class="nt"><span>No saving until both finale missions are done; about an hour, per PC Gamer.</span></div></li>
+      </ul>
+      <h3>Tips</h3><ul>
+        <li><div class="nt"><span>Stock armour and ammo before you accept.</span></div></li>
+        <li><div class="nt"><span>Make a manual save in a spare slot first.</span></div></li>
+      </ul>
+    </div>
   </div>
   <details class="spoil"><summary>Spoiler: the decision at the end</summary><div>
     <p>The mission ends on a two-way call: shoot Méndez or take his deal. Several guides report that taking the deal skips The End of the Road and leads to a different ending; shooting him continues the story.</p>
@@ -419,38 +399,36 @@ a{color:inherit}
 </article>
 
 <article class="m" id="m-road">
-  <div class="mh"><div>
-    <p class="num">Mission 7 of 7</p>
-    <h2>The End of the Road</h2>
-    <p class="sum">Storm Giorgio's tower for a hard drive, escape the collapse and drive to the final choice.</p>
-    <p class="start">Starts straight after Protective Custody, at Brian's hangar in the Keys.</p>
-  </div></div>
+  <p class="num">Mission 7 of 7</p>
+  <h2>The End of the Road</h2>
+  <p class="sum">Storm Giorgio's tower for a hard drive, escape the collapse and drive to the final choice.</p>
+  <p class="start">Starts straight after Protective Custody, at Brian's hangar in the Keys.</p>
   <dl class="facts">
     <div><dt>Time</dt><dd><span class="big">~25 min</span> to the choice</dd></div>
     <div><dt>Difficulty</dt><dd><span class="chip d-Hard">Hard</span></dd></div>
     <div><dt>You play</dt><dd>Lucia and Jason</dd></div>
     <div><dt>Reward</dt><dd>Final trophy, 100% checklist, cheats</dd></div>
   </dl>
-  <div class="media">
-    <a class="btn watch" href="https://www.youtube.com/watch?v=KFZA3dJfyko"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Watch the mission (shows the ending)</a>
-    <a class="btn shots" href="https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/">Screenshots</a>
-  </div>
-  <div class="three">
-    <section><h3>What you do</h3><ol>
-      <li>Gear up at the hangar: weapons, armour, explosives.</li>
-      <li><b>Lucia</b> covers from the helicopter gun while <b>Jason</b> fights to Giorgio's office.</li>
-      <li>Grab the hard drive as the floors give way.</li>
-      <li>Escape through the garage and down the chasing helicopter.</li>
-      <li>Drive to Fleming Key for the final choice.</li>
-    </ol></section>
-    <section><h3>Watch out for</h3><ul>
-      <li>The penthouse firefight, the garage and the helicopter chase.</li>
-      <li>No saving mid-mission.</li>
-    </ul></section>
-    <section><h3>Tips</h3><ul>
-      <li>Take every piece of armour at the hangar.</li>
-      <li>After the credits you're back just before Protective Custody.</li>
-    </ul></section>
+  <div class="play">
+    <div class="player"><iframe loading="lazy" title="The End of the Road gameplay" src="https://www.youtube-nocookie.com/embed/hC5NiYXnrxw?start=9017&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-start="9017"></iframe>
+      <p class="cap"><span>Now showing: <b>mission start</b>. Keep playing past 2:54:02 and you'll see an ending.</span><a href="https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/">Screenshots</a></p></div>
+    <div class="lists">
+      <h3>What you do</h3><ol>
+        <li><button class="t" data-t="9075"><span>Gear up at the hangar: weapons, armour, explosives.</span><time>2:31:15</time></button></li>
+        <li><button class="t" data-t="9205"><span><b>Lucia</b> covers from the helicopter gun while <b>Jason</b> fights to Giorgio's office.</span><time>2:33:25</time></button></li>
+        <li><button class="t" data-t="9589"><span>Grab the hard drive as the floors give way.</span><time>2:39:49</time></button></li>
+        <li><button class="t" data-t="9910"><span>Escape through the garage and down the chasing helicopter.</span><time>2:45:10</time></button></li>
+        <li><button class="t" data-t="10290"><span>Drive to Fleming Key for the final choice.</span><time>2:51:30</time></button></li>
+      </ol>
+      <h3>Watch out for</h3><ul>
+        <li><button class="t" data-t="9205"><span>The penthouse firefight, the garage and the helicopter chase.</span><time>2:33:25</time></button></li>
+        <li><div class="nt"><span>No saving mid-mission.</span></div></li>
+      </ul>
+      <h3>Tips</h3><ul>
+        <li><button class="t" data-t="9075"><span>Take every piece of armour at the hangar.</span><time>2:31:15</time></button></li>
+        <li><div class="nt"><span>After the credits you're back just before Protective Custody.</span></div></li>
+      </ul>
+    </div>
   </div>
   <details class="spoil"><summary>Spoiler: the final choice</summary><div>
     <p>At Fleming Key you choose <b>Swim for It</b> or <b>No Surrender</b>. GTABase counts five endings in all, shaped by this, the Méndez decision and your savings, profile and relationship.</p>
@@ -499,7 +477,7 @@ footer{color:var(--soft);font-size:14px}
       </div>
       <div>
         <p>Missions can't be replayed, so your saves before Protective Custody are how you see another ending.</p>
-        <p style="color:var(--soft);font-size:15px">Times come from published walkthroughs (Output Lag, GTABase) and vary with how you play; "est." marks our own estimate. Difficulty is our read of the walkthroughs, not an official rating. Videos belong to their YouTube creators and screenshots to PowerPyx; this page only links to them.</p>
+        <p style="color:var(--soft);font-size:15px">Times come from published walkthroughs (Output Lag, GTABase) and vary with how you play; "est." marks our own estimate. Difficulty is our read of the walkthroughs, not an official rating. Gameplay is ZaFrostPet's video, embedded through YouTube's player; step times come from its chapter list. Screenshots stay on PowerPyx; this page only links to them.</p>
       </div>
     </div>
   </div>
@@ -509,6 +487,7 @@ footer{color:var(--soft);font-size:14px}
   <div class="wrap">
     <h2 id="srcH" style="font-size:24px;margin-bottom:12px;color:var(--ink)">Sources</h2>
     <ol class="src">
+      <li><a href="https://www.youtube.com/watch?v=hC5NiYXnrxw">ZaFrostPet: Chapter 5 full walkthrough (YouTube)</a></li>
       <li><a href="https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return">VGC: Chapter 5 mission list</a></li>
       <li><a href="https://www.vice.com/en/article/gta-6-chapter-5-mission-list/">Vice: Chapter 5 length and finale prep</a></li>
       <li><a href="https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough">GamertagMythras: Chapter 5 walkthrough (Output Lag, PC Gamer times)</a></li>
@@ -519,7 +498,6 @@ footer{color:var(--soft);font-size:14px}
       <li><a href="https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-taking-liberties-mission/">GAMES.GG: Taking Liberties</a></li>
       <li><a href="https://gamesfuze.com/gta-6-wiki/missions/the-end-of-the-road/">GamesFuze: The End of the Road</a></li>
       <li><a href="https://www.gtabase.com/gta-6/missions/bird-in-the-hand">GTABase: mission pages</a></li>
-      <li><a href="https://www.youtube.com/playlist?list=PLDDBE_dR_2x8">StoryDriven: GTA 6 main missions playlist</a></li>
     </ol>
   </div>
 </footer>
@@ -551,6 +529,20 @@ footer{color:var(--soft);font-size:14px}
   const lo=M.reduce((a,m)=>a+m.lo,0),hi=M.reduce((a,m)=>a+m.hi,0);
   const hm=v=>Math.floor(v/60)+'h '+String(v%60).padStart(2,'0');
   document.getElementById('sumT').textContent=hm(lo)+'–'+hm(hi);
+
+  const VID='https://www.youtube-nocookie.com/embed/hC5NiYXnrxw';
+  for(const b of document.querySelectorAll('button.t'))b.setAttribute('aria-pressed','false');
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('button.t');
+    if(!b)return;
+    const card=b.closest('article');
+    const f=card.querySelector('.player iframe');
+    f.src=VID+'?start='+b.dataset.t+'&autoplay=1&rel=0';
+    for(const o of card.querySelectorAll('button.t'))o.setAttribute('aria-pressed',String(o===b));
+    const now=card.querySelector('.cap b');
+    if(now)now.textContent=b.querySelector('span').textContent.replace(/\.$/,'')+' ('+b.querySelector('time').textContent+')';
+    if(window.matchMedia('(max-width:900px)').matches)f.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
 }
 </script>
 </body>
