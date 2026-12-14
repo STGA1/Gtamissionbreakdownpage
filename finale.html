@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Finale Walkthrough: Protective Custody and The End of the Road</title>
+<meta name="claude:search" content="A step-by-step checklist for the last two GTA 6 story missions, Protective Custody and The End of the Road. Players tick off each objective as they finish it, with progress saved in the browser, and can jump to the matching moment of a gameplay video. Coral sunset header, big tick boxes and short instructions per step, like a mission guide or walkthrough checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Same system as the mission breakdown: sunset coral, sea teal, sun yellow, Barlow Condensed + Barlow.
+   This page is a checklist you follow while playing: one column, big tick boxes, video on demand under each step. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150e1b);--ink:light-dark(#1d1326,#f6edf1);--soft:light-dark(#5b4d63,#c4b3c4);--rule:light-dark(#eadde3,#33263b);--panel:light-dark(#ffffff,#1f1527);--tint:light-dark(#fff3ee,#211726);--card:light-dark(#fffaf7,#1b1222);--coral:light-dark(#ff4d6d,#ff5f7c);--sea:light-dark(#08888d,#2cc4c4);--sun:light-dark(#f2a100,#ffc23d);--hot:light-dark(#d81f4a,#ff6f8b);--hero1:light-dark(#ff5a72,#7d1c3c);--hero2:light-dark(#ff9a4d,#9c3d22);--heroInk:light-dark(#1d1326,#fff3f5);--done:light-dark(#0a7a5a,#3ad69f)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:820px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.hero{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:var(--heroInk);padding:22px 0 26px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;text-decoration:none}
+.back:hover{text-decoration:underline}
+.hero h1{font-size:clamp(36px,7vw,56px);margin-top:6px}
+.lede{font-size:18px;margin:10px 0 0;max-width:56ch}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.how li{background:color-mix(in srgb,var(--panel) 22%,transparent);border:1px solid color-mix(in srgb,var(--heroInk) 25%,transparent);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.35}
+.how b{display:block;font:800 20px/1.1 "Barlow Condensed",sans-serif}
+@media(max-width:620px){.how{grid-template-columns:minmax(0,1fr)}}
+
+.bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:10px 14px;padding-top:10px;padding-bottom:10px}
+.prog{flex:1;display:grid;gap:5px}
+.prog p{margin:0;font-size:14px;color:var(--soft);display:flex;justify-content:space-between;gap:10px}
+.prog p b{color:var(--ink);font-variant-numeric:tabular-nums}
+.track{height:10px;border-radius:99px;background:var(--rule);overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--coral),var(--sun));border-radius:99px;transition:width .3s}
+.jump a{font-weight:600;text-decoration:none;margin-right:10px}
+.jump a:hover{text-decoration:underline}
+.btn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:999px;border:0;font:700 15px Barlow,sans-serif;cursor:pointer;background:var(--ink);color:var(--bg)}
+.btn.ghost{background:none;color:var(--soft);padding:8px 10px}
+.btn.ghost[data-armed]{color:var(--hot)}
+.btn:focus-visible,.see:focus-visible,.back:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+@media(max-width:520px){.jump{display:none}.bar .wrap{gap:8px}.btn{padding:8px 12px}}
+
+main{padding:8px 0 40px}
+.mission{margin-top:30px}
+.mhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:3px solid var(--ink)}
+.num{font:800 15px/1 "Barlow Condensed",sans-serif;color:var(--soft);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.mhead h2{font-size:clamp(32px,6vw,44px)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:8px 0 0;font-size:15px;color:var(--soft)}
+.meta span:first-child{font-weight:700;color:var(--ink)}
+.chip{font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--coral);color:#1d1326}
+.count{flex:none;margin:0;font:800 22px/1 "Barlow Condensed",sans-serif;color:var(--soft);font-variant-numeric:tabular-nums}
+.count b{color:var(--ink);font-size:30px}
+.count.all b,.count.all{color:var(--done)}
+
+.part h3{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:24px;margin:24px 0 4px}
+.pl{font:700 14px Barlow,sans-serif;color:var(--soft);text-transform:uppercase;letter-spacing:.05em}
+.who{font:700 13px/1 Barlow,sans-serif;padding:4px 9px;border-radius:99px;letter-spacing:0;text-transform:none;white-space:nowrap}
+.who.lucia{background:color-mix(in srgb,var(--coral) 22%,transparent);color:var(--ink)}
+.who.jason{background:color-mix(in srgb,var(--sea) 22%,transparent);color:var(--ink)}
+.who.both{background:color-mix(in srgb,var(--sun) 28%,transparent);color:var(--ink)}
+h4 .who{vertical-align:3px;margin-left:4px}
+
+.steps{list-style:none;margin:0;padding:0}
+.step{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 10px;padding:12px 0;border-top:1px solid var(--rule)}
+.part .steps .step:first-child{border-top:0}
+.ck{position:absolute;opacity:0;width:1px;height:1px}
+.box{grid-column:1;grid-row:1;display:grid;place-items:center;width:52px;height:52px;margin-top:-6px;cursor:pointer;border-radius:12px}
+.box::before{content:"";width:30px;height:30px;border:2.5px solid var(--ink);border-radius:9px;background:var(--panel);transition:background .15s,border-color .15s}
+.box::after{content:"";position:absolute;width:9px;height:17px;border:solid #fff;border-width:0 3.5px 3.5px 0;transform:translate(0,-2px) rotate(45deg) scale(0);transition:transform .15s}
+.box:hover::before{border-color:var(--coral)}
+.ck:focus-visible+.box{outline:2px solid var(--sea);outline-offset:-2px}
+.ck:checked+.box::before{background:var(--done);border-color:var(--done)}
+.ck:checked+.box::after{transform:translate(0,-2px) rotate(45deg) scale(1)}
+.body{grid-column:2}
+.step h4{font-size:22px;line-height:1.15}
+.n{display:inline-block;min-width:1.5em;color:var(--soft);font-weight:600}
+.step p{margin:4px 0 0;max-width:62ch}
+.step b{font-weight:700}
+.step.done h4{color:var(--soft);text-decoration:line-through;text-decoration-thickness:2px}
+.step.done .body>p,.step.done .note,.step.done .see{opacity:.55}
+.step.next{background:linear-gradient(90deg,color-mix(in srgb,var(--coral) 12%,transparent),transparent 70%);border-radius:12px}
+.step.next::before{content:"Up next";position:absolute;right:0;top:10px;font:700 12px/1 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--hot)}
+.step.next .box::before{border-color:var(--coral)}
+.note{display:flex;gap:8px;font-size:15px;padding:6px 10px;border-radius:8px;width:fit-content}
+.note b{flex:none;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+.note.tip{background:color-mix(in srgb,var(--sea) 14%,transparent)}
+.note.tip b{color:var(--sea)}
+.note.warn{background:color-mix(in srgb,var(--sun) 20%,transparent)}
+.note.warn b{color:light-dark(#9a5b00,var(--sun))}
+.see{text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:6px;padding:6px 14px 6px 10px;border-radius:99px;border:1.5px solid var(--rule);background:var(--panel);color:var(--ink);font:700 15px Barlow,sans-serif;cursor:pointer}
+.see:hover{border-color:var(--ink)}
+.see[aria-expanded=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.see .play{width:0;height:0;border-left:9px solid var(--coral);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.see time{font-weight:600;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+.see[aria-expanded=true] time{color:inherit;opacity:.75}
+.vid{margin-top:10px}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.vid p{font-size:13.5px;color:var(--soft);margin:6px 0 0}
+.spoil{margin-top:8px;border:1px solid var(--rule);border-radius:10px;background:var(--tint);max-width:62ch}
+.spoil summary{cursor:pointer;font-weight:700;padding:11px 14px;min-height:44px}
+.spoil p{padding:0 14px 12px;margin:0}
+.gate{margin:16px 0 0;padding:14px 16px;border-radius:12px;background:var(--hot);color:#fff;max-width:none}
+.after{margin:18px 0 0;padding:14px 16px;border-radius:12px;background:var(--tint)}
+.streams{margin-top:36px;border:1px solid var(--rule);border-radius:14px;background:var(--card)}
+.streams summary{cursor:pointer;padding:14px 16px;min-height:44px;font-weight:700}
+.streams>div{padding:0 16px 16px}
+.streams iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.done-all{display:none;margin:30px 0 0;padding:18px;border-radius:14px;background:color-mix(in srgb,var(--done) 16%,transparent);font-weight:600;text-align:center}
+.done-all.show{display:block}
+footer{border-top:1px solid var(--rule);padding:26px 0 40px;color:var(--soft);font-size:14.5px}
+footer h2{font-size:22px;color:var(--ink);margin-bottom:8px}
+footer ol{padding-left:1.2em;margin:0 0 12px}
+footer li{margin:0 0 4px}
+@media(max-width:520px){.step{grid-template-columns:46px minmax(0,1fr);gap:0 6px}.box{width:46px;height:46px}.step h4{font-size:20px}.step.next::before{top:4px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="./">&larr; All Chapter 5 missions</a>
+    <h1>Finale walkthrough</h1>
+    <p class="lede">Protective Custody and The End of the Road, one step at a time. Tick each step as you finish it; your ticks stay saved on this device.</p>
+    <ul class="how">
+      <li><b>Tick</b>Tap the box when a step is done. The next one lights up.</li>
+      <li><b>See it</b>Plays the gameplay right under the step, from the start of that part.</li>
+      <li><b>~70 min</b>For both missions, with no saving in between.</li>
+    </ul>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="prog">
+      <p><span><b id="doneN">0</b> of 44 steps done</span><span class="jump"><a href="#prep">Prep</a><a href="#pc">Custody</a><a href="#road">End of the Road</a></span></p>
+      <div class="track" role="progressbar" aria-label="Steps done" aria-valuemin="0" aria-valuemax="44" aria-valuenow="0"><div class="fill" id="fill"></div></div>
+    </div>
+    <button class="btn" type="button" id="nextBtn">Next step</button>
+    <button class="btn ghost" type="button" id="reset">Reset</button>
+  </div>
+</div>
+
+<main>
+<div class="wrap">
+<section class="mission prep" id="prep" aria-labelledby="prepH">
+<div class="mhead"><div><p class="num">Do this first</p><h2 id="prepH">Before you start</h2></div><p class="count" data-group="prep"><b>0</b> / 4</p></div>
+<ol class="steps">
+<li class="step" id="prep-1">
+<input type="checkbox" class="ck" id="c-prep-1" data-id="prep-1" aria-labelledby="h-prep-1">
+<label class="box" for="c-prep-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-prep-1"><span class="n">1</span>Pay Abe&#x27;s fee</h4>
+<p>Send $150,000 to Abe through the BuckMe app.</p>
+</div></li>
+<li class="step" id="prep-2">
+<input type="checkbox" class="ck" id="c-prep-2" data-id="prep-2" aria-labelledby="h-prep-2">
+<label class="box" for="c-prep-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-prep-2"><span class="n">2</span>Bank your cash</h4>
+<p>Move spare money into Family Savings. Cash you carry is lost. Going for the best ending? Guides say save $2 million.</p>
+</div></li>
+<li class="step" id="prep-3">
+<input type="checkbox" class="ck" id="c-prep-3" data-id="prep-3" aria-labelledby="h-prep-3">
+<label class="box" for="c-prep-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-prep-3"><span class="n">3</span>Make a manual save</h4>
+<p>Use a spare slot. Missions can&#x27;t be replayed and the autosave gets overwritten.</p>
+</div></li>
+<li class="step" id="prep-4">
+<input type="checkbox" class="ck" id="c-prep-4" data-id="prep-4" aria-labelledby="h-prep-4">
+<label class="box" for="c-prep-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-prep-4"><span class="n">4</span>Stock up</h4>
+<p>Full armour and plenty of ammo. Both missions are long gunfights.</p>
+</div></li>
+</ol>
+<p class="gate"><b>Point of no return.</b> At Abe's office pick <b>Proceed</b> only when you're ready: both missions then play back to back with no saving in between. <b>Postpone</b> keeps free roam open.</p>
+</section>
+<section class="mission" id="pc" aria-labelledby="pcH">
+<div class="mhead"><div><p class="num">Mission 6 of 7</p><h2 id="pcH">Protective Custody</h2><p class="meta"><span>40–50 min</span><span class="chip">Hard</span><span>Accept at Abe&#x27;s office, Downtown. Proceed starts both missions back to back.</span></p></div><p class="count" data-group="pc"><b>0</b> / 22</p></div>
+<div class="part"><h3><span class="pl">Part A</span>Head home<span class="who both">Both</span></h3>
+<ol class="steps" start="1">
+<li class="step" id="pc-1">
+<input type="checkbox" class="ck" id="c-pc-1" data-id="pc-1" aria-labelledby="h-pc-1">
+<label class="box" for="c-pc-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-1"><span class="n">1</span>Go to the penthouse</h4>
+<p>After the scene at Abe's office, drive back to the penthouse.</p>
+<button class="see" type="button" data-t="6463" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:47:43</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part B</span>The 8-ball<span class="who lucia">Lucia</span></h3>
+<ol class="steps" start="2">
+<li class="step" id="pc-2">
+<input type="checkbox" class="ck" id="c-pc-2" data-id="pc-2" aria-labelledby="h-pc-2">
+<label class="box" for="c-pc-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-2"><span class="n">2</span>Sink the 8-ball</h4>
+<p>Bounce the shot off three cushions to pot the ball.</p>
+<button class="see" type="button" data-t="7060" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:57:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part C</span>The drop<span class="who jason">Jason</span></h3>
+<ol class="steps" start="3">
+<li class="step" id="pc-3">
+<input type="checkbox" class="ck" id="c-pc-3" data-id="pc-3" aria-labelledby="h-pc-3">
+<label class="box" for="c-pc-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-3"><span class="n">3</span>Go to the drop location</h4>
+<p>Head to the far southeast corner of Panos Plaza.</p>
+<button class="see" type="button" data-t="7095" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:58:15</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-4">
+<input type="checkbox" class="ck" id="c-pc-4" data-id="pc-4" aria-labelledby="h-pc-4">
+<label class="box" for="c-pc-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-4"><span class="n">4</span>Sit on the bench</h4>
+<p>Sit on the marked bench and wait.</p>
+<button class="see" type="button" data-t="7095" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:58:15</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-5">
+<input type="checkbox" class="ck" id="c-pc-5" data-id="pc-5" aria-labelledby="h-pc-5">
+<label class="box" for="c-pc-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-5"><span class="n">5</span>Return to Dardan</h4>
+<p>Once the bag is picked up, walk back to Dardan.</p>
+<p class="note warn"><b>Watch out</b>It&#x27;s a set-up. Long cutscenes follow.</p>
+<button class="see" type="button" data-t="7095" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:58:15</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part D</span>The ambush<span class="who jason">Jason, then Lucia</span></h3>
+<ol class="steps" start="6">
+<li class="step" id="pc-6">
+<input type="checkbox" class="ck" id="c-pc-6" data-id="pc-6" aria-labelledby="h-pc-6">
+<label class="box" for="c-pc-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-6"><span class="n">6</span>Go to the cell <span class="who jason">Jason</span></h4>
+<p>In the police station, walk to the marked cell with Fitzroy.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-7">
+<input type="checkbox" class="ck" id="c-pc-7" data-id="pc-7" aria-labelledby="h-pc-7">
+<label class="box" for="c-pc-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-7"><span class="n">7</span>Break free <span class="who lucia">Lucia</span></h4>
+<p>In the police van, hold the buttons shown and mash the prompt, then unlock the cuffs. Shoot the gang members when they open the door.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-8">
+<input type="checkbox" class="ck" id="c-pc-8" data-id="pc-8" aria-labelledby="h-pc-8">
+<label class="box" for="c-pc-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-8"><span class="n">8</span>Escape the ambush <span class="who lucia">Lucia</span></h4>
+<p>Grab a gun they drop, take out the rest and run until you lose them.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-9">
+<input type="checkbox" class="ck" id="c-pc-9" data-id="pc-9" aria-labelledby="h-pc-9">
+<label class="box" for="c-pc-9"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-9"><span class="n">9</span>Go to the precinct <span class="who lucia">Lucia</span></h4>
+<p>Get on the bike and ride south down the highway.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part E</span>Precinct breakout<span class="who jason">Jason</span></h3>
+<ol class="steps" start="10">
+<li class="step" id="pc-10">
+<input type="checkbox" class="ck" id="c-pc-10" data-id="pc-10" aria-labelledby="h-pc-10">
+<label class="box" for="c-pc-10"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-10"><span class="n">10</span>Escape the precinct</h4>
+<p>Follow Fitzroy out of the cell and left down the hall.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-11">
+<input type="checkbox" class="ck" id="c-pc-11" data-id="pc-11" aria-labelledby="h-pc-11">
+<label class="box" for="c-pc-11"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-11"><span class="n">11</span>Barricade the door</h4>
+<p>In the room on the left, shut the door and push a locker in front of it.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-12">
+<input type="checkbox" class="ck" id="c-pc-12" data-id="pc-12" aria-labelledby="h-pc-12">
+<label class="box" for="c-pc-12"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-12"><span class="n">12</span>Escape upstairs</h4>
+<p>Follow the path up. Shoving a gang member off the stairs gets you his gun.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-13">
+<input type="checkbox" class="ck" id="c-pc-13" data-id="pc-13" aria-labelledby="h-pc-13">
+<label class="box" for="c-pc-13"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-13"><span class="n">13</span>Go to the east exit</h4>
+<p>Head east, checking side rooms and stairs as you go.</p>
+<p class="note warn"><b>Watch out</b>You start with one magazine. Take ammo from every body.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-14">
+<input type="checkbox" class="ck" id="c-pc-14" data-id="pc-14" aria-labelledby="h-pc-14">
+<label class="box" for="c-pc-14"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-14"><span class="n">14</span>Escape over the railing</h4>
+<p>In the far room, run to the railing and go over.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-15">
+<input type="checkbox" class="ck" id="c-pc-15" data-id="pc-15" aria-labelledby="h-pc-15">
+<label class="box" for="c-pc-15"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-15"><span class="n">15</span>Go to the armory</h4>
+<p>Turn back and follow Fitzroy into the room on the right.</p>
+<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part F</span>Hold the line<span class="who jason">Jason</span></h3>
+<ol class="steps" start="16">
+<li class="step" id="pc-16">
+<input type="checkbox" class="ck" id="c-pc-16" data-id="pc-16" aria-labelledby="h-pc-16">
+<label class="box" for="c-pc-16"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-16"><span class="n">16</span>Defend the precinct</h4>
+<p>Fitzroy uncuffs you. Use the armory's long guns on enemies in the street and the windows opposite.</p>
+<p class="note tip"><b>Tip</b>Armour and more guns are in the locker from the cutscene.</p>
+<button class="see" type="button" data-t="8274" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:54</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-17">
+<input type="checkbox" class="ck" id="c-pc-17" data-id="pc-17" aria-labelledby="h-pc-17">
+<label class="box" for="c-pc-17"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-17"><span class="n">17</span>Clear a path to the warehouse</h4>
+<p>Beat the enemies outside, then go down the alley to the open warehouse door.</p>
+<button class="see" type="button" data-t="8274" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:54</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-18">
+<input type="checkbox" class="ck" id="c-pc-18" data-id="pc-18" aria-labelledby="h-pc-18">
+<label class="box" for="c-pc-18"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-18"><span class="n">18</span>Survive the NOOSE assault</h4>
+<p>Fitzroy is shot at the door. Kill the first rush, then hold the door as trucks bring more.</p>
+<button class="see" type="button" data-t="8274" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:54</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part G</span>Cross Hamlet<span class="who lucia">Lucia</span></h3>
+<ol class="steps" start="19">
+<li class="step" id="pc-19">
+<input type="checkbox" class="ck" id="c-pc-19" data-id="pc-19" aria-labelledby="h-pc-19">
+<label class="box" for="c-pc-19"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-19"><span class="n">19</span>Get to Jason</h4>
+<p>Cut through the back yards of Hamlet and dodge the patrol cars.</p>
+<p class="note tip"><b>Tip</b>Being spotted won&#x27;t fail the mission. Keep moving and watch behind houses.</p>
+<button class="see" type="button" data-t="8346" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:19:06</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part H</span>Méndez<span class="who both">Both</span></h3>
+<ol class="steps" start="20">
+<li class="step" id="pc-20">
+<input type="checkbox" class="ck" id="c-pc-20" data-id="pc-20" aria-labelledby="h-pc-20">
+<label class="box" for="c-pc-20"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-20"><span class="n">20</span>Take out Méndez&#x27;s task force</h4>
+<p>Outside the warehouse, kill every marked enemy.</p>
+<button class="see" type="button" data-t="8753" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:25:53</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-21">
+<input type="checkbox" class="ck" id="c-pc-21" data-id="pc-21" aria-labelledby="h-pc-21">
+<label class="box" for="c-pc-21"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-21"><span class="n">21</span>Shoot Méndez</h4>
+<p>He pops out of his truck's roof. Stay in cover while he fires and shoot when he stops. When he ducks back in, clear the new wave and he returns.</p>
+<p class="note tip"><b>Tip</b>Car trunks nearby hold guns, armour and health.</p>
+<button class="see" type="button" data-t="8753" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:25:53</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="pc-22">
+<input type="checkbox" class="ck" id="c-pc-22" data-id="pc-22" aria-labelledby="h-pc-22">
+<label class="box" for="c-pc-22"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-pc-22"><span class="n">22</span>Finish Méndez</h4>
+<p>After a scene, finish him off.</p>
+<details class="spoil"><summary>Spoiler: the choice here</summary><p><b>Shoot</b> appears right away and carries on to The End of the Road. <b>Take Deal</b> only shows up if you let Méndez talk for about a minute; GTABase says it ends the story early on a bad ending.</p></details>
+<button class="see" type="button" data-t="8753" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:25:53</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+</section>
+<section class="mission" id="road" aria-labelledby="roadH">
+<div class="mhead"><div><p class="num">Mission 7 of 7</p><h2 id="roadH">The End of the Road</h2><p class="meta"><span>~25 min</span><span class="chip">Hard</span><span>Starts straight after Protective Custody, at Brian&#x27;s hangar in the Keys.</span></p></div><p class="count" data-group="road"><b>0</b> / 18</p></div>
+<div class="part"><h3><span class="pl">Part A</span>Gear up<span class="who both">Both</span></h3>
+<ol class="steps" start="1">
+<li class="step" id="road-1">
+<input type="checkbox" class="ck" id="c-road-1" data-id="road-1" aria-labelledby="h-road-1">
+<label class="box" for="c-road-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-1"><span class="n">1</span>Choose weapons</h4>
+<p>At Brian's hangar, take what you like, plus body armour and explosives.</p>
+<button class="see" type="button" data-t="9075" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:31:15</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-2">
+<input type="checkbox" class="ck" id="c-road-2" data-id="road-2" aria-labelledby="h-road-2">
+<label class="box" for="c-road-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-2"><span class="n">2</span>Leave the area</h4>
+<p>Walk out of the pink zone on the minimap.</p>
+<button class="see" type="button" data-t="9075" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:31:15</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part B</span>Hit the tower<span class="who lucia">Lucia and Jason</span></h3>
+<ol class="steps" start="3">
+<li class="step" id="road-3">
+<input type="checkbox" class="ck" id="c-road-3" data-id="road-3" aria-labelledby="h-road-3">
+<label class="box" for="c-road-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-3"><span class="n">3</span>Attack the penthouse <span class="who lucia">Lucia</span></h4>
+<p>On the helicopter gun, clear the balconies. Ammo is unlimited.</p>
+<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-4">
+<input type="checkbox" class="ck" id="c-road-4" data-id="road-4" aria-labelledby="h-road-4">
+<label class="box" for="c-road-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-4"><span class="n">4</span>Find a way to Giorgio&#x27;s office <span class="who jason">Jason</span></h4>
+<p>Fight to the office at the back of the floor.</p>
+<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-5">
+<input type="checkbox" class="ck" id="c-road-5" data-id="road-5" aria-labelledby="h-road-5">
+<label class="box" for="c-road-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-5"><span class="n">5</span>Use the computer <span class="who jason">Jason</span></h4>
+<p>Go behind the desk. Cal's kit plugs in on its own.</p>
+<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-6">
+<input type="checkbox" class="ck" id="c-road-6" data-id="road-6" aria-labelledby="h-road-6">
+<label class="box" for="c-road-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-6"><span class="n">6</span>Distract the helicopter <span class="who lucia">Lucia</span></h4>
+<p>Shoot down the enemy helicopter.</p>
+<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-7">
+<input type="checkbox" class="ck" id="c-road-7" data-id="road-7" aria-labelledby="h-road-7">
+<label class="box" for="c-road-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-7"><span class="n">7</span>Cover Jason <span class="who lucia">Lucia</span></h4>
+<p>Shoot the enemies closing in on him inside.</p>
+<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part C</span>The hard drive<span class="who jason">Jason, then Lucia</span></h3>
+<ol class="steps" start="8">
+<li class="step" id="road-8">
+<input type="checkbox" class="ck" id="c-road-8" data-id="road-8" aria-labelledby="h-road-8">
+<label class="box" for="c-road-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-8"><span class="n">8</span>Get back to Giorgio&#x27;s office <span class="who jason">Jason</span></h4>
+<p>Cross the floor, climb the collapsed section and run past the elevators.</p>
+<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-9">
+<input type="checkbox" class="ck" id="c-road-9" data-id="road-9" aria-labelledby="h-road-9">
+<label class="box" for="c-road-9"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-9"><span class="n">9</span>Retrieve the hard drive <span class="who jason">Jason</span></h4>
+<p>Pick it up off the office floor.</p>
+<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-10">
+<input type="checkbox" class="ck" id="c-road-10" data-id="road-10" aria-labelledby="h-road-10">
+<label class="box" for="c-road-10"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-10"><span class="n">10</span>Escape from the helicopter <span class="who lucia">Lucia</span></h4>
+<p>On the crane, run to the far end and jump as it falls.</p>
+<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part D</span>The garage<span class="who jason">Jason, then both</span></h3>
+<ol class="steps" start="11">
+<li class="step" id="road-11">
+<input type="checkbox" class="ck" id="c-road-11" data-id="road-11" aria-labelledby="h-road-11">
+<label class="box" for="c-road-11"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-11"><span class="n">11</span>Get to Lucia <span class="who jason">Jason</span></h4>
+<p>Drop down the elevator shaft to the garage and kill the enemies shooting at her.</p>
+<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-12">
+<input type="checkbox" class="ck" id="c-road-12" data-id="road-12" aria-labelledby="h-road-12">
+<label class="box" for="c-road-12"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-12"><span class="n">12</span>Rescue Lucia <span class="who jason">Jason</span></h4>
+<p>Interact with her to pull her from the rubble.</p>
+<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-13">
+<input type="checkbox" class="ck" id="c-road-13" data-id="road-13" aria-labelledby="h-road-13">
+<label class="box" for="c-road-13"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-13"><span class="n">13</span>Find a way out <span class="who both">Both</span></h4>
+<p>Switch between both as you clear the garage, then climb up by the blue car.</p>
+<p class="note tip"><b>Tip</b>Spare body armour is on the far side of the garage.</p>
+<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part E</span>The chase<span class="who both">Both</span></h3>
+<ol class="steps" start="14">
+<li class="step" id="road-14">
+<input type="checkbox" class="ck" id="c-road-14" data-id="road-14" aria-labelledby="h-road-14">
+<label class="box" for="c-road-14"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-14"><span class="n">14</span>Evade the helicopter</h4>
+<p>Drive around the outside of the building. Then shoot the two gunmen in the helicopter to bring it down.</p>
+<p class="note tip"><b>Tip</b>Keep your speed up; the helicopter struggles to hit a fast car.</p>
+<button class="see" type="button" data-t="9910" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:45:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-15">
+<input type="checkbox" class="ck" id="c-road-15" data-id="road-15" aria-labelledby="h-road-15">
+<label class="box" for="c-road-15"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-15"><span class="n">15</span>Get in the elevator</h4>
+<p>On the construction site, walk into the elevator.</p>
+<button class="see" type="button" data-t="9910" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:45:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<div class="part"><h3><span class="pl">Part F</span>The last drive<span class="who both">Both</span></h3>
+<ol class="steps" start="16">
+<li class="step" id="road-16">
+<input type="checkbox" class="ck" id="c-road-16" data-id="road-16" aria-labelledby="h-road-16">
+<label class="box" for="c-road-16"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-16"><span class="n">16</span>Drive to Cal&#x27;s house</h4>
+<p>After the scenes, follow the marker.</p>
+<button class="see" type="button" data-t="9910" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:45:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-17">
+<input type="checkbox" class="ck" id="c-road-17" data-id="road-17" aria-labelledby="h-road-17">
+<label class="box" for="c-road-17"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-17"><span class="n">17</span>Go to Fleming Key</h4>
+<p>Drive south until the car stops at the police block on the bridge.</p>
+<button class="see" type="button" data-t="10290" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:51:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="road-18">
+<input type="checkbox" class="ck" id="c-road-18" data-id="road-18" aria-labelledby="h-road-18">
+<label class="box" for="c-road-18"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-road-18"><span class="n">18</span>Make the final choice</h4>
+<p><b>Swim for It</b>: Triangle / Y. <b>No Surrender</b>: R2 / RT.</p>
+<details class="spoil"><summary>Spoiler: what each choice does</summary><p><b>No Surrender</b>: they drive at the roadblock and both are shot, the bad ending. <b>Swim for It</b>: the result depends on your relationship, criminal profile and Family Savings. GTABase says the best ending needs Hot Together, a clean profile and $2 million saved, and a Psycho or Irredeemable profile can make the escape fail. Guides disagree on the exact count of endings.</p></details>
+<button class="see" type="button" data-t="10290" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:51:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></div>
+<p class="after"><b>After the credits</b> you're dropped back just before Protective Custody, so a load of your save lets you try the other choice. The 100% checklist, the phone's cheats and the final trophy unlock.</p>
+</section>
+<p class="done-all" id="doneAll">Every step ticked. That's the story done.</p>
+
+<details class="streams">
+  <summary>Want to watch it straight through? Full 4K stream, no commentary</summary>
+  <div>
+    <div class="streamslot" data-src="https://www.youtube-nocookie.com/embed/Oz9NL-0fQ6c?rel=0"></div>
+    <p style="font-size:14px;color:var(--soft);margin:8px 0 0">GTA Series Videos' livestream of the final missions. <a href="https://www.youtube.com/watch?v=Oz9NL-0fQ6c">Open on YouTube</a></p>
+  </div>
+</details>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Sources</h2>
+    <ol>
+      <li><a href="https://www.powerpyx.com/gta-6-protective-custody-walkthrough/">PowerPyx: Protective Custody walkthrough</a> (with screenshots)</li>
+      <li><a href="https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/">PowerPyx: The End of the Road walkthrough</a> (with screenshots)</li>
+      <li><a href="https://thedroidguy.com/gta-6-protective-custody-mission-1296349">The Droid Guy: Protective Custody</a></li>
+      <li><a href="https://thedroidguy.com/gta-6-the-end-of-the-road-mission-1296356">The Droid Guy: The End of the Road</a></li>
+      <li><a href="https://stealthygaming.com/gta-6-end-of-the-road/">Stealthy Gaming: The End of the Road, button prompts and endings</a></li>
+      <li><a href="https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/">VGC: The End of the Road walkthrough</a></li>
+      <li><a href="https://www.youtube.com/watch?v=hC5NiYXnrxw">ZaFrostPet: Chapter 5 full walkthrough</a> (the See it clips)</li>
+      <li><a href="https://www.youtube.com/watch?v=Oz9NL-0fQ6c">GTA Series Videos: final mission 4K stream</a></li>
+    </ol>
+    <p>See it clips start at the beginning of each part of ZaFrostPet's video, so the step shows up within that stretch. Times and button prompts are from the guides above. <a href="./">Back to the mission breakdown</a>.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const KEY='gta6-finale-v1', VID='https://www.youtube-nocookie.com/embed/hC5NiYXnrxw';
+  const store={get(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
+  const boxes=[...document.querySelectorAll('.ck')];
+  const saved=new Set(store.get());
+  for(const b of boxes)b.checked=saved.has(b.dataset.id);
+  const doneN=document.getElementById('doneN'),fill=document.getElementById('fill'),track=fill.parentElement;
+  function refresh(){
+    let n=0,first=null;
+    for(const b of boxes){const li=b.closest('.step');li.classList.toggle('done',b.checked);li.classList.remove('next');if(b.checked)n++;else if(!first)first=li;}
+    if(first)first.classList.add('next');
+    doneN.textContent=n;fill.style.width=(n/boxes.length*100)+'%';track.setAttribute('aria-valuenow',n);
+    for(const c of document.querySelectorAll('.count')){
+      const g=c.dataset.group,list=boxes.filter(b=>b.dataset.id.startsWith(g+'-')),k=list.filter(b=>b.checked).length;
+      c.querySelector('b').textContent=k;c.classList.toggle('all',k===list.length);
+    }
+    document.getElementById('doneAll').classList.toggle('show',n===boxes.length);
+    store.set(boxes.filter(b=>b.checked).map(b=>b.dataset.id));
+  }
+  document.addEventListener('change',e=>{if(e.target.classList.contains('ck'))refresh();});
+  document.getElementById('nextBtn').addEventListener('click',()=>{
+    const li=document.querySelector('.step.next')||document.getElementById('doneAll');
+    li.scrollIntoView({behavior:'smooth',block:'center'});
+    const ck=li.querySelector('.ck');if(ck)ck.focus({preventScroll:true});
+  });
+  const reset=document.getElementById('reset');let armT;
+  reset.addEventListener('click',()=>{
+    if(!reset.hasAttribute('data-armed')){reset.setAttribute('data-armed','');reset.textContent='Tap again to clear';clearTimeout(armT);armT=setTimeout(()=>{reset.removeAttribute('data-armed');reset.textContent='Reset';},4000);return;}
+    clearTimeout(armT);reset.removeAttribute('data-armed');reset.textContent='Reset';
+    for(const b of boxes)b.checked=false;refresh();
+  });
+  function closeAll(except){for(const s of document.querySelectorAll('.see[aria-expanded=true]'))if(s!==except){s.setAttribute('aria-expanded','false');const v=s.nextElementSibling;v.hidden=true;v.innerHTML='';}}
+  document.addEventListener('click',e=>{
+    const s=e.target.closest('button.see');if(!s)return;
+    const v=s.nextElementSibling,open=s.getAttribute('aria-expanded')==='true';
+    closeAll(s);
+    if(open){s.setAttribute('aria-expanded','false');v.hidden=true;v.innerHTML='';return;}
+    const title=s.closest('.step').querySelector('h4').childNodes[1].textContent.trim();
+    v.innerHTML='<iframe title="'+title.replace(/"/g,'&quot;')+' gameplay" src="'+VID+'?start='+s.dataset.t+'&autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p>ZaFrostPet\'s walkthrough, from the start of this part. <a href="https://www.youtube.com/watch?v=hC5NiYXnrxw&t='+s.dataset.t+'s">Open on YouTube</a></p>';
+    v.hidden=false;s.setAttribute('aria-expanded','true');
+    v.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+  const st=document.querySelector('.streams');
+  if(st)st.addEventListener('toggle',()=>{const slot=st.querySelector('.streamslot');if(st.open&&!slot.firstChild)slot.innerHTML='<iframe title="Final missions full stream" src="'+slot.dataset.src+'" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';});
+  refresh();
+}
+</script>
+</body>
+</html>
