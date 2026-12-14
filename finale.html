@@ -99,6 +99,9 @@ h4 .who{vertical-align:3px;margin-left:4px}
 .see .play{width:0;height:0;border-left:9px solid var(--coral);border-top:6px solid transparent;border-bottom:6px solid transparent}
 .see time{font-weight:600;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
 .see[aria-expanded=true] time{color:inherit;opacity:.75}
+.shot{margin:10px 0 0;max-width:560px}
+.shot img{display:block;width:100%;height:auto;border-radius:10px;background:var(--rule);cursor:pointer}
+.step.done .shot,.step:has(.see[aria-expanded=true]) .shot{display:none}
 .vid{margin-top:10px}
 .vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
 .vid p{font-size:13.5px;color:var(--soft);margin:6px 0 0}
@@ -128,7 +131,7 @@ footer li{margin:0 0 4px}
     <p class="lede">Protective Custody and The End of the Road, one step at a time. Tick each step as you finish it; your ticks stay saved on this device.</p>
     <ul class="how">
       <li><b>Tick</b>Tap the box when a step is done. The next one lights up.</li>
-      <li><b>See it</b>Plays the gameplay right under the step, from the start of that part.</li>
+      <li><b>See it</b>Every step has a screenshot. Tap See it to play that exact moment.</li>
       <li><b>~70 min</b>For both missions, with no saving in between.</li>
     </ul>
   </div>
@@ -156,6 +159,9 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-prep-1"><span class="n">1</span>Pay Abe&#x27;s fee</h4>
 <p>Send $150,000 to Abe through the BuckMe app.</p>
+<figure class="shot"><img src="shots/prep-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Pay Abe&#x27;s fee"></figure>
+<button class="see" type="button" data-t="6432" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:47:12</time></button>
+<div class="vid" hidden></div>
 </div></li>
 <li class="step" id="prep-2">
 <input type="checkbox" class="ck" id="c-prep-2" data-id="prep-2" aria-labelledby="h-prep-2">
@@ -191,7 +197,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-1"><span class="n">1</span>Go to the penthouse</h4>
 <p>After the scene at Abe's office, drive back to the penthouse.</p>
-<button class="see" type="button" data-t="6463" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:47:43</time></button>
+<figure class="shot"><img src="shots/pc-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to the penthouse"></figure>
+<button class="see" type="button" data-t="6725" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:52:05</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -203,6 +210,7 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-2"><span class="n">2</span>Sink the 8-ball</h4>
 <p>Bounce the shot off three cushions to pot the ball.</p>
+<figure class="shot"><img src="shots/pc-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Sink the 8-ball"></figure>
 <button class="see" type="button" data-t="7060" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:57:40</time></button>
 <div class="vid" hidden></div>
 </div></li>
@@ -215,6 +223,7 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-3"><span class="n">3</span>Go to the drop location</h4>
 <p>Head to the far southeast corner of Panos Plaza.</p>
+<figure class="shot"><img src="shots/pc-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to the drop location"></figure>
 <button class="see" type="button" data-t="7095" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:58:15</time></button>
 <div class="vid" hidden></div>
 </div></li>
@@ -224,7 +233,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-4"><span class="n">4</span>Sit on the bench</h4>
 <p>Sit on the marked bench and wait.</p>
-<button class="see" type="button" data-t="7095" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:58:15</time></button>
+<figure class="shot"><img src="shots/pc-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Sit on the bench"></figure>
+<button class="see" type="button" data-t="7170" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:59:30</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-5">
@@ -234,7 +244,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-pc-5"><span class="n">5</span>Return to Dardan</h4>
 <p>Once the bag is picked up, walk back to Dardan.</p>
 <p class="note warn"><b>Watch out</b>It&#x27;s a set-up. Long cutscenes follow.</p>
-<button class="see" type="button" data-t="7095" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:58:15</time></button>
+<figure class="shot"><img src="shots/pc-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Return to Dardan"></figure>
+<button class="see" type="button" data-t="7210" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:00:10</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -246,7 +257,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-6"><span class="n">6</span>Go to the cell <span class="who jason">Jason</span></h4>
 <p>In the police station, walk to the marked cell with Fitzroy.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to the cell"></figure>
+<button class="see" type="button" data-t="7624" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:07:04</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-7">
@@ -255,7 +267,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-7"><span class="n">7</span>Break free <span class="who lucia">Lucia</span></h4>
 <p>In the police van, hold the buttons shown and mash the prompt, then unlock the cuffs. Shoot the gang members when they open the door.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Break free"></figure>
+<button class="see" type="button" data-t="7722" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:08:42</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-8">
@@ -264,6 +277,7 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-8"><span class="n">8</span>Escape the ambush <span class="who lucia">Lucia</span></h4>
 <p>Grab a gun they drop, take out the rest and run until you lose them.</p>
+<figure class="shot"><img src="shots/pc-8.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Escape the ambush"></figure>
 <button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
 <div class="vid" hidden></div>
 </div></li>
@@ -273,7 +287,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-9"><span class="n">9</span>Go to the precinct <span class="who lucia">Lucia</span></h4>
 <p>Get on the bike and ride south down the highway.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-9.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to the precinct"></figure>
+<button class="see" type="button" data-t="7993" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:13:13</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -285,7 +300,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-10"><span class="n">10</span>Escape the precinct</h4>
 <p>Follow Fitzroy out of the cell and left down the hall.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-10.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Escape the precinct"></figure>
+<button class="see" type="button" data-t="8130" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:15:30</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-11">
@@ -294,7 +310,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-11"><span class="n">11</span>Barricade the door</h4>
 <p>In the room on the left, shut the door and push a locker in front of it.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-11.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Barricade the door"></figure>
+<button class="see" type="button" data-t="8160" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:16:00</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-12">
@@ -303,7 +320,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-12"><span class="n">12</span>Escape upstairs</h4>
 <p>Follow the path up. Shoving a gang member off the stairs gets you his gun.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-12.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Escape upstairs"></figure>
+<button class="see" type="button" data-t="8204" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:16:44</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-13">
@@ -313,7 +331,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-pc-13"><span class="n">13</span>Go to the east exit</h4>
 <p>Head east, checking side rooms and stairs as you go.</p>
 <p class="note warn"><b>Watch out</b>You start with one magazine. Take ammo from every body.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-13.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to the east exit"></figure>
+<button class="see" type="button" data-t="8226" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:06</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-14">
@@ -322,7 +341,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-14"><span class="n">14</span>Escape over the railing</h4>
 <p>In the far room, run to the railing and go over.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-14.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Escape over the railing"></figure>
+<button class="see" type="button" data-t="8254" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:34</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-15">
@@ -331,7 +351,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-15"><span class="n">15</span>Go to the armory</h4>
 <p>Turn back and follow Fitzroy into the room on the right.</p>
-<button class="see" type="button" data-t="7814" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:14</time></button>
+<figure class="shot"><img src="shots/pc-15.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to the armory"></figure>
+<button class="see" type="button" data-t="8274" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:54</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -344,7 +365,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-pc-16"><span class="n">16</span>Defend the precinct</h4>
 <p>Fitzroy uncuffs you. Use the armory's long guns on enemies in the street and the windows opposite.</p>
 <p class="note tip"><b>Tip</b>Armour and more guns are in the locker from the cutscene.</p>
-<button class="see" type="button" data-t="8274" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:54</time></button>
+<figure class="shot"><img src="shots/pc-16.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Defend the precinct"></figure>
+<button class="see" type="button" data-t="8346" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:19:06</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-17">
@@ -353,7 +375,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-17"><span class="n">17</span>Clear a path to the warehouse</h4>
 <p>Beat the enemies outside, then go down the alley to the open warehouse door.</p>
-<button class="see" type="button" data-t="8274" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:54</time></button>
+<figure class="shot"><img src="shots/pc-17.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Clear a path to the warehouse"></figure>
+<button class="see" type="button" data-t="8422" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:20:22</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-18">
@@ -362,7 +385,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-18"><span class="n">18</span>Survive the NOOSE assault</h4>
 <p>Fitzroy is shot at the door. Kill the first rush, then hold the door as trucks bring more.</p>
-<button class="see" type="button" data-t="8274" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:17:54</time></button>
+<figure class="shot"><img src="shots/pc-18.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Survive the NOOSE assault"></figure>
+<button class="see" type="button" data-t="8541" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:22:21</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -375,7 +399,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-pc-19"><span class="n">19</span>Get to Jason</h4>
 <p>Cut through the back yards of Hamlet and dodge the patrol cars.</p>
 <p class="note tip"><b>Tip</b>Being spotted won&#x27;t fail the mission. Keep moving and watch behind houses.</p>
-<button class="see" type="button" data-t="8346" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:19:06</time></button>
+<figure class="shot"><img src="shots/pc-19.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get to Jason"></figure>
+<button class="see" type="button" data-t="8658" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:24:18</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -387,6 +412,7 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-pc-20"><span class="n">20</span>Take out Méndez&#x27;s task force</h4>
 <p>Outside the warehouse, kill every marked enemy.</p>
+<figure class="shot"><img src="shots/pc-20.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Take out Méndez&#x27;s task force"></figure>
 <button class="see" type="button" data-t="8753" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:25:53</time></button>
 <div class="vid" hidden></div>
 </div></li>
@@ -397,7 +423,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-pc-21"><span class="n">21</span>Shoot Méndez</h4>
 <p>He pops out of his truck's roof. Stay in cover while he fires and shoot when he stops. When he ducks back in, clear the new wave and he returns.</p>
 <p class="note tip"><b>Tip</b>Car trunks nearby hold guns, armour and health.</p>
-<button class="see" type="button" data-t="8753" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:25:53</time></button>
+<figure class="shot"><img src="shots/pc-21.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Shoot Méndez"></figure>
+<button class="see" type="button" data-t="8840" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:27:20</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="pc-22">
@@ -407,7 +434,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-pc-22"><span class="n">22</span>Finish Méndez</h4>
 <p>After a scene, finish him off.</p>
 <details class="spoil"><summary>Spoiler: the choice here</summary><p><b>Shoot</b> appears right away and carries on to The End of the Road. <b>Take Deal</b> only shows up if you let Méndez talk for about a minute; GTABase says it ends the story early on a bad ending.</p></details>
-<button class="see" type="button" data-t="8753" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:25:53</time></button>
+<figure class="shot"><img src="shots/pc-22.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Finish Méndez"></figure>
+<button class="see" type="button" data-t="8905" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:28:25</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -422,6 +450,7 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-1"><span class="n">1</span>Choose weapons</h4>
 <p>At Brian's hangar, take what you like, plus body armour and explosives.</p>
+<figure class="shot"><img src="shots/road-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Choose weapons"></figure>
 <button class="see" type="button" data-t="9075" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:31:15</time></button>
 <div class="vid" hidden></div>
 </div></li>
@@ -431,7 +460,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-2"><span class="n">2</span>Leave the area</h4>
 <p>Walk out of the pink zone on the minimap.</p>
-<button class="see" type="button" data-t="9075" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:31:15</time></button>
+<figure class="shot"><img src="shots/road-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Leave the area"></figure>
+<button class="see" type="button" data-t="9135" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:32:15</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -443,6 +473,7 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-3"><span class="n">3</span>Attack the penthouse <span class="who lucia">Lucia</span></h4>
 <p>On the helicopter gun, clear the balconies. Ammo is unlimited.</p>
+<figure class="shot"><img src="shots/road-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Attack the penthouse"></figure>
 <button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
 <div class="vid" hidden></div>
 </div></li>
@@ -452,7 +483,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-4"><span class="n">4</span>Find a way to Giorgio&#x27;s office <span class="who jason">Jason</span></h4>
 <p>Fight to the office at the back of the floor.</p>
-<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<figure class="shot"><img src="shots/road-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Find a way to Giorgio&#x27;s office"></figure>
+<button class="see" type="button" data-t="9378" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:36:18</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-5">
@@ -461,7 +493,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-5"><span class="n">5</span>Use the computer <span class="who jason">Jason</span></h4>
 <p>Go behind the desk. Cal's kit plugs in on its own.</p>
-<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<figure class="shot"><img src="shots/road-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Use the computer"></figure>
+<button class="see" type="button" data-t="9440" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:37:20</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-6">
@@ -470,7 +503,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-6"><span class="n">6</span>Distract the helicopter <span class="who lucia">Lucia</span></h4>
 <p>Shoot down the enemy helicopter.</p>
-<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<figure class="shot"><img src="shots/road-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Distract the helicopter"></figure>
+<button class="see" type="button" data-t="9505" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:38:25</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-7">
@@ -478,8 +512,9 @@ footer li{margin:0 0 4px}
 <label class="box" for="c-road-7"><span class="sr">Done:</span></label>
 <div class="body">
 <h4 id="h-road-7"><span class="n">7</span>Cover Jason <span class="who lucia">Lucia</span></h4>
-<p>Shoot the enemies closing in on him inside.</p>
-<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<p>Use the sniper rifle to pick off the enemies closing in on him inside.</p>
+<figure class="shot"><img src="shots/road-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Cover Jason"></figure>
+<button class="see" type="button" data-t="9555" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:15</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -491,7 +526,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-8"><span class="n">8</span>Get back to Giorgio&#x27;s office <span class="who jason">Jason</span></h4>
 <p>Cross the floor, climb the collapsed section and run past the elevators.</p>
-<button class="see" type="button" data-t="9205" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:33:25</time></button>
+<figure class="shot"><img src="shots/road-8.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get back to Giorgio&#x27;s office"></figure>
+<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-9">
@@ -500,7 +536,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-9"><span class="n">9</span>Retrieve the hard drive <span class="who jason">Jason</span></h4>
 <p>Pick it up off the office floor.</p>
-<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<figure class="shot"><img src="shots/road-9.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Retrieve the hard drive"></figure>
+<button class="see" type="button" data-t="9675" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:41:15</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-10">
@@ -509,7 +546,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-10"><span class="n">10</span>Escape from the helicopter <span class="who lucia">Lucia</span></h4>
 <p>On the crane, run to the far end and jump as it falls.</p>
-<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<figure class="shot"><img src="shots/road-10.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Escape from the helicopter"></figure>
+<button class="see" type="button" data-t="9719" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:41:59</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -521,7 +559,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-11"><span class="n">11</span>Get to Lucia <span class="who jason">Jason</span></h4>
 <p>Drop down the elevator shaft to the garage and kill the enemies shooting at her.</p>
-<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<figure class="shot"><img src="shots/road-11.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get to Lucia"></figure>
+<button class="see" type="button" data-t="9847" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:44:07</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-12">
@@ -530,7 +569,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-12"><span class="n">12</span>Rescue Lucia <span class="who jason">Jason</span></h4>
 <p>Interact with her to pull her from the rubble.</p>
-<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<figure class="shot"><img src="shots/road-12.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Rescue Lucia"></figure>
+<button class="see" type="button" data-t="9880" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:44:40</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-13">
@@ -540,7 +580,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-road-13"><span class="n">13</span>Find a way out <span class="who both">Both</span></h4>
 <p>Switch between both as you clear the garage, then climb up by the blue car.</p>
 <p class="note tip"><b>Tip</b>Spare body armour is on the far side of the garage.</p>
-<button class="see" type="button" data-t="9589" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:49</time></button>
+<figure class="shot"><img src="shots/road-13.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Find a way out"></figure>
+<button class="see" type="button" data-t="9910" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:45:10</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -553,7 +594,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-road-14"><span class="n">14</span>Evade the helicopter</h4>
 <p>Drive around the outside of the building. Then shoot the two gunmen in the helicopter to bring it down.</p>
 <p class="note tip"><b>Tip</b>Keep your speed up; the helicopter struggles to hit a fast car.</p>
-<button class="see" type="button" data-t="9910" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:45:10</time></button>
+<figure class="shot"><img src="shots/road-14.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Evade the helicopter"></figure>
+<button class="see" type="button" data-t="10044" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:47:24</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-15">
@@ -562,7 +604,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-15"><span class="n">15</span>Get in the elevator</h4>
 <p>On the construction site, walk into the elevator.</p>
-<button class="see" type="button" data-t="9910" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:45:10</time></button>
+<figure class="shot"><img src="shots/road-15.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get in the elevator"></figure>
+<button class="see" type="button" data-t="10170" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:49:30</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -574,7 +617,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-16"><span class="n">16</span>Drive to Cal&#x27;s house</h4>
 <p>After the scenes, follow the marker.</p>
-<button class="see" type="button" data-t="9910" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:45:10</time></button>
+<figure class="shot"><img src="shots/road-16.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drive to Cal&#x27;s house"></figure>
+<button class="see" type="button" data-t="10290" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:51:30</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-17">
@@ -583,7 +627,8 @@ footer li{margin:0 0 4px}
 <div class="body">
 <h4 id="h-road-17"><span class="n">17</span>Go to Fleming Key</h4>
 <p>Drive south until the car stops at the police block on the bridge.</p>
-<button class="see" type="button" data-t="10290" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:51:30</time></button>
+<figure class="shot"><img src="shots/road-17.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to Fleming Key"></figure>
+<button class="see" type="button" data-t="10442" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:54:02</time></button>
 <div class="vid" hidden></div>
 </div></li>
 <li class="step" id="road-18">
@@ -593,7 +638,8 @@ footer li{margin:0 0 4px}
 <h4 id="h-road-18"><span class="n">18</span>Make the final choice</h4>
 <p><b>Swim for It</b>: Triangle / Y. <b>No Surrender</b>: R2 / RT.</p>
 <details class="spoil"><summary>Spoiler: what each choice does</summary><p><b>No Surrender</b>: they drive at the roadblock and both are shot, the bad ending. <b>Swim for It</b>: the result depends on your relationship, criminal profile and Family Savings. GTABase says the best ending needs Hot Together, a clean profile and $2 million saved, and a Psycho or Irredeemable profile can make the escape fail. Guides disagree on the exact count of endings.</p></details>
-<button class="see" type="button" data-t="10290" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:51:30</time></button>
+<figure class="shot"><img src="shots/road-18.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Make the final choice"></figure>
+<button class="see" type="button" data-t="10498" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:54:58</time></button>
 <div class="vid" hidden></div>
 </div></li>
 </ol></div>
@@ -621,10 +667,10 @@ footer li{margin:0 0 4px}
       <li><a href="https://thedroidguy.com/gta-6-the-end-of-the-road-mission-1296356">The Droid Guy: The End of the Road</a></li>
       <li><a href="https://stealthygaming.com/gta-6-end-of-the-road/">Stealthy Gaming: The End of the Road, button prompts and endings</a></li>
       <li><a href="https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/">VGC: The End of the Road walkthrough</a></li>
-      <li><a href="https://www.youtube.com/watch?v=hC5NiYXnrxw">ZaFrostPet: Chapter 5 full walkthrough</a> (the See it clips)</li>
+      <li><a href="https://www.youtube.com/watch?v=hC5NiYXnrxw">ZaFrostPet: Chapter 5 full walkthrough</a> (screenshots and See it clips)</li>
       <li><a href="https://www.youtube.com/watch?v=Oz9NL-0fQ6c">GTA Series Videos: final mission 4K stream</a></li>
     </ol>
-    <p>See it clips start at the beginning of each part of ZaFrostPet's video, so the step shows up within that stretch. Times and button prompts are from the guides above. <a href="./">Back to the mission breakdown</a>.</p>
+    <p>Screenshots are frames from ZaFrostPet's walkthrough video, and See it plays that video from the same step. Step details and button prompts are from the guides above. <a href="./">Back to the mission breakdown</a>.</p>
   </div>
 </footer>
 
@@ -667,10 +713,11 @@ footer li{margin:0 0 4px}
     closeAll(s);
     if(open){s.setAttribute('aria-expanded','false');v.hidden=true;v.innerHTML='';return;}
     const title=s.closest('.step').querySelector('h4').childNodes[1].textContent.trim();
-    v.innerHTML='<iframe title="'+title.replace(/"/g,'&quot;')+' gameplay" src="'+VID+'?start='+s.dataset.t+'&autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p>ZaFrostPet\'s walkthrough, from the start of this part. <a href="https://www.youtube.com/watch?v=hC5NiYXnrxw&t='+s.dataset.t+'s">Open on YouTube</a></p>';
+    v.innerHTML='<iframe title="'+title.replace(/"/g,'&quot;')+' gameplay" src="'+VID+'?start='+s.dataset.t+'&autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p>ZaFrostPet\'s walkthrough, from this step. <a href="https://www.youtube.com/watch?v=hC5NiYXnrxw&t='+s.dataset.t+'s">Open on YouTube</a></p>';
     v.hidden=false;s.setAttribute('aria-expanded','true');
     v.scrollIntoView({behavior:'smooth',block:'nearest'});
   });
+  document.addEventListener('click',e=>{const im=e.target.closest('.shot img');if(!im||im.closest('a'))return;const b=im.closest('.body').querySelector('button.see');if(b)b.click();});
   const st=document.querySelector('.streams');
   if(st)st.addEventListener('toggle',()=>{const slot=st.querySelector('.streamslot');if(st.open&&!slot.firstChild)slot.innerHTML='<iframe title="Final missions full stream" src="'+slot.dataset.src+'" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';});
   refresh();
