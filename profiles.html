@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6: Hot Together and Professional vs Running on Empty and Psycho</title>
+<meta name="claude:search" content="A side-by-side comparison of two GTA 6 playthroughs: Jason and Lucia at the top relationship level with Professional criminal profiles, against the lowest relationship with Psycho profiles. It covers police and Focus differences, relationship scenes, the finale's branching choices and every ending each run can reach. Coral sunset header with two colour-coded columns, like a game guide comparison chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Same system as the other pages. Run A (max relationship, Professional) is sea teal; run B (lowest, Psycho) is violet. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150e1b);--ink:light-dark(#1d1326,#f6edf1);--soft:light-dark(#5b4d63,#c4b3c4);--rule:light-dark(#eadde3,#33263b);--panel:light-dark(#ffffff,#1f1527);--tint:light-dark(#fff3ee,#211726);--coral:light-dark(#ff4d6d,#ff5f7c);--sea:light-dark(#08888d,#2cc4c4);--vio:light-dark(#6a3fa6,#b892ff);--sun:light-dark(#f2a100,#ffc23d);--hot:light-dark(#d81f4a,#ff6f8b);--hero1:light-dark(#ff5a72,#7d1c3c);--hero2:light-dark(#ff9a4d,#9c3d22);--heroInk:light-dark(#1d1326,#fff3f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:var(--heroInk);padding:22px 0 28px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;text-decoration:none;margin-right:18px}
+.back:hover{text-decoration:underline}
+.hero h1{font-size:clamp(34px,6.5vw,54px);margin-top:6px;max-width:20ch}
+.lede{font-size:18px;margin:10px 0 0;max-width:62ch}
+.warn{display:inline-block;margin-top:12px;font-size:14.5px;font-weight:700;padding:6px 12px;border-radius:99px;background:color-mix(in srgb,var(--panel) 30%,transparent)}
+.runs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.run{background:var(--panel);color:var(--ink);border-radius:16px;padding:16px 18px;border-top:6px solid var(--c)}
+.run.a{--c:var(--sea)}.run.b{--c:var(--vio)}
+.run h2{font-size:26px}
+.run p{margin:6px 0 0;font-size:15.5px;color:var(--soft)}
+.run .best{margin-top:10px;font-size:15px;color:var(--ink)}
+.run .best b{display:block;font:800 22px/1.1 "Barlow Condensed",sans-serif;color:var(--c)}
+@media(max-width:620px){.runs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="./">&larr; Mission breakdown</a><a class="back" href="finale.html">Finale walkthrough</a>
+    <h1>Two ways to play: how the game changes</h1>
+    <p class="lede">Jason and Lucia at their closest with clean Professional records, against the coldest relationship with both of them Psycho. Here is everything guides have found that plays out differently.</p>
+    <span class="warn">Contains finale spoilers, including how each run ends.</span>
+    <div class="runs">
+      <div class="run a"><h2>Max + Professional</h2><p>Relationship <b>Hot Together</b> (4 of 4). Both Criminal Profiles <b>Professional</b>.</p><p class="best"><b>Family reunited</b>Best ending it can reach, with $2M saved</p></div>
+      <div class="run b"><h2>Lowest + Psycho</h2><p>Relationship <b>Running on Empty</b> (1 of 4). Both Criminal Profiles <b>Psycho</b>.</p><p class="best"><b>Lucia lives, Jason dies</b>Best ending it can reach</p></div>
+    </div>
+  </div>
+</header>
+
+<style>
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav.jump a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;background:var(--tint)}
+nav.jump a:hover,nav.jump a:focus-visible{background:var(--coral);color:#1d1326;outline:none}
+main{padding-bottom:30px}
+section{padding-top:34px}
+section>h2{font-size:clamp(30px,5vw,40px);padding-bottom:8px;border-bottom:3px solid var(--ink)}
+.sub{margin:10px 0 0;color:var(--soft)}
+.grid{margin-top:6px}
+.row{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:0 18px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.row h4{font-size:21px;padding-top:2px}
+.cell{padding-left:14px;border-left:4px solid var(--c)}
+.cell.a{--c:var(--sea)}.cell.b{--c:var(--vio)}
+.cell b{font-weight:700}
+.tag{display:none}
+.colhead{display:none;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:0 18px;margin-top:14px;font:800 18px/1 "Barlow Condensed",sans-serif}
+.colhead span:nth-child(2){color:var(--sea)}.colhead span:nth-child(3){color:var(--vio)}
+@media(min-width:861px){.colhead{display:grid}}
+@media(max-width:860px){.row{grid-template-columns:minmax(0,1fr);gap:8px}.tag{display:block;font:700 13px/1 Barlow,sans-serif;color:var(--c);margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}}
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.path{border-radius:14px;padding:14px 16px;background:var(--tint);border-top:5px solid var(--c)}
+.path.a{--c:var(--sea)}.path.b{--c:var(--vio)}
+.pt{margin:0 0 8px;font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--c)}
+.path ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.path li{font-size:14.5px;font-weight:600;padding:5px 10px;border-radius:99px;background:var(--panel);border:1px solid var(--rule)}
+.path li:not(:last-child)::after{content:"\2192";margin-left:8px;color:var(--soft)}
+.path li.end{background:var(--c);color:var(--bg);border-color:var(--c)}
+@media(max-width:620px){.paths{grid-template-columns:minmax(0,1fr)}}
+.same{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.same li{padding:12px 14px;border-radius:12px;background:var(--tint)}
+</style>
+<nav class="jump" aria-label="Sections"><div class="wrap">
+  <a href="#play">Moment to moment</a><a href="#couple">Day to day</a><a href="#same">Same in both</a><a href="#finale">The finale</a><a href="#endings">Endings</a><a href="#notes">Notes</a>
+</div></nav>
+
+<main><div class="wrap">
+<section id="play"><h2>Moment to moment</h2><p class="sub">The Criminal Profile changes how fights and police work, all game long.</p><div class="colhead" aria-hidden="true"><span></span><span>Max + Professional</span><span>Lowest + Psycho</span></div><div class="grid"><div class="row"><h4>How you get there</h4><div class="cell a"><span class="tag">Max + Professional</span>Stealth, non-lethal takedowns, staying unseen, threatening staff instead of hurting them, and leaving before the police show up.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Killing lots of cops and civilians, killing pets and other animals (hunting doesn't count), driving over gravestones and nasty stunts.</div></div>
+<div class="row"><h4>Profile icon</h4><div class="cell a"><span class="tag">Max + Professional</span>Yellow horned face, the top of five levels.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Light grey horned face, fourth of five.</div></div>
+<div class="row"><h4>Focus refills from</h4><div class="cell a"><span class="tag">Max + Professional</span>Stealth takedowns, non-lethal knockouts and kind acts toward civilians.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Headshots only.</div></div>
+<div class="row"><h4>Surrendering to police</h4><div class="cell a"><span class="tag">Max + Professional</span>Still an option when you're caught.</div><div class="cell b"><span class="tag">Lowest + Psycho</span><b>Gone.</b> No surrender prompt, so you fight or flee.</div></div>
+<div class="row"><h4>How cops react</h4><div class="cell a"><span class="tag">Max + Professional</span>The normal police response.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Far more likely to open fire on sight, and every run-in is a fight to the finish.</div></div>
+<div class="row"><h4>Risk of keeping it up</h4><div class="cell a"><span class="tag">Max + Professional</span>None. You can move freely between the first four levels.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Stay Psycho too long and you slide to <b>Irredeemable</b>: permanent for the playthrough, no Focus bonuses, and worse finale outcomes.</div></div></div></section>
+<section id="couple"><h2>Jason and Lucia, day to day</h2><p class="sub">The relationship changes scenes and moments, not your stats.</p><div class="colhead" aria-hidden="true"><span></span><span>Max + Professional</span><span>Lowest + Psycho</span></div><div class="grid"><div class="row"><h4>Heart icon</h4><div class="cell a"><span class="tag">Max + Professional</span>Flaming heart: <b>Hot Together</b>, 4 of 4.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Broken purple heart: <b>Running on Empty</b>, 1 of 4. It can't go lower on its own.</div></div>
+<div class="row"><h4>Mood in cutscenes</h4><div class="cell a"><span class="tag">Max + Professional</span>Warm and tender: kisses, compliments and fuller versions of key scenes.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Tense and business-only. They sit apart, argue more, and hug and kiss less.</div></div>
+<div class="row"><h4>Texts and calls</h4><div class="cell a"><span class="tag">Max + Professional</span>Friendly back-and-forth on WhatUp.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Curt, short replies.</div></div>
+<div class="row"><h4>After a mission</h4><div class="cell a"><span class="tag">Max + Professional</span>The night can end with the couple heading to the bedroom.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>They sit on the couch and hang out instead.</div></div>
+<div class="row"><h4>Intimate scenes</h4><div class="cell a"><span class="tag">Max + Professional</span>The longest, most explicit versions. At 3 of 4 these fade to black.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>None.</div></div>
+<div class="row"><h4>Extra moments players saw at 4 of 4</h4><div class="cell a"><span class="tag">Max + Professional</span>Your partner may ask to join you in the shower (you can say yes or no). Extra moments also play after a big heist and after a savings milestone.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>None.</div></div>
+<div class="row"><h4>Small story options</h4><div class="cell a"><span class="tag">Max + Professional</span>Every option appears.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Some small options are missing. One player reported Lucia skipping the dress choice at dinner with Brian; not yet confirmed.</div></div></div></section>
+<section id="same"><h2>What stays the same</h2><p class="sub">Neither run is harder to play through.</p><ul class="same"><li>Every story mission is playable in both runs, and they stay partners in crime until the finale.</li><li>Combat, stats, money and each character&#x27;s special abilities are identical.</li><li>Your partner helps the same way on joint jobs: covering you, crowd control, shooting tires and carrying extra loot.</li></ul></section>
+<section id="finale"><h2>The finale, side by side</h2><p class="sub">Chapter 5 is where the two runs really split.</p><div class="paths">
+  <div class="path a"><p class="pt">Max + Professional</p><ol><li>Hug at Abe's</li><li>Shoot Méndez</li><li>The End of the Road</li><li>Bridge: Swim for It</li><li class="end">Family reunited, with $2M saved</li></ol></div>
+  <div class="path b"><p class="pt">Lowest + Psycho</p><ol><li>Split up at Abe's</li><li>Méndez</li><li>Elevator shootout</li><li>Lucia: Stay Down</li><li class="end">Lucia lives, Jason dies</li></ol></div>
+</div><div class="colhead" aria-hidden="true"><span></span><span>Max + Professional</span><span>Lowest + Psycho</span></div><div class="grid"><div class="row"><h4>The talk outside Abe&#x27;s office</h4><div class="cell a"><span class="tag">Max + Professional</span>No choice. A hug and a joke about minivans, then you go in.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>You pick <b>Stay together</b> or <b>Split up</b>. Split up and the heart drops to <b>Breakdown</b>, they walk in as exes and the rest of the finale has new lines between them.</div></div>
+<div class="row"><h4>Méndez on the armored truck</h4><div class="cell a"><span class="tag">Max + Professional</span>Shoot. Guides report Jason shoots Méndez himself at this level, even if you wait.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Shoot appears first. Wait about a minute and <b>Take Deal</b> appears too.</div></div>
+<div class="row"><h4>Where the story ends</h4><div class="cell a"><span class="tag">Max + Professional</span>The End of the Road, ending at the police roadblock on the bridge.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Split up: a construction-site elevator in the city, not the bridge. Stayed together: the bridge, or the swamp if you took the deal.</div></div>
+<div class="row"><h4>The last prompt</h4><div class="cell a"><span class="tag">Max + Professional</span><b>Swim for It</b> (Triangle / Y) or <b>No Surrender</b> (R2 / RT).</div><div class="cell b"><span class="tag">Lowest + Psycho</span>Split up: police open fire as the elevator doors open because Jason is Psycho. Lucia picks <b>Stay Down</b> or <b>Defend Jason</b>.</div></div>
+<div class="row"><h4>Does Swim for It work?</h4><div class="cell a"><span class="tag">Max + Professional</span>Yes. Jason tells Lucia to keep her gun down and the escape works.</div><div class="cell b"><span class="tag">Lowest + Psycho</span>No. A Violent-or-worse profile on either character gets both of them shot.</div></div></div></section>
+
+<style>
+.ends{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.ends h3{font-size:24px;color:var(--c);margin-bottom:8px}
+.ends .a{--c:var(--sea)}.ends .b{--c:var(--vio)}
+.ends ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ends li{padding:12px 14px;border-radius:12px;background:var(--tint);border-left:5px solid var(--k)}
+.ends li.good{--k:var(--sea)}.ends li.ok{--k:var(--sun)}.ends li.bad{--k:var(--hot)}
+.ends .how{display:block;font:800 19px/1.15 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0 0;font-size:14px;color:var(--soft)}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--k)}
+.key .g{--k:var(--sea)}.key .o{--k:var(--sun)}.key .x{--k:var(--hot)}
+@media(max-width:760px){.ends{grid-template-columns:minmax(0,1fr)}}
+.notes{margin:14px 0 0;padding-left:1.2em}
+.notes li{margin:0 0 8px;max-width:75ch}
+footer{border-top:1px solid var(--rule);margin-top:40px;padding:26px 0 40px;color:var(--soft);font-size:14.5px}
+footer h2{font-size:22px;color:var(--ink);margin-bottom:8px}
+footer ol{padding-left:1.2em;margin:0 0 12px}
+footer li{margin:0 0 4px}
+</style>
+<section id="endings">
+  <h2>Endings each run can reach</h2>
+  <p class="sub">Spoilers. The finale has no saving between its two missions, so make a manual save before Protective Custody.</p>
+  <p class="key"><span class="g">Both live</span><span class="o">One survives or one is locked up</span><span class="x">Both die</span></p>
+  <div class="ends">
+    <div class="a"><h3>Max + Professional</h3><ul><li class="good"><b class="how">Swim for It, $2M saved</b><span><b>Best ending.</b> Lucia jumps alone and takes a deal, Jason is arrested and later released, and the family is reunited.</span></li>
+<li class="ok"><b class="how">Swim for It, under $2M</b><span>Lucia escapes and takes the deal. Jason stays in prison.</span></li>
+<li class="bad"><b class="how">No Surrender</b><span>They drive at the roadblock and both die.</span></li></ul></div>
+    <div class="b"><h3>Lowest + Psycho</h3><ul><li class="ok"><b class="how">Split up, then Stay Down</b><span><b>Best this run can do.</b> SWAT kills Jason. Lucia survives, takes the prosecutor's deal and is released.</span></li>
+<li class="bad"><b class="how">Split up, then Defend Jason</b><span>You play Lucia against a five-star SWAT line you can't beat. Both die.</span></li>
+<li class="bad"><b class="how">Together, Swim for It</b><span>Both are shot on the bridge. With $2M saved, a short epilogue sends the money to Lucia's family for their son.</span></li>
+<li class="bad"><b class="how">Together, No Surrender</b><span>They drive at the roadblock and both die.</span></li>
+<li class="bad"><b class="how">Together, take Méndez&#x27;s deal</b><span>Méndez drives them into the swamp and kills them both.</span></li></ul></div>
+  </div>
+</section>
+
+<section id="notes">
+  <h2>Good to know</h2>
+  <ul class="notes">
+    <li><b>Jason and Lucia each have their own profile.</b> This page assumes both match. On the bridge, either one being Violent or worse ruins Swim for It. At the elevator after a breakup, Jason's profile decides whether police open fire.</li>
+    <li><b>Hardened is close to Professional</b> in day-to-day play, but most guides say the best ending needs both characters Professional.</li>
+    <li><b>The breakup is only offered at 1 or 2 of 4.</b> A Running on Empty couple can still choose to stay together; the "together" endings above cover that.</li>
+    <li><b>Guides disagree on some details:</b> the exact savings cut-offs, whether Méndez's deal can be taken at a high relationship, and the name of the 2 of 4 level ("Not So Hot" or "Partners in Crime").</li>
+    <li><b>After the credits</b> you return to just before Protective Custody, so one save lets you see both runs' finales once your profile and relationship are set up.</li>
+  </ul>
+</section>
+</div></main>
+
+<footer>
+  <div class="wrap">
+    <h2>Sources</h2>
+    <ol>
+      <li><a href="https://www.redbull.com/us-en/gta-6-criminal-profile-levels-explained">Red Bull: Criminal Profile levels explained</a></li>
+      <li><a href="https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/">VGC: All Criminal Profiles explained</a></li>
+      <li><a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/">PC Gamer: How Jason and Lucia's relationship works</a></li>
+      <li><a href="https://conquestcapped.com/guides/gta-6/relationships/">Conquest Capped: Relationship levels and romance</a></li>
+      <li><a href="https://www.gtaboom.com/gta-6-sex-nudity-and-relationships-the-complete-guide-97c2">GTA BOOM: Relationships guide</a></li>
+      <li><a href="https://gulfnews.com/technology/gta-6-what-happens-if-jason-and-lucia-stay-just-friends-the-ending-you-may-miss-1.500757610">Gulf News: What happens if Jason and Lucia stay just friends</a></li>
+      <li><a href="https://thegameswiki.com/gta6/wiki/endings">The Games Wiki: Endings</a></li>
+      <li><a href="https://overgear.com/guides/gta-6/endings/">Overgear: GTA 6 endings</a></li>
+      <li><a href="https://egw.news/gaming/news/38848/all-8-gta-6-endings-and-how-to-get-the-best-one-KBlx_49ta">EGW: All 8 endings</a></li>
+      <li><a href="https://www.gameleap.com/articles/gta-6-endings-best-ending">GameLeap: Endings guide</a></li>
+    </ol>
+    <p>Details come from the guides above and may change as players find more. <a href="./">Mission breakdown</a> &middot; <a href="finale.html">Finale walkthrough</a></p>
+  </div>
+</footer>
+</body>
+</html>
