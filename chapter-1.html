@@ -1,0 +1,1900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Chapter 1 Walkthrough: Just Like Paradise</title>
+<meta name="description" content="Step-by-step GTA 6 Chapter 1 walkthrough with a tick box, screenshot and video clip for every step of every mission.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150e1b);--ink:light-dark(#1d1326,#f6edf1);--soft:light-dark(#5b4d63,#c4b3c4);--rule:light-dark(#eadde3,#33263b);--panel:light-dark(#ffffff,#1f1527);--tint:light-dark(#fff3ee,#211726);--coral:light-dark(#ff4d6d,#ff5f7c);--sea:light-dark(#08888d,#2cc4c4);--sun:light-dark(#f2a100,#ffc23d);--hot:light-dark(#d81f4a,#ff6f8b);--hero1:light-dark(#ff5a72,#7d1c3c);--hero2:light-dark(#ff9a4d,#9c3d22);--heroInk:light-dark(#1d1326,#fff3f5);--done:light-dark(#0a7a5a,#3ad69f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:820px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.hero{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:var(--heroInk);padding:16px 0 24px}
+.chnav{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;background:color-mix(in srgb,var(--panel) 25%,transparent)}
+.chnav a[aria-current]{background:var(--ink);color:var(--bg)}
+.chnav a.home{background:none;padding-left:0}
+.chnav .soon{display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:99px;font-weight:700;font-size:15px;opacity:.55;border:1.5px dashed currentColor}
+.pn.soon{background:var(--tint);color:var(--soft)}
+.hero h1{font-size:clamp(34px,7vw,54px);margin-top:12px}
+.hero .kick{font:800 18px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 0}
+.lede{font-size:18px;margin:10px 0 0;max-width:60ch}
+.facts0{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-weight:600}
+.facts0 b{font:800 22px/1 "Barlow Condensed",sans-serif;margin-right:4px}
+.bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:10px 14px;padding-top:10px;padding-bottom:10px}
+.prog{flex:1;display:grid;gap:5px}
+.prog p{margin:0;font-size:14px;color:var(--soft)}
+.prog p b{color:var(--ink);font-variant-numeric:tabular-nums}
+.track{height:10px;border-radius:99px;background:var(--rule);overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--coral),var(--sun));border-radius:99px;transition:width .3s}
+.btn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:999px;border:0;font:700 15px Barlow,sans-serif;cursor:pointer;background:var(--ink);color:var(--bg)}
+.btn.ghost{background:none;color:var(--soft);padding:8px 10px}
+.btn.ghost[data-armed]{color:var(--hot)}
+.btn:focus-visible,.see:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+@media(max-width:520px){.btn{padding:8px 12px}}
+.jump{border-bottom:1px solid var(--rule)}
+.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:thin}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:38px;padding:4px 12px;border-radius:99px;background:var(--tint);font-weight:600;font-size:14.5px;text-decoration:none}
+.jump a.alldone{background:color-mix(in srgb,var(--done) 18%,transparent);text-decoration:line-through}
+main{padding:8px 0 40px}
+.mission{margin-top:34px}
+.mhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:10px;border-bottom:3px solid var(--ink)}
+.num{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:800 15px/1 "Barlow Condensed",sans-serif;color:var(--soft);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.chip{font:700 12px/1 Barlow,sans-serif;padding:4px 8px;border-radius:99px;text-transform:none;letter-spacing:0}
+.chip.opt{background:color-mix(in srgb,var(--sea) 20%,transparent);color:var(--ink)}
+.chip.miss{background:var(--hot);color:#fff}
+.chip.quick{background:var(--rule);color:var(--ink)}
+.mhead h2{font-size:clamp(28px,5.5vw,40px)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:8px 0 0;font-size:15px;color:var(--soft)}
+.count{flex:none;margin:0;font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--soft);font-variant-numeric:tabular-nums}
+.count b{color:var(--ink);font-size:28px}
+.count.all,.count.all b{color:var(--done)}
+.who{font:700 13px/1 Barlow,sans-serif;padding:4px 9px;border-radius:99px;white-space:nowrap;color:var(--ink)}
+.who.lucia{background:color-mix(in srgb,var(--coral) 22%,transparent)}
+.who.jason{background:color-mix(in srgb,var(--sea) 22%,transparent)}
+.who.both{background:color-mix(in srgb,var(--sun) 28%,transparent)}
+h4 .who{vertical-align:3px;margin-left:4px}
+.brief{padding-top:10px}
+.sum{margin:0;font-size:17px;max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 16px;margin:10px 0 0}
+.facts dt{font:700 12px/1 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--soft)}
+.facts dd{margin:3px 0 0;font-size:15px}
+.note{display:flex;gap:8px;font-size:15px;padding:6px 10px;border-radius:8px;width:fit-content;max-width:100%;margin:8px 0 0}
+.note b{flex:none;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+.note.tip{background:color-mix(in srgb,var(--sea) 14%,transparent)}
+.note.tip b{color:var(--sea)}
+.note.warn{background:color-mix(in srgb,var(--sun) 20%,transparent)}
+.note.warn b{color:light-dark(#9a5b00,var(--sun))}
+.spoil{margin-top:8px;border:1px solid var(--rule);border-radius:10px;background:var(--tint);max-width:62ch}
+.spoil summary{cursor:pointer;font-weight:700;padding:11px 14px;min-height:44px}
+.spoil p{padding:0 14px 12px;margin:0}
+.stepsbox{margin-top:12px}
+.stepsbox>summary{cursor:pointer;display:flex;align-items:center;gap:10px;min-height:44px;font:800 20px/1 "Barlow Condensed",sans-serif;padding:6px 0;border-bottom:1px solid var(--rule)}
+.stepsbox>summary .sc{font:600 14px Barlow,sans-serif;color:var(--soft)}
+.steps{list-style:none;margin:0;padding:0}
+.step{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 10px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.ck{position:absolute;opacity:0;width:1px;height:1px}
+.box{grid-column:1;grid-row:1;display:grid;place-items:center;width:52px;height:52px;margin-top:-6px;cursor:pointer;border-radius:12px}
+.box::before{content:"";width:30px;height:30px;border:2.5px solid var(--ink);border-radius:9px;background:var(--panel);transition:background .15s,border-color .15s}
+.box::after{content:"";position:absolute;width:9px;height:17px;border:solid #fff;border-width:0 3.5px 3.5px 0;transform:translate(0,-2px) rotate(45deg) scale(0);transition:transform .15s}
+.box:hover::before{border-color:var(--coral)}
+.ck:focus-visible+.box{outline:2px solid var(--sea);outline-offset:-2px}
+.ck:checked+.box::before{background:var(--done);border-color:var(--done)}
+.ck:checked+.box::after{transform:translate(0,-2px) rotate(45deg) scale(1)}
+.body{grid-column:2}
+.step h4{font-size:21px;line-height:1.15}
+.n{display:inline-block;min-width:1.5em;color:var(--soft);font-weight:600}
+.step p{margin:4px 0 0;max-width:62ch}
+.step.done h4{color:var(--soft);text-decoration:line-through;text-decoration-thickness:2px}
+.step.done .body>p,.step.done .note,.step.done .see{opacity:.55}
+.step.next{background:linear-gradient(90deg,color-mix(in srgb,var(--coral) 12%,transparent),transparent 70%);border-radius:12px}
+.step.next::before{content:"Up next";position:absolute;right:0;top:10px;font:700 12px/1 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--hot)}
+.step.next .box::before{border-color:var(--coral)}
+.shot{margin:10px 0 0;max-width:560px}
+.shot img{display:block;width:100%;height:auto;border-radius:10px;background:var(--rule);cursor:pointer}
+.step.done .shot,.step:has(.see[aria-expanded=true]) .shot{display:none}
+.see{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:6px;padding:6px 14px 6px 10px;border-radius:99px;border:1.5px solid var(--rule);background:var(--panel);color:var(--ink);font:700 15px Barlow,sans-serif;cursor:pointer}
+.see:hover{border-color:var(--ink)}
+.see[aria-expanded=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.see .play{width:0;height:0;border-left:9px solid var(--coral);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.see time{font-weight:600;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+.see[aria-expanded=true] time{color:inherit;opacity:.75}
+.vid{margin-top:10px}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.vid p{font-size:13.5px;color:var(--soft);margin:6px 0 0}
+.mission.complete .mhead h2::after{content:" \2713";color:var(--done)}
+.after{margin:30px 0 0;padding:16px;border-radius:12px;background:var(--tint)}
+.after h2{font-size:26px;margin-bottom:6px}
+.pnrow{display:flex;justify-content:space-between;gap:10px;margin-top:30px}
+.pn{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+footer{border-top:1px solid var(--rule);padding:26px 0 40px;color:var(--soft);font-size:14.5px;margin-top:30px}
+footer p{margin:0 0 8px}
+@media(max-width:520px){.step{grid-template-columns:46px minmax(0,1fr);gap:0 6px}.box{width:46px;height:46px}.step h4{font-size:19.5px}.step.next::before{top:4px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav class="chnav" aria-label="Chapters"><a class="home" href="./">&larr; Home</a><a href="chapter-1.html" aria-current="page">Ch 1</a><span class="soon" title="Coming soon">Ch 2</span><span class="soon" title="Coming soon">Ch 3</span><span class="soon" title="Coming soon">Ch 4</span><span class="soon" title="Coming soon">Ch 5</span><a href="finale.html">Finale</a></nav>
+    <p class="kick">Chapter 1</p>
+    <h1>Just Like Paradise</h1>
+    <p class="lede">Jason's life in the Keys, Lucia's release and the job that sends them running. Every mission, step by step.</p>
+    <ul class="facts0"><li><b>30</b>missions</li><li><b>146</b>steps</li><li><b>~7 hours</b>to play</li></ul>
+  </div>
+</header>
+<div class="bar"><div class="wrap">
+  <div class="prog"><p><b id="doneN">0</b> of 146 steps done</p>
+    <div class="track" role="progressbar" aria-label="Steps done" aria-valuemin="0" aria-valuemax="146" aria-valuenow="0"><div class="fill" id="fill"></div></div></div>
+  <button class="btn" type="button" id="nextBtn">Next step</button>
+  <button class="btn ghost" type="button" id="reset">Reset</button>
+</div></div>
+<nav class="jump" aria-label="Missions"><div class="wrap"><a href="#c1-00">Prologue</a><a href="#c1-01">Gone Fishing</a><a href="#c1-02">Gear Up</a><a href="#c1-03">Lab Fees</a><a href="#c1-04">Just a Scratch</a><a href="#c1-05">Unwanted Attention</a><a href="#c1-06">Pipework</a><a href="#c1-07">Shirley&#x27;s Rum</a><a href="#c1-08">The Scooter</a><a href="#c1-09">Hey Arnold!</a><a href="#c1-10">Island Dreams</a><a href="#c1-11">Feng Shui</a><a href="#c1-12">Lucia&#x27;s errands</a><a href="#c1-13">Coming Home</a><a href="#c1-14">Clean Up</a><a href="#c1-15">Buck Me</a><a href="#c1-16">Down to Earth</a><a href="#c1-17">Savings</a><a href="#c1-18">Lost Drugs</a><a href="#c1-19">Day Release</a><a href="#c1-20">Clear Skies</a><a href="#c1-21">Building a Life</a><a href="#c1-22">Swamped</a><a href="#c1-23">Don Gone</a><a href="#c1-24">Donnie&#x27;s Drugs</a><a href="#c1-25">Recalibration</a><a href="#c1-26">Ring the Bell!</a><a href="#c1-27">Tourist Trap</a><a href="#c1-28">Home Sweet Home</a><a href="#c1-29">Discharge Time</a></div></nav>
+<main><div class="wrap">
+
+<section class="mission" id="c1-00" aria-labelledby="c1-00-h">
+<div class="mhead"><div><p class="num">Mission 1</p><h2 id="c1-00-h">Prologue</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~15 min</span></p></div><p class="count" data-group="c1-00"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">Lucia's counselling session at Hamlet Prison turns into a flashback of the robbery that put her there.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-00-1">
+<input type="checkbox" class="ck" id="c-c1-00-1" data-id="c1-00-1" aria-labelledby="h-c1-00-1">
+<label class="box" for="c-c1-00-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-00-1"><span class="n">1</span>Talk to your cellmates</h4>
+<p>Turn from the cell window, look at a cellmate and use the talk prompt.</p>
+<figure class="shot"><img src="shots/c1-00-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Talk to your cellmates"></figure>
+<button class="see" type="button" data-t="430" data-v="Zh6VrJuW_i8" data-c="GTA Series Videos" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>7:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-00-2">
+<input type="checkbox" class="ck" id="c-c1-00-2" data-id="c1-00-2" aria-labelledby="h-c1-00-2">
+<label class="box" for="c-c1-00-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-00-2"><span class="n">2</span>Go with the prison guard</h4>
+<p>Follow CO Wilson past the phones to the counsellor's office. A flashback starts.</p>
+<figure class="shot"><img src="shots/c1-00-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go with the prison guard"></figure>
+<button class="see" type="button" data-t="560" data-v="Zh6VrJuW_i8" data-c="GTA Series Videos" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>9:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-00-3">
+<input type="checkbox" class="ck" id="c-c1-00-3" data-id="c1-00-3" aria-labelledby="h-c1-00-3">
+<label class="box" for="c-c1-00-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-00-3"><span class="n">3</span>Threaten the teller and grab the cash</h4>
+<p>Aim at the teller, threaten him and take the cash. When a bystander grabs Lucia, follow the button prompt to shake them off.</p>
+<figure class="shot"><img src="shots/c1-00-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Threaten the teller and grab the cash"></figure>
+<button class="see" type="button" data-t="690" data-v="Zh6VrJuW_i8" data-c="GTA Series Videos" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>11:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-00-4">
+<input type="checkbox" class="ck" id="c-c1-00-4" data-id="c1-00-4" aria-labelledby="h-c1-00-4">
+<label class="box" for="c-c1-00-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-00-4"><span class="n">4</span>Lose the cops</h4>
+<p>Run through the dark and keep out of the search area on the minimap.</p>
+<p class="note tip"><b>Tip</b>You can&#x27;t actually escape. Lucia is always arrested, and the mission still counts as complete.</p>
+<figure class="shot"><img src="shots/c1-00-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Lose the cops"></figure>
+<button class="see" type="button" data-t="880" data-v="Zh6VrJuW_i8" data-c="GTA Series Videos" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>14:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-01" aria-labelledby="c1-01-h">
+<div class="mhead"><div><p class="num">Mission 2</p><h2 id="c1-01-h">Gone Fishing</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~38 min</span></p></div><p class="count" data-group="c1-01"><b>0</b> / 6</p></div>
+<div class="brief"><p class="sum">A smuggling run for Brian goes wrong and Jason has to pull Donnie out of a Kingfisher camp.</p><dl class="facts"><div><dt>Reward</dt><dd>Jason's house in Key Lento</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">6 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-01-1">
+<input type="checkbox" class="ck" id="c-c1-01-1" data-id="c1-01-1" aria-labelledby="h-c1-01-1">
+<label class="box" for="c-c1-01-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-01-1"><span class="n">1</span>Follow the plane and collect the packages</h4>
+<p>Follow the drop plane in the boat and pick up each package it drops.</p>
+<figure class="shot"><img src="shots/c1-01-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Follow the plane and collect the packages"></figure>
+<button class="see" type="button" data-t="0" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>0:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-01-2">
+<input type="checkbox" class="ck" id="c-c1-01-2" data-id="c1-01-2" aria-labelledby="h-c1-01-2">
+<label class="box" for="c-c1-01-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-01-2"><span class="n">2</span>Search the camp for Donnie</h4>
+<p>Sneak in and knock guards out from behind to stay quiet.</p>
+<p class="note tip"><b>Tip</b>Shoot legs rather than heads if you want to keep a clean Professional profile.</p>
+<figure class="shot"><img src="shots/c1-01-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Search the camp for Donnie"></figure>
+<button class="see" type="button" data-t="558" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>9:18</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-01-3">
+<input type="checkbox" class="ck" id="c-c1-01-3" data-id="c1-01-3" aria-labelledby="h-c1-01-3">
+<label class="box" for="c-c1-01-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-01-3"><span class="n">3</span>Get into the shack and untie Donnie</h4>
+<p>Find a way into the shack and free him.</p>
+<figure class="shot"><img src="shots/c1-01-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get into the shack and untie Donnie"></figure>
+<button class="see" type="button" data-t="760" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>12:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-01-4">
+<input type="checkbox" class="ck" id="c-c1-01-4" data-id="c1-01-4" aria-labelledby="h-c1-01-4">
+<label class="box" for="c-c1-01-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-01-4"><span class="n">4</span>Head to the plane</h4>
+<p>Run down the dock and get into the seaplane.</p>
+<figure class="shot"><img src="shots/c1-01-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Head to the plane"></figure>
+<button class="see" type="button" data-t="1000" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>16:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-01-5">
+<input type="checkbox" class="ck" id="c-c1-01-5" data-id="c1-01-5" aria-labelledby="h-c1-01-5">
+<label class="box" for="c-c1-01-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-01-5"><span class="n">5</span>Fly back to Brian&#x27;s Marina</h4>
+<p>Land on the water near the docks, slowing down as you come in.</p>
+<figure class="shot"><img src="shots/c1-01-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Fly back to Brian&#x27;s Marina"></figure>
+<button class="see" type="button" data-t="1150" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>19:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-01-6">
+<input type="checkbox" class="ck" id="c-c1-01-6" data-id="c1-01-6" aria-labelledby="h-c1-01-6">
+<label class="box" for="c-c1-01-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-01-6"><span class="n">6</span>Drive to your house</h4>
+<p>Take the truck home to Jason's house in Key Lento.</p>
+<figure class="shot"><img src="shots/c1-01-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drive to your house"></figure>
+<button class="see" type="button" data-t="1556" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>25:56</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-02" aria-labelledby="c1-02-h">
+<div class="mhead"><div><p class="num">Mission 3</p><h2 id="c1-02-h">Gear Up</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~6 min</span></p></div><p class="count" data-group="c1-02"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Pick up a longarm at the Ammu-Nation near Jason's house.</p><dl class="facts"><div><dt>Reward</dt><dd>A longarm of your choice</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-02-1">
+<input type="checkbox" class="ck" id="c-c1-02-1" data-id="c1-02-1" aria-labelledby="h-c1-02-1">
+<label class="box" for="c-c1-02-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-02-1"><span class="n">1</span>Buy a longarm</h4>
+<p>Talk to Andrew at the counter and pick a shotgun or rifle. You can probably only afford the shotgun.</p>
+<figure class="shot"><img src="shots/c1-02-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Buy a longarm"></figure>
+<button class="see" type="button" data-t="2270" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>37:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-02-2">
+<input type="checkbox" class="ck" id="c-c1-02-2" data-id="c1-02-2" aria-labelledby="h-c1-02-2">
+<label class="box" for="c-c1-02-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-02-2"><span class="n">2</span>Deal with the Kingfishers outside</h4>
+<p>Three Kingfishers pull up as you leave. Fight them off or get away; either way the mission ends.</p>
+<figure class="shot"><img src="shots/c1-02-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Deal with the Kingfishers outside"></figure>
+<button class="see" type="button" data-t="2560" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>42:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-03" aria-labelledby="c1-03-h">
+<div class="mhead"><div><p class="num">Mission 4</p><h2 id="c1-03-h">Lab Fees</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~4 min</span></p></div><p class="count" data-group="c1-03"><b>0</b> / 3</p></div>
+<div class="brief"><p class="sum">Collect Brian's rent from a gift shop that fronts an acid lab, and take product when the clerk can't pay.</p><dl class="facts"><div><dt>Reward</dt><dd>$600, paid later to the mailbox outside Jason's house</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">3 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-03-1">
+<input type="checkbox" class="ck" id="c-c1-03-1" data-id="c1-03-1" aria-labelledby="h-c1-03-1">
+<label class="box" for="c-c1-03-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-03-1"><span class="n">1</span>Get the acid and call Brian</h4>
+<p>Call Brian at the locked boutique first, then go in. Punch the clerk once and he offers acid instead of cash. Leave with the bag and ring Brian.</p>
+<p class="note tip"><b>Tip</b>The lab keypad code is 0420.</p>
+<figure class="shot"><img src="shots/c1-03-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get the acid and call Brian"></figure>
+<button class="see" type="button" data-t="2628" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>43:48</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-03-2">
+<input type="checkbox" class="ck" id="c-c1-03-2" data-id="c1-03-2" aria-labelledby="h-c1-03-2">
+<label class="box" for="c-c1-03-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-03-2"><span class="n">2</span>Stash the acid in Brian&#x27;s lockup</h4>
+<p>Enter the lockup with code 7700 and leave the acid in the stash.</p>
+<figure class="shot"><img src="shots/c1-03-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Stash the acid in Brian&#x27;s lockup"></figure>
+<button class="see" type="button" data-t="2800" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>46:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-03-3">
+<input type="checkbox" class="ck" id="c-c1-03-3" data-id="c1-03-3" aria-labelledby="h-c1-03-3">
+<label class="box" for="c-c1-03-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-03-3"><span class="n">3</span>Leave the bag inside</h4>
+<p>Put the bag down inside the lockup to finish.</p>
+<figure class="shot"><img src="shots/c1-03-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Leave the bag inside"></figure>
+<button class="see" type="button" data-t="2830" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>47:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-04" aria-labelledby="c1-04-h">
+<div class="mhead"><div><p class="num">Mission 5</p><h2 id="c1-04-h">Just a Scratch</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~3 min</span></p></div><p class="count" data-group="c1-04"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Take the Ganado to Joey at Coastal Auto Care.</p><dl class="facts"><div><dt>Reward</dt><dd>Free engine repair and respray</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-04-1">
+<input type="checkbox" class="ck" id="c-c1-04-1" data-id="c1-04-1" aria-labelledby="h-c1-04-1">
+<label class="box" for="c-c1-04-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-04-1"><span class="n">1</span>Talk to Joey and drive into the garage</h4>
+<p>Speak to Joey outside, then drive in.</p>
+<figure class="shot"><img src="shots/c1-04-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Talk to Joey and drive into the garage"></figure>
+<button class="see" type="button" data-t="2875" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>47:55</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-04-2">
+<input type="checkbox" class="ck" id="c-c1-04-2" data-id="c1-04-2" aria-labelledby="h-c1-04-2">
+<label class="box" for="c-c1-04-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-04-2"><span class="n">2</span>Restore the engine and respray</h4>
+<p>Pick Full Engine for the free repair, then Cosmetics > Respray for any colour.</p>
+<figure class="shot"><img src="shots/c1-04-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Restore the engine and respray"></figure>
+<button class="see" type="button" data-t="2960" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>49:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-05" aria-labelledby="c1-05-h">
+<div class="mhead"><div><p class="num">Mission 6</p><h2 id="c1-05-h">Unwanted Attention</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~21 min</span></p></div><p class="count" data-group="c1-05"><b>0</b> / 8</p></div>
+<div class="brief"><p class="sum">Cal and Jason recover a payment hidden in a Phoenix at the Hamlet police impound.</p><dl class="facts"><div><dt>Reward</dt><dd>Police scanner app and $150</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">8 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-05-1">
+<input type="checkbox" class="ck" id="c-c1-05-1" data-id="c1-05-1" aria-labelledby="h-c1-05-1">
+<label class="box" for="c-c1-05-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-05-1"><span class="n">1</span>Talk to Cal on the beach</h4>
+<p>Find Cal on the beach in the north of Key Lento.</p>
+<figure class="shot"><img src="shots/c1-05-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Talk to Cal on the beach"></figure>
+<button class="see" type="button" data-t="3055" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>50:55</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-05-2">
+<input type="checkbox" class="ck" id="c-c1-05-2" data-id="c1-05-2" aria-labelledby="h-c1-05-2">
+<label class="box" for="c-c1-05-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-05-2"><span class="n">2</span>Drive to the impound with Cal</h4>
+<p>Head to the police impound in Hamlet.</p>
+<figure class="shot"><img src="shots/c1-05-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drive to the impound with Cal"></figure>
+<button class="see" type="button" data-t="3200" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>53:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-05-3">
+<input type="checkbox" class="ck" id="c-c1-05-3" data-id="c1-05-3" aria-labelledby="h-c1-05-3">
+<label class="box" for="c-c1-05-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-05-3"><span class="n">3</span>Find the Phoenix in the impound</h4>
+<p>Stay out of sight. Knocking out guards alerts the police.</p>
+<figure class="shot"><img src="shots/c1-05-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Find the Phoenix in the impound"></figure>
+<button class="see" type="button" data-t="3480" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>58:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-05-4">
+<input type="checkbox" class="ck" id="c-c1-05-4" data-id="c1-05-4" aria-labelledby="h-c1-05-4">
+<label class="box" for="c-c1-05-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-05-4"><span class="n">4</span>Lose the cops</h4>
+<p>Get out of the search area on the minimap: cut corners, go off-road, then speed down a straight.</p>
+<p class="note tip"><b>Tip</b>Hold Circle / B while driving to duck behind the wheel and be harder to spot.</p>
+<figure class="shot"><img src="shots/c1-05-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Lose the cops"></figure>
+<button class="see" type="button" data-t="3640" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:00:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-05-5">
+<input type="checkbox" class="ck" id="c-c1-05-5" data-id="c1-05-5" aria-labelledby="h-c1-05-5">
+<label class="box" for="c-c1-05-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-05-5"><span class="n">5</span>Respray the Phoenix</h4>
+<p>Take it through the Pay 'n' Spray.</p>
+<figure class="shot"><img src="shots/c1-05-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Respray the Phoenix"></figure>
+<button class="see" type="button" data-t="3900" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:05:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-05-6">
+<input type="checkbox" class="ck" id="c-c1-05-6" data-id="c1-05-6" aria-labelledby="h-c1-05-6">
+<label class="box" for="c-c1-05-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-05-6"><span class="n">6</span>Deliver it to Brian&#x27;s garage and collect the cash</h4>
+<p>Drop the car off and pick up the money.</p>
+<figure class="shot"><img src="shots/c1-05-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Deliver it to Brian&#x27;s garage and collect the cash"></figure>
+<button class="see" type="button" data-t="4080" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:08:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-05-7">
+<input type="checkbox" class="ck" id="c-c1-05-7" data-id="c1-05-7" aria-labelledby="h-c1-05-7">
+<label class="box" for="c-c1-05-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-05-7"><span class="n">7</span>Lower your recognition</h4>
+<p>Toggle your hat and glasses in the menu to look less like the wanted driver.</p>
+<figure class="shot"><img src="shots/c1-05-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Lower your recognition"></figure>
+<button class="see" type="button" data-t="4180" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:09:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-05-8">
+<input type="checkbox" class="ck" id="c-c1-05-8" data-id="c1-05-8" aria-labelledby="h-c1-05-8">
+<label class="box" for="c-c1-05-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-05-8"><span class="n">8</span>Buy an outfit at the gun store</h4>
+<p>Pick up new clothes to finish.</p>
+<figure class="shot"><img src="shots/c1-05-8.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Buy an outfit at the gun store"></figure>
+<button class="see" type="button" data-t="4250" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:10:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-06" aria-labelledby="c1-06-h">
+<div class="mhead"><div><p class="num">Mission 7</p><h2 id="c1-06-h">Pipework</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~5 min</span></p></div><p class="count" data-group="c1-06"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">Collect rent from Mandy, one of Brian's tenants, and fix her sink while you're there.</p><dl class="facts"><div><dt>Reward</dt><dd>Macizo Cigar</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-06-1">
+<input type="checkbox" class="ck" id="c-c1-06-1" data-id="c1-06-1" aria-labelledby="h-c1-06-1">
+<label class="box" for="c-c1-06-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-06-1"><span class="n">1</span>Follow Mandy</h4>
+<p>Meet her at the house and follow her in.</p>
+<figure class="shot"><img src="shots/c1-06-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Follow Mandy"></figure>
+<button class="see" type="button" data-t="4321" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:12:01</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-06-2">
+<input type="checkbox" class="ck" id="c-c1-06-2" data-id="c1-06-2" aria-labelledby="h-c1-06-2">
+<label class="box" for="c-c1-06-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-06-2"><span class="n">2</span>Pick up the plunger</h4>
+<p>It's on the bathroom floor across from the bedroom.</p>
+<figure class="shot"><img src="shots/c1-06-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Pick up the plunger"></figure>
+<button class="see" type="button" data-t="4380" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:13:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-06-3">
+<input type="checkbox" class="ck" id="c-c1-06-3" data-id="c1-06-3" aria-labelledby="h-c1-06-3">
+<label class="box" for="c-c1-06-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-06-3"><span class="n">3</span>Fix the sink</h4>
+<p>Use the plunger, then the wrench on the pipe, following the prompts.</p>
+<figure class="shot"><img src="shots/c1-06-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Fix the sink"></figure>
+<button class="see" type="button" data-t="4440" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:14:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-06-4">
+<input type="checkbox" class="ck" id="c-c1-06-4" data-id="c1-06-4" aria-labelledby="h-c1-06-4">
+<label class="box" for="c-c1-06-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-06-4"><span class="n">4</span>Grab the cigar outside</h4>
+<p>Pick the cigar up off the street as you leave; it's the only reward.</p>
+<p class="note warn"><b>Watch out</b>The cigar is gone once you leave the area.</p>
+<figure class="shot"><img src="shots/c1-06-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Grab the cigar outside"></figure>
+<button class="see" type="button" data-t="4600" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:16:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-07" aria-labelledby="c1-07-h">
+<div class="mhead"><div><p class="num">Mission 8<span class="chip opt">Optional</span><span class="chip miss">Missable</span></p><h2 id="c1-07-h">Get Shirley&#x27;s Rum</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~3 min</span></p></div><p class="count" data-group="c1-07"><b>0</b> / 3</p></div>
+<div class="brief"><p class="sum">Fetch rum for Shirley, Jason's neighbour.</p><dl class="facts"><div><dt>Reward</dt><dd>Focus increase and a Professional profile boost</dd></div></dl><p class="note warn"><b>Watch out</b>Chapter 1 only. It disappears once you start Tourist Trap.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">3 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-07-1">
+<input type="checkbox" class="ck" id="c-c1-07-1" data-id="c1-07-1" aria-labelledby="h-c1-07-1">
+<label class="box" for="c-c1-07-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-07-1"><span class="n">1</span>Talk to Shirley</h4>
+<p>She asks you to get her rum.</p>
+<figure class="shot"><img src="shots/c1-07-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Talk to Shirley"></figure>
+<button class="see" type="button" data-t="4648" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:17:28</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-07-2">
+<input type="checkbox" class="ck" id="c-c1-07-2" data-id="c1-07-2" aria-labelledby="h-c1-07-2">
+<label class="box" for="c-c1-07-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-07-2"><span class="n">2</span>Ask the clerk for Shirley&#x27;s rum</h4>
+<p>At Three Sheets Liquor, look at the clerk and ask for it.</p>
+<p class="note tip"><b>Tip</b>Ask about the bird noises out back to unlock an exotic animals robbery for later.</p>
+<figure class="shot"><img src="shots/c1-07-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Ask the clerk for Shirley&#x27;s rum"></figure>
+<button class="see" type="button" data-t="4727" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:18:47</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-07-3">
+<input type="checkbox" class="ck" id="c-c1-07-3" data-id="c1-07-3" aria-labelledby="h-c1-07-3">
+<label class="box" for="c-c1-07-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-07-3"><span class="n">3</span>Give it to Shirley</h4>
+<p>Bring the rum back to her.</p>
+<figure class="shot"><img src="shots/c1-07-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Give it to Shirley"></figure>
+<button class="see" type="button" data-t="4779" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:19:39</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-08" aria-labelledby="c1-08-h">
+<div class="mhead"><div><p class="num">Mission 9<span class="chip opt">Optional</span><span class="chip miss">Missable</span></p><h2 id="c1-08-h">Steal the Scooter</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~4 min</span></p></div><p class="count" data-group="c1-08"><b>0</b> / 3</p></div>
+<div class="brief"><p class="sum">Shirley wants you to steal her neighbour Peggy's mobility scooter.</p><p class="note warn"><b>Watch out</b>Chapter 1 only. Needs Get Shirley&#x27;s Rum done first.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">3 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-08-1">
+<input type="checkbox" class="ck" id="c-c1-08-1" data-id="c1-08-1" aria-labelledby="h-c1-08-1">
+<label class="box" for="c-c1-08-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-08-1"><span class="n">1</span>Head to Peggy&#x27;s house</h4>
+<p>Swim across the water or drive round by road.</p>
+<figure class="shot"><img src="shots/c1-08-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Head to Peggy&#x27;s house"></figure>
+<button class="see" type="button" data-t="4846" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:20:46</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-08-2">
+<input type="checkbox" class="ck" id="c-c1-08-2" data-id="c1-08-2" aria-labelledby="h-c1-08-2">
+<label class="box" for="c-c1-08-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-08-2"><span class="n">2</span>Steal Peggy&#x27;s scooter</h4>
+<p>Peggy can't see well. Ignore her or lie to her, then get on.</p>
+<figure class="shot"><img src="shots/c1-08-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Steal Peggy&#x27;s scooter"></figure>
+<button class="see" type="button" data-t="4927" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:22:07</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-08-3">
+<input type="checkbox" class="ck" id="c-c1-08-3" data-id="c1-08-3" aria-labelledby="h-c1-08-3">
+<label class="box" for="c-c1-08-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-08-3"><span class="n">3</span>Park it inside Shirley&#x27;s house</h4>
+<p>Shirley opens the porch door; ride the scooter straight in.</p>
+<figure class="shot"><img src="shots/c1-08-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Park it inside Shirley&#x27;s house"></figure>
+<button class="see" type="button" data-t="5019" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:23:39</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-09" aria-labelledby="c1-09-h">
+<div class="mhead"><div><p class="num">Mission 10</p><h2 id="c1-09-h">Hey Arnold!</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~16 min</span></p></div><p class="count" data-group="c1-09"><b>0</b> / 5</p></div>
+<div class="brief"><p class="sum">Brian's broker Arnold has gone quiet after a run-in with the Kingfishers. Jason and Cal track him down.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">5 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-09-1">
+<input type="checkbox" class="ck" id="c-c1-09-1" data-id="c1-09-1" aria-labelledby="h-c1-09-1">
+<label class="box" for="c-c1-09-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-09-1"><span class="n">1</span>Meet Brian at the pool bar</h4>
+<p>Starts with Brian's call a few minutes after Pipework.</p>
+<figure class="shot"><img src="shots/c1-09-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Meet Brian at the pool bar"></figure>
+<button class="see" type="button" data-t="5229" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:27:09</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-09-2">
+<input type="checkbox" class="ck" id="c-c1-09-2" data-id="c1-09-2" aria-labelledby="h-c1-09-2">
+<label class="box" for="c-c1-09-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-09-2"><span class="n">2</span>Drive to the liquor store</h4>
+<p>Follow the marker.</p>
+<figure class="shot"><img src="shots/c1-09-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drive to the liquor store"></figure>
+<button class="see" type="button" data-t="5300" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:28:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-09-3">
+<input type="checkbox" class="ck" id="c-c1-09-3" data-id="c1-09-3" aria-labelledby="h-c1-09-3">
+<label class="box" for="c-c1-09-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-09-3"><span class="n">3</span>Find Arnold at the radar station</h4>
+<p>Drive out to the radar station.</p>
+<figure class="shot"><img src="shots/c1-09-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Find Arnold at the radar station"></figure>
+<button class="see" type="button" data-t="5500" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:31:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-09-4">
+<input type="checkbox" class="ck" id="c-c1-09-4" data-id="c1-09-4" aria-labelledby="h-c1-09-4">
+<label class="box" for="c-c1-09-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-09-4"><span class="n">4</span>Chase Arnold</h4>
+<p>Shoot from the car to stop his bike escort. Slowing time (L3 + R3) helps you aim.</p>
+<figure class="shot"><img src="shots/c1-09-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Chase Arnold"></figure>
+<button class="see" type="button" data-t="5700" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:35:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-09-5">
+<input type="checkbox" class="ck" id="c-c1-09-5" data-id="c1-09-5" aria-labelledby="h-c1-09-5">
+<label class="box" for="c-c1-09-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-09-5"><span class="n">5</span>Decide what to do with Arnold</h4>
+<p>Kill him or let him go. Either way he leaves the story.</p>
+<figure class="shot"><img src="shots/c1-09-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Decide what to do with Arnold"></figure>
+<button class="see" type="button" data-t="5950" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:39:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-10" aria-labelledby="c1-10-h">
+<div class="mhead"><div><p class="num">Mission 11</p><h2 id="c1-10-h">Island Dreams</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~18 min</span></p></div><p class="count" data-group="c1-10"><b>0</b> / 7</p></div>
+<div class="brief"><p class="sum">Kenton runs a bachelor-party dive as cover for treasure hunting.</p><dl class="facts"><div><dt>Reward</dt><dd>$400 and treasure hunting</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">7 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-10-1">
+<input type="checkbox" class="ck" id="c-c1-10-1" data-id="c1-10-1" aria-labelledby="h-c1-10-1">
+<label class="box" for="c-c1-10-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-10-1"><span class="n">1</span>Talk to Kenton</h4>
+<p>He's in the Island Dreams dive shop by the beach.</p>
+<figure class="shot"><img src="shots/c1-10-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Talk to Kenton"></figure>
+<button class="see" type="button" data-t="6166" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:42:46</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-10-2">
+<input type="checkbox" class="ck" id="c-c1-10-2" data-id="c1-10-2" aria-labelledby="h-c1-10-2">
+<label class="box" for="c-c1-10-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-10-2"><span class="n">2</span>Go to the diving spot</h4>
+<p>Take the boat out to the marker.</p>
+<figure class="shot"><img src="shots/c1-10-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to the diving spot"></figure>
+<button class="see" type="button" data-t="6300" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:45:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-10-3">
+<input type="checkbox" class="ck" id="c-c1-10-3" data-id="c1-10-3" aria-labelledby="h-c1-10-3">
+<label class="box" for="c-c1-10-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-10-3"><span class="n">3</span>Put on scuba gear and lead the group through the trench</h4>
+<p>Change into the gear and swim ahead of the party.</p>
+<figure class="shot"><img src="shots/c1-10-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Put on scuba gear and lead the group through the trench"></figure>
+<button class="see" type="button" data-t="6450" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:47:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-10-4">
+<input type="checkbox" class="ck" id="c-c1-10-4" data-id="c1-10-4" aria-labelledby="h-c1-10-4">
+<label class="box" for="c-c1-10-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-10-4"><span class="n">4</span>Search for treasure near the wreck</h4>
+<p>Pick the metal detector from the bottom-right of the weapon wheel and aim it until the light turns green.</p>
+<figure class="shot"><img src="shots/c1-10-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Search for treasure near the wreck"></figure>
+<button class="see" type="button" data-t="6600" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:50:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-10-5">
+<input type="checkbox" class="ck" id="c-c1-10-5" data-id="c1-10-5" aria-labelledby="h-c1-10-5">
+<label class="box" for="c-c1-10-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-10-5"><span class="n">5</span>Find all three chests</h4>
+<p>They sit outside the wreck; look for the gold chest icon on the seabed.</p>
+<figure class="shot"><img src="shots/c1-10-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Find all three chests"></figure>
+<button class="see" type="button" data-t="6750" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:52:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-10-6">
+<input type="checkbox" class="ck" id="c-c1-10-6" data-id="c1-10-6" aria-labelledby="h-c1-10-6">
+<label class="box" for="c-c1-10-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-10-6"><span class="n">6</span>Rescue Dobbs</h4>
+<p>Lift the grate trapping him, then use the harpoon on the shark.</p>
+<p class="note tip"><b>Tip</b>Hit the shark twice to save Dobbs. If he dies there&#x27;s no lasting effect, only different dialogue.</p>
+<figure class="shot"><img src="shots/c1-10-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Rescue Dobbs"></figure>
+<button class="see" type="button" data-t="6900" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:55:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-10-7">
+<input type="checkbox" class="ck" id="c-c1-10-7" data-id="c1-10-7" aria-labelledby="h-c1-10-7">
+<label class="box" for="c-c1-10-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-10-7"><span class="n">7</span>Take the group back to the boat</h4>
+<p>Swim back up and board.</p>
+<figure class="shot"><img src="shots/c1-10-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Take the group back to the boat"></figure>
+<button class="see" type="button" data-t="7050" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:57:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-11" aria-labelledby="c1-11-h">
+<div class="mhead"><div><p class="num">Mission 12</p><h2 id="c1-11-h">Feng Shui</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~19 min</span></p></div><p class="count" data-group="c1-11"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">Jason and Cal rearrange the house before Lucia comes home.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-11-1">
+<input type="checkbox" class="ck" id="c-c1-11-1" data-id="c1-11-1" aria-labelledby="h-c1-11-1">
+<label class="box" for="c-c1-11-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-11-1"><span class="n">1</span>Sit on the couch with Cal</h4>
+<p>Go inside and join him.</p>
+<figure class="shot"><img src="shots/c1-11-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Sit on the couch with Cal"></figure>
+<button class="see" type="button" data-t="7248" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:00:48</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-11-2">
+<input type="checkbox" class="ck" id="c-c1-11-2" data-id="c1-11-2" aria-labelledby="h-c1-11-2">
+<label class="box" for="c-c1-11-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-11-2"><span class="n">2</span>Move the furniture</h4>
+<p>Shift the TV, coffee table, couch and chair where Cal says.</p>
+<p class="note tip"><b>Tip</b>Moving the coffee table again changes nothing; Cal has you put it back where it was.</p>
+<figure class="shot"><img src="shots/c1-11-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Move the furniture"></figure>
+<button class="see" type="button" data-t="7480" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:04:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-11-3">
+<input type="checkbox" class="ck" id="c-c1-11-3" data-id="c1-11-3" aria-labelledby="h-c1-11-3">
+<label class="box" for="c-c1-11-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-11-3"><span class="n">3</span>Play Tenebrae Lux</h4>
+<p>You can't beat it; it ends on its own.</p>
+<figure class="shot"><img src="shots/c1-11-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Play Tenebrae Lux"></figure>
+<button class="see" type="button" data-t="7780" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:09:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-11-4">
+<input type="checkbox" class="ck" id="c-c1-11-4" data-id="c1-11-4" aria-labelledby="h-c1-11-4">
+<label class="box" for="c-c1-11-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-11-4"><span class="n">4</span>Play Street Trash III</h4>
+<p>You can't win this one either. Dying is the quickest way through.</p>
+<figure class="shot"><img src="shots/c1-11-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Play Street Trash III"></figure>
+<button class="see" type="button" data-t="7900" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:11:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-12" aria-labelledby="c1-12-h">
+<div class="mhead"><div><p class="num">Mission 13<span class="chip opt">Optional</span></p><h2 id="c1-12-h">Lucia&#x27;s release errands</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~11 min</span></p></div><p class="count" data-group="c1-12"><b>0</b> / 8</p></div>
+<div class="brief"><p class="sum">Five small jobs to get the house ready. Each one helps your relationship with Lucia.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">8 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-12-1">
+<input type="checkbox" class="ck" id="c-c1-12-1" data-id="c1-12-1" aria-labelledby="h-c1-12-1">
+<label class="box" for="c-c1-12-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-12-1"><span class="n">1</span>Buy groceries</h4>
+<p>Pick them up at the store.</p>
+<figure class="shot"><img src="shots/c1-12-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Buy groceries"></figure>
+<button class="see" type="button" data-t="8375" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:19:35</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-12-2">
+<input type="checkbox" class="ck" id="c-c1-12-2" data-id="c1-12-2" aria-labelledby="h-c1-12-2">
+<label class="box" for="c-c1-12-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-12-2"><span class="n">2</span>Buy flowers</h4>
+<p>Get a bunch from the flower stall.</p>
+<figure class="shot"><img src="shots/c1-12-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Buy flowers"></figure>
+<button class="see" type="button" data-t="8511" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:21:51</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-12-3">
+<input type="checkbox" class="ck" id="c-c1-12-3" data-id="c1-12-3" aria-labelledby="h-c1-12-3">
+<label class="box" for="c-c1-12-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-12-3"><span class="n">3</span>Get the chop</h4>
+<p>Get a haircut.</p>
+<figure class="shot"><img src="shots/c1-12-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get the chop"></figure>
+<button class="see" type="button" data-t="8570" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:22:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-12-4">
+<input type="checkbox" class="ck" id="c-c1-12-4" data-id="c1-12-4" aria-labelledby="h-c1-12-4">
+<label class="box" for="c-c1-12-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-12-4"><span class="n">4</span>Get Lucia&#x27;s clothes</h4>
+<p>Collect her clothes from Andy. Keep them in the trunk; Lucia changes into them at the bar later.</p>
+<figure class="shot"><img src="shots/c1-12-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get Lucia&#x27;s clothes"></figure>
+<button class="see" type="button" data-t="8642" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:24:02</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-12-5">
+<input type="checkbox" class="ck" id="c-c1-12-5" data-id="c1-12-5" aria-labelledby="h-c1-12-5">
+<label class="box" for="c-c1-12-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-12-5"><span class="n">5</span>Drop off the groceries</h4>
+<p>Put them away at home.</p>
+<figure class="shot"><img src="shots/c1-12-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drop off the groceries"></figure>
+<button class="see" type="button" data-t="8779" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:26:19</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-12-6">
+<input type="checkbox" class="ck" id="c-c1-12-6" data-id="c1-12-6" aria-labelledby="h-c1-12-6">
+<label class="box" for="c-c1-12-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-12-6"><span class="n">6</span>Buy Lucia a necklace</h4>
+<p>Buy it at the jewellery shop.</p>
+<p class="note tip"><b>Tip</b>Keep the necklace in mind: it can be pawned in Chapter 2.</p>
+<figure class="shot"><img src="shots/c1-12-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Buy Lucia a necklace"></figure>
+<button class="see" type="button" data-t="8828" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:27:08</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-12-7">
+<input type="checkbox" class="ck" id="c-c1-12-7" data-id="c1-12-7" aria-labelledby="h-c1-12-7">
+<label class="box" for="c-c1-12-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-12-7"><span class="n">7</span>Sleep</h4>
+<p>Go to bed and wait for the call.</p>
+<figure class="shot"><img src="shots/c1-12-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Sleep"></figure>
+<button class="see" type="button" data-t="8890" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:28:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-12-8">
+<input type="checkbox" class="ck" id="c-c1-12-8" data-id="c1-12-8" aria-labelledby="h-c1-12-8">
+<label class="box" for="c-c1-12-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-12-8"><span class="n">8</span>Go to Lucia</h4>
+<p>Head out when she calls.</p>
+<figure class="shot"><img src="shots/c1-12-8.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to Lucia"></figure>
+<button class="see" type="button" data-t="8957" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:29:17</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-13" aria-labelledby="c1-13-h">
+<div class="mhead"><div><p class="num">Mission 14</p><h2 id="c1-13-h">Coming Home</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~42 min</span></p></div><p class="count" data-group="c1-13"><b>0</b> / 9</p></div>
+<div class="brief"><p class="sum">Lucia is released from Hamlet Correctional, and the night ends at the Rusty Anchor.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">9 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-13-1">
+<input type="checkbox" class="ck" id="c-c1-13-1" data-id="c1-13-1" aria-labelledby="h-c1-13-1">
+<label class="box" for="c-c1-13-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-1"><span class="n">1</span>Wait for Lucia&#x27;s call</h4>
+<p>Do the five errands first if you want the relationship boost.</p>
+<figure class="shot"><img src="shots/c1-13-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Wait for Lucia&#x27;s call"></figure>
+<button class="see" type="button" data-t="9511" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:38:31</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-13-2">
+<input type="checkbox" class="ck" id="c-c1-13-2" data-id="c1-13-2" aria-labelledby="h-c1-13-2">
+<label class="box" for="c-c1-13-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-2"><span class="n">2</span>Pick Lucia up at the prison</h4>
+<p>Drive to Hamlet Correctional.</p>
+<figure class="shot"><img src="shots/c1-13-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Pick Lucia up at the prison"></figure>
+<button class="see" type="button" data-t="9700" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:41:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-13-3">
+<input type="checkbox" class="ck" id="c-c1-13-3" data-id="c1-13-3" aria-labelledby="h-c1-13-3">
+<label class="box" for="c-c1-13-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-3"><span class="n">3</span>Drive to the Rusty Anchor</h4>
+<p>Take her to the bar.</p>
+<figure class="shot"><img src="shots/c1-13-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drive to the Rusty Anchor"></figure>
+<button class="see" type="button" data-t="9950" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:45:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-13-4">
+<input type="checkbox" class="ck" id="c-c1-13-4" data-id="c1-13-4" aria-labelledby="h-c1-13-4">
+<label class="box" for="c-c1-13-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-4"><span class="n">4</span>Order two drinks</h4>
+<p>Buy two Pindayho beers for $6 and grab the second off the counter.</p>
+<figure class="shot"><img src="shots/c1-13-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Order two drinks"></figure>
+<button class="see" type="button" data-t="10450" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:54:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-13-5">
+<input type="checkbox" class="ck" id="c-c1-13-5" data-id="c1-13-5" aria-labelledby="h-c1-13-5">
+<label class="box" for="c-c1-13-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-5"><span class="n">5</span>Meet up with Lucia and your friends</h4>
+<p>Find her once you have the drinks.</p>
+<figure class="shot"><img src="shots/c1-13-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Meet up with Lucia and your friends"></figure>
+<button class="see" type="button" data-t="10600" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:56:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-13-6">
+<input type="checkbox" class="ck" id="c-c1-13-6" data-id="c1-13-6" aria-labelledby="h-c1-13-6">
+<label class="box" for="c-c1-13-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-6"><span class="n">6</span>Dance with Lucia</h4>
+<p>Join her on the floor.</p>
+<figure class="shot"><img src="shots/c1-13-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Dance with Lucia"></figure>
+<button class="see" type="button" data-t="10800" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:00:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-13-7">
+<input type="checkbox" class="ck" id="c-c1-13-7" data-id="c1-13-7" aria-labelledby="h-c1-13-7">
+<label class="box" for="c-c1-13-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-7"><span class="n">7</span>Play pool with Mattia</h4>
+<p>Grab a cue and take a game.</p>
+<figure class="shot"><img src="shots/c1-13-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Play pool with Mattia"></figure>
+<button class="see" type="button" data-t="11400" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:10:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-13-8">
+<input type="checkbox" class="ck" id="c-c1-13-8" data-id="c1-13-8" aria-labelledby="h-c1-13-8">
+<label class="box" for="c-c1-13-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-8"><span class="n">8</span>Deal with D-Man</h4>
+<p>Block by pressing the button as attackers start to turn their shoulders.</p>
+<figure class="shot"><img src="shots/c1-13-8.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Deal with D-Man"></figure>
+<button class="see" type="button" data-t="11500" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:11:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-13-9">
+<input type="checkbox" class="ck" id="c-c1-13-9" data-id="c1-13-9" aria-labelledby="h-c1-13-9">
+<label class="box" for="c-c1-13-9"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-13-9"><span class="n">9</span>Follow Lucia</h4>
+<p>Head out with her to end the night.</p>
+<figure class="shot"><img src="shots/c1-13-9.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Follow Lucia"></figure>
+<button class="see" type="button" data-t="11700" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:15:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-14" aria-labelledby="c1-14-h">
+<div class="mhead"><div><p class="num">Mission 15</p><h2 id="c1-14-h">Clean Up After Donnie</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~8 min</span></p></div><p class="count" data-group="c1-14"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">A package from Donnie's botched run is sending a signal near a fishing spot in Hamlet.</p><dl class="facts"><div><dt>Reward</dt><dd>$600, paid later to the mailbox</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-14-1">
+<input type="checkbox" class="ck" id="c-c1-14-1" data-id="c1-14-1" aria-labelledby="h-c1-14-1">
+<label class="box" for="c-c1-14-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-14-1"><span class="n">1</span>Search the fishing spot for the package</h4>
+<p>The fisherman on the dock points you to it on the shore.</p>
+<figure class="shot"><img src="shots/c1-14-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Search the fishing spot for the package"></figure>
+<button class="see" type="button" data-t="12020" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:20:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-14-2">
+<input type="checkbox" class="ck" id="c-c1-14-2" data-id="c1-14-2" aria-labelledby="h-c1-14-2">
+<label class="box" for="c-c1-14-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-14-2"><span class="n">2</span>Examine the package</h4>
+<p>It's under the roof by the water.</p>
+<figure class="shot"><img src="shots/c1-14-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Examine the package"></figure>
+<button class="see" type="button" data-t="12100" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:21:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-14-3">
+<input type="checkbox" class="ck" id="c-c1-14-3" data-id="c1-14-3" aria-labelledby="h-c1-14-3">
+<label class="box" for="c-c1-14-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-14-3"><span class="n">3</span>Clear the shack and take the cocaine</h4>
+<p>Three Kingfishers guard the shack downriver. Deal with them, then go in.</p>
+<figure class="shot"><img src="shots/c1-14-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Clear the shack and take the cocaine"></figure>
+<button class="see" type="button" data-t="12200" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:23:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-14-4">
+<input type="checkbox" class="ck" id="c-c1-14-4" data-id="c1-14-4" aria-labelledby="h-c1-14-4">
+<label class="box" for="c-c1-14-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-14-4"><span class="n">4</span>Take the boat to Donnie&#x27;s trailer</h4>
+<p>Drop the bag in the container at Donnie's.</p>
+<figure class="shot"><img src="shots/c1-14-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Take the boat to Donnie&#x27;s trailer"></figure>
+<button class="see" type="button" data-t="12350" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:25:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-15" aria-labelledby="c1-15-h">
+<div class="mhead"><div><p class="num">Mission 16</p><h2 id="c1-15-h">Buck Me</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~5 min</span></p></div><p class="count" data-group="c1-15"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">Lucia needs a bank account. Meet her at the Fleeca bank.</p><dl class="facts"><div><dt>Reward</dt><dd>BuckMe banking app</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-15-1">
+<input type="checkbox" class="ck" id="c-c1-15-1" data-id="c1-15-1" aria-labelledby="h-c1-15-1">
+<label class="box" for="c-c1-15-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-15-1"><span class="n">1</span>Meet Lucia at the Fleeca bank</h4>
+<p>It's the branch in Key Lento.</p>
+<figure class="shot"><img src="shots/c1-15-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Meet Lucia at the Fleeca bank"></figure>
+<button class="see" type="button" data-t="12515" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:28:35</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-15-2">
+<input type="checkbox" class="ck" id="c-c1-15-2" data-id="c1-15-2" aria-labelledby="h-c1-15-2">
+<label class="box" for="c-c1-15-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-15-2"><span class="n">2</span>Ask about setting up an account</h4>
+<p>Talk to the teller.</p>
+<figure class="shot"><img src="shots/c1-15-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Ask about setting up an account"></figure>
+<button class="see" type="button" data-t="12580" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:29:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-15-3">
+<input type="checkbox" class="ck" id="c-c1-15-3" data-id="c1-15-3" aria-labelledby="h-c1-15-3">
+<label class="box" for="c-c1-15-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-15-3"><span class="n">3</span>Speak to the manager</h4>
+<p>Sit down with him to open it.</p>
+<figure class="shot"><img src="shots/c1-15-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Speak to the manager"></figure>
+<button class="see" type="button" data-t="12650" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:30:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-15-4">
+<input type="checkbox" class="ck" id="c-c1-15-4" data-id="c1-15-4" aria-labelledby="h-c1-15-4">
+<label class="box" for="c-c1-15-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-15-4"><span class="n">4</span>Open BuckMe and move money to Family Savings</h4>
+<p>Use the new app on your phone.</p>
+<p class="note tip"><b>Tip</b>Family Savings can&#x27;t be withdrawn, but it can&#x27;t be lost either. Cash you carry is lost if you die.</p>
+<figure class="shot"><img src="shots/c1-15-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Open BuckMe and move money to Family Savings"></figure>
+<button class="see" type="button" data-t="12750" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:32:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-16" aria-labelledby="c1-16-h">
+<div class="mhead"><div><p class="num">Mission 17</p><h2 id="c1-16-h">Down to Earth</h2>
+<p class="meta"><span class="who jason">Jason and Lucia</span><span>~20 min</span></p></div><p class="count" data-group="c1-16"><b>0</b> / 8</p></div>
+<div class="brief"><p class="sum">Brian's smuggling run by seaplane, with Lucia along.</p><dl class="facts"><div><dt>Reward</dt><dd>Combat Focus and Lucia's first meditation spot</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">8 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-16-1">
+<input type="checkbox" class="ck" id="c-c1-16-1" data-id="c1-16-1" aria-labelledby="h-c1-16-1">
+<label class="box" for="c-c1-16-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-16-1"><span class="n">1</span>Follow Brian</h4>
+<p>Meet him at his marina office.</p>
+<figure class="shot"><img src="shots/c1-16-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Follow Brian"></figure>
+<button class="see" type="button" data-t="12816" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:33:36</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-16-2">
+<input type="checkbox" class="ck" id="c-c1-16-2" data-id="c1-16-2" aria-labelledby="h-c1-16-2">
+<label class="box" for="c-c1-16-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-16-2"><span class="n">2</span>Clean the boat</h4>
+<p>Hold the pressure-washer prompt until all the green grime is gone.</p>
+<figure class="shot"><img src="shots/c1-16-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Clean the boat"></figure>
+<button class="see" type="button" data-t="12950" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:35:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-16-3">
+<input type="checkbox" class="ck" id="c-c1-16-3" data-id="c1-16-3" aria-labelledby="h-c1-16-3">
+<label class="box" for="c-c1-16-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-16-3"><span class="n">3</span>Fly to Bobcat Bay and land near the boat</h4>
+<p>Set the seaplane down on the water.</p>
+<figure class="shot"><img src="shots/c1-16-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Fly to Bobcat Bay and land near the boat"></figure>
+<button class="see" type="button" data-t="13100" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:38:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-16-4">
+<input type="checkbox" class="ck" id="c-c1-16-4" data-id="c1-16-4" aria-labelledby="h-c1-16-4">
+<label class="box" for="c-c1-16-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-16-4"><span class="n">4</span>Take out the crew on the boat</h4>
+<p>Shoot arms and legs to keep a Professional profile, or go lethal; either works.</p>
+<figure class="shot"><img src="shots/c1-16-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Take out the crew on the boat"></figure>
+<button class="see" type="button" data-t="13350" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:42:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-16-5">
+<input type="checkbox" class="ck" id="c-c1-16-5" data-id="c1-16-5" aria-labelledby="h-c1-16-5">
+<label class="box" for="c-c1-16-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-16-5"><span class="n">5</span>Land near each drop</h4>
+<p>Three drops. Lucia throws the third from the air when the coastguard turns up.</p>
+<figure class="shot"><img src="shots/c1-16-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Land near each drop"></figure>
+<button class="see" type="button" data-t="13450" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:44:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-16-6">
+<input type="checkbox" class="ck" id="c-c1-16-6" data-id="c1-16-6" aria-labelledby="h-c1-16-6">
+<label class="box" for="c-c1-16-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-16-6"><span class="n">6</span>Land near the dock</h4>
+<p>Bring the plane in.</p>
+<figure class="shot"><img src="shots/c1-16-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Land near the dock"></figure>
+<button class="see" type="button" data-t="13650" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:47:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-16-7">
+<input type="checkbox" class="ck" id="c-c1-16-7" data-id="c1-16-7" aria-labelledby="h-c1-16-7">
+<label class="box" for="c-c1-16-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-16-7"><span class="n">7</span>Hide the drugs in the shed</h4>
+<p>Stash them in the washing machine under the house.</p>
+<figure class="shot"><img src="shots/c1-16-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Hide the drugs in the shed"></figure>
+<button class="see" type="button" data-t="13760" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:49:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-16-8">
+<input type="checkbox" class="ck" id="c-c1-16-8" data-id="c1-16-8" aria-labelledby="h-c1-16-8">
+<label class="box" for="c-c1-16-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-16-8"><span class="n">8</span>Support Lucia</h4>
+<p>Back her up while her parole officer visits.</p>
+<figure class="shot"><img src="shots/c1-16-8.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Support Lucia"></figure>
+<button class="see" type="button" data-t="13900" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:51:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-17" aria-labelledby="c1-17-h">
+<div class="mhead"><div><p class="num">Mission 18<span class="chip quick">Quick task</span></p><h2 id="c1-17-h">Deposit Cash and Save for the Future</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~2 min</span></p></div><p class="count" data-group="c1-17"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Two quick BuckMe tasks that run for the rest of the game.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-17-1">
+<input type="checkbox" class="ck" id="c-c1-17-1" data-id="c1-17-1" aria-labelledby="h-c1-17-1">
+<label class="box" for="c-c1-17-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-17-1"><span class="n">1</span>Deposit cash into BuckMe</h4>
+<p>Use an ATM or the app to bank what you're carrying.</p>
+<figure class="shot"><img src="shots/c1-17-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Deposit cash into BuckMe"></figure>
+<button class="see" type="button" data-t="14049" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:54:09</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-17-2">
+<input type="checkbox" class="ck" id="c-c1-17-2" data-id="c1-17-2" aria-labelledby="h-c1-17-2">
+<label class="box" for="c-c1-17-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-17-2"><span class="n">2</span>Move money into Family Savings</h4>
+<p>Each savings goal raises your checking limit; some cut prices.</p>
+<p class="note tip"><b>Tip</b>The goals are $5k, $10k, $100k, $500k, $1M and $2M. $2M matters for the best ending.</p>
+<figure class="shot"><img src="shots/c1-17-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Move money into Family Savings"></figure>
+<button class="see" type="button" data-t="14150" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:55:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-18" aria-labelledby="c1-18-h">
+<div class="mhead"><div><p class="num">Mission 19<span class="chip opt">Optional</span></p><h2 id="c1-18-h">Find the Lost Drugs</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~5 min</span></p></div><p class="count" data-group="c1-18"><b>0</b> / 5</p></div>
+<div class="brief"><p class="sum">Follow the signals and search four areas for Donnie's missing packages.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">5 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-18-1">
+<input type="checkbox" class="ck" id="c-c1-18-1" data-id="c1-18-1" aria-labelledby="h-c1-18-1">
+<label class="box" for="c-c1-18-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-18-1"><span class="n">1</span>Search the Recreation Area</h4>
+<figure class="shot"><img src="shots/c1-18-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Search the Recreation Area"></figure>
+<button class="see" type="button" data-t="14217" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:56:57</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-18-2">
+<input type="checkbox" class="ck" id="c-c1-18-2" data-id="c1-18-2" aria-labelledby="h-c1-18-2">
+<label class="box" for="c-c1-18-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-18-2"><span class="n">2</span>Search the Burned Houses</h4>
+<figure class="shot"><img src="shots/c1-18-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Search the Burned Houses"></figure>
+<button class="see" type="button" data-t="14293" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:58:13</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-18-3">
+<input type="checkbox" class="ck" id="c-c1-18-3" data-id="c1-18-3" aria-labelledby="h-c1-18-3">
+<label class="box" for="c-c1-18-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-18-3"><span class="n">3</span>Search Pelican Valley</h4>
+<figure class="shot"><img src="shots/c1-18-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Search Pelican Valley"></figure>
+<button class="see" type="button" data-t="14372" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:59:32</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-18-4">
+<input type="checkbox" class="ck" id="c-c1-18-4" data-id="c1-18-4" aria-labelledby="h-c1-18-4">
+<label class="box" for="c-c1-18-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-18-4"><span class="n">4</span>Search Thorpe Adventures</h4>
+<figure class="shot"><img src="shots/c1-18-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Search Thorpe Adventures"></figure>
+<button class="see" type="button" data-t="14419" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:00:19</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-18-5">
+<input type="checkbox" class="ck" id="c-c1-18-5" data-id="c1-18-5" aria-labelledby="h-c1-18-5">
+<label class="box" for="c-c1-18-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-18-5"><span class="n">5</span>Drop the bags at Donnie&#x27;s</h4>
+<p>Sell the drugs to a fence for cash.</p>
+<figure class="shot"><img src="shots/c1-18-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drop the bags at Donnie&#x27;s"></figure>
+<button class="see" type="button" data-t="14471" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:01:11</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-19" aria-labelledby="c1-19-h">
+<div class="mhead"><div><p class="num">Mission 20</p><h2 id="c1-19-h">Day Release</h2>
+<p class="meta"><span class="who jason">Jason and Lucia</span><span>~28 min</span></p></div><p class="count" data-group="c1-19"><b>0</b> / 7</p></div>
+<div class="brief"><p class="sum">A day out on the water with Mattia and Kat that ends at a club.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">7 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-19-1">
+<input type="checkbox" class="ck" id="c-c1-19-1" data-id="c1-19-1" aria-labelledby="h-c1-19-1">
+<label class="box" for="c-c1-19-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-19-1"><span class="n">1</span>Meet Mattia and Kat at the Rusty Anchor</h4>
+<p>Order a drink at the back bar to start.</p>
+<figure class="shot"><img src="shots/c1-19-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Meet Mattia and Kat at the Rusty Anchor"></figure>
+<button class="see" type="button" data-t="14513" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:01:53</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-19-2">
+<input type="checkbox" class="ck" id="c-c1-19-2" data-id="c1-19-2" aria-labelledby="h-c1-19-2">
+<label class="box" for="c-c1-19-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-19-2"><span class="n">2</span>Drive the speedboat to the yacht</h4>
+<figure class="shot"><img src="shots/c1-19-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drive the speedboat to the yacht"></figure>
+<button class="see" type="button" data-t="14727" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:05:27</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-19-3">
+<input type="checkbox" class="ck" id="c-c1-19-3" data-id="c1-19-3" aria-labelledby="h-c1-19-3">
+<label class="box" for="c-c1-19-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-19-3"><span class="n">3</span>Race the jet skis</h4>
+<p>The result doesn't matter.</p>
+<figure class="shot"><img src="shots/c1-19-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Race the jet skis"></figure>
+<button class="see" type="button" data-t="15135" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:12:15</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-19-4">
+<input type="checkbox" class="ck" id="c-c1-19-4" data-id="c1-19-4" aria-labelledby="h-c1-19-4">
+<label class="box" for="c-c1-19-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-19-4"><span class="n">4</span>Shoot the champagne bottles</h4>
+<p>Hitting them all only adds a line from Jason.</p>
+<figure class="shot"><img src="shots/c1-19-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Shoot the champagne bottles"></figure>
+<button class="see" type="button" data-t="15310" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:15:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-19-5">
+<input type="checkbox" class="ck" id="c-c1-19-5" data-id="c1-19-5" aria-labelledby="h-c1-19-5">
+<label class="box" for="c-c1-19-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-19-5"><span class="n">5</span>Find Mattia</h4>
+<p>He's somewhere on the yacht.</p>
+<figure class="shot"><img src="shots/c1-19-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Find Mattia"></figure>
+<button class="see" type="button" data-t="15491" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:18:11</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-19-6">
+<input type="checkbox" class="ck" id="c-c1-19-6" data-id="c1-19-6" aria-labelledby="h-c1-19-6">
+<label class="box" for="c-c1-19-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-19-6"><span class="n">6</span>Keep up with Mattia to the Huxley Motel</h4>
+<p>If you wreck the car, resetting it repairs it.</p>
+<figure class="shot"><img src="shots/c1-19-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Keep up with Mattia to the Huxley Motel"></figure>
+<button class="see" type="button" data-t="15626" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:20:26</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-19-7">
+<input type="checkbox" class="ck" id="c-c1-19-7" data-id="c1-19-7" aria-labelledby="h-c1-19-7">
+<label class="box" for="c-c1-19-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-19-7"><span class="n">7</span>Dance with Jason</h4>
+<p>As Lucia. Holding hands can raise your relationship.</p>
+<figure class="shot"><img src="shots/c1-19-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Dance with Jason"></figure>
+<button class="see" type="button" data-t="15986" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:26:26</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-20" aria-labelledby="c1-20-h">
+<div class="mhead"><div><p class="num">Mission 21</p><h2 id="c1-20-h">Clear Skies</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~25 min</span></p></div><p class="count" data-group="c1-20"><b>0</b> / 8</p></div>
+<div class="brief"><p class="sum">A job for Brian and Donnie: escort a drug plane, then get Donnie out of a bikers' deal gone bad.</p><p class="note warn"><b>Watch out</b>Sell everything to Donnie&#x27;s drop-off before this; it closes afterwards. Make a manual save.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">8 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-20-1">
+<input type="checkbox" class="ck" id="c-c1-20-1" data-id="c1-20-1" aria-labelledby="h-c1-20-1">
+<label class="box" for="c-c1-20-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-20-1"><span class="n">1</span>Talk to Brian</h4>
+<p>Meet him in Southwind. Go in the afternoon or you'll be asked to wait.</p>
+<figure class="shot"><img src="shots/c1-20-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Talk to Brian"></figure>
+<button class="see" type="button" data-t="16274" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:31:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-20-2">
+<input type="checkbox" class="ck" id="c-c1-20-2" data-id="c1-20-2" aria-labelledby="h-c1-20-2">
+<label class="box" for="c-c1-20-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-20-2"><span class="n">2</span>Take off in the seaplane</h4>
+<p>Taking off from the water is safer than the road.</p>
+<figure class="shot"><img src="shots/c1-20-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Take off in the seaplane"></figure>
+<button class="see" type="button" data-t="16420" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:33:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-20-3">
+<input type="checkbox" class="ck" id="c-c1-20-3" data-id="c1-20-3" aria-labelledby="h-c1-20-3">
+<label class="box" for="c-c1-20-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-20-3"><span class="n">3</span>Escort Pilot Pete&#x27;s plane</h4>
+<p>Fly directly above it to hide its radar signature.</p>
+<figure class="shot"><img src="shots/c1-20-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Escort Pilot Pete&#x27;s plane"></figure>
+<button class="see" type="button" data-t="16600" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:36:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-20-4">
+<input type="checkbox" class="ck" id="c-c1-20-4" data-id="c1-20-4" aria-labelledby="h-c1-20-4">
+<label class="box" for="c-c1-20-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-20-4"><span class="n">4</span>Fly to the next airstrip</h4>
+<figure class="shot"><img src="shots/c1-20-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Fly to the next airstrip"></figure>
+<button class="see" type="button" data-t="16750" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:39:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-20-5">
+<input type="checkbox" class="ck" id="c-c1-20-5" data-id="c1-20-5" aria-labelledby="h-c1-20-5">
+<label class="box" for="c-c1-20-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-20-5"><span class="n">5</span>Follow Donnie and watch the deal</h4>
+<figure class="shot"><img src="shots/c1-20-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Follow Donnie and watch the deal"></figure>
+<button class="see" type="button" data-t="16900" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:41:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-20-6">
+<input type="checkbox" class="ck" id="c-c1-20-6" data-id="c1-20-6" aria-labelledby="h-c1-20-6">
+<label class="box" for="c-c1-20-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-20-6"><span class="n">6</span>Find and rescue Donnie</h4>
+<figure class="shot"><img src="shots/c1-20-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Find and rescue Donnie"></figure>
+<button class="see" type="button" data-t="17050" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:44:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-20-7">
+<input type="checkbox" class="ck" id="c-c1-20-7" data-id="c1-20-7" aria-labelledby="h-c1-20-7">
+<label class="box" for="c-c1-20-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-20-7"><span class="n">7</span>Hold off the Final Chapter bikers</h4>
+<p>Stay in cover and only pop out to shoot.</p>
+<figure class="shot"><img src="shots/c1-20-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Hold off the Final Chapter bikers"></figure>
+<button class="see" type="button" data-t="17350" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:49:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-20-8">
+<input type="checkbox" class="ck" id="c-c1-20-8" data-id="c1-20-8" aria-labelledby="h-c1-20-8">
+<label class="box" for="c-c1-20-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-20-8"><span class="n">8</span>Grab a bike and catch up with Donnie</h4>
+<p>Ignore the enemies that keep spawning.</p>
+<figure class="shot"><img src="shots/c1-20-8.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Grab a bike and catch up with Donnie"></figure>
+<button class="see" type="button" data-t="17480" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:51:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-21" aria-labelledby="c1-21-h">
+<div class="mhead"><div><p class="num">Mission 22</p><h2 id="c1-21-h">Building a Life</h2>
+<p class="meta"><span class="who jason">Jason and Lucia</span><span>~6 min</span></p></div><p class="count" data-group="c1-21"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Jason and Lucia redecorate, and Jason teaches her to hold a gun.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-21-1">
+<input type="checkbox" class="ck" id="c-c1-21-1" data-id="c1-21-1" aria-labelledby="h-c1-21-1">
+<label class="box" for="c-c1-21-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-21-1"><span class="n">1</span>Help build the coffee table</h4>
+<p>Start on the left side and help with the screws. You'll have to undo a step when Jason spots a mistake.</p>
+<figure class="shot"><img src="shots/c1-21-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Help build the coffee table"></figure>
+<button class="see" type="button" data-t="17793" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:56:33</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-21-2">
+<input type="checkbox" class="ck" id="c-c1-21-2" data-id="c1-21-2" aria-labelledby="h-c1-21-2">
+<label class="box" for="c-c1-21-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-21-2"><span class="n">2</span>Fit the glass top, then the gun lesson</h4>
+<p>The glass top is in the box behind Lucia. Afterwards Jason shows her how to hold a pistol.</p>
+<figure class="shot"><img src="shots/c1-21-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Fit the glass top, then the gun lesson"></figure>
+<button class="see" type="button" data-t="18000" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:00:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-22" aria-labelledby="c1-22-h">
+<div class="mhead"><div><p class="num">Mission 23</p><h2 id="c1-22-h">Swamped</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~24 min</span></p></div><p class="count" data-group="c1-22"><b>0</b> / 5</p></div>
+<div class="brief"><p class="sum">Brian wants to meet at the marina. It's an ambush at the Kingfishers' camp.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">5 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-22-1">
+<input type="checkbox" class="ck" id="c-c1-22-1" data-id="c1-22-1" aria-labelledby="h-c1-22-1">
+<label class="box" for="c-c1-22-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-22-1"><span class="n">1</span>Meet Brian and Lori</h4>
+<p>Go to the back room of Brian's Marina.</p>
+<figure class="shot"><img src="shots/c1-22-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Meet Brian and Lori"></figure>
+<button class="see" type="button" data-t="18128" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:02:08</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-22-2">
+<input type="checkbox" class="ck" id="c-c1-22-2" data-id="c1-22-2" aria-labelledby="h-c1-22-2">
+<label class="box" for="c-c1-22-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-22-2"><span class="n">2</span>Drive to the Kingfishers&#x27; camp</h4>
+<p>It's a long drive; expect a fight at the pig pen.</p>
+<figure class="shot"><img src="shots/c1-22-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drive to the Kingfishers&#x27; camp"></figure>
+<button class="see" type="button" data-t="18271" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:04:31</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-22-3">
+<input type="checkbox" class="ck" id="c-c1-22-3" data-id="c1-22-3" aria-labelledby="h-c1-22-3">
+<label class="box" for="c-c1-22-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-22-3"><span class="n">3</span>Follow Brian, then fight your way out</h4>
+<p>Stay with him into the camp. It's an ambush, so take cover and shoot your way back to the truck.</p>
+<figure class="shot"><img src="shots/c1-22-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Follow Brian, then fight your way out"></figure>
+<button class="see" type="button" data-t="18746" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:12:26</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-22-4">
+<input type="checkbox" class="ck" id="c-c1-22-4" data-id="c1-22-4" aria-labelledby="h-c1-22-4">
+<label class="box" for="c-c1-22-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-22-4"><span class="n">4</span>Get to Lori</h4>
+<figure class="shot"><img src="shots/c1-22-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get to Lori"></figure>
+<button class="see" type="button" data-t="18926" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:15:26</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-22-5">
+<input type="checkbox" class="ck" id="c-c1-22-5" data-id="c1-22-5" aria-labelledby="h-c1-22-5">
+<label class="box" for="c-c1-22-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-22-5"><span class="n">5</span>Rescue Lori</h4>
+<p>From the helicopter, shoot the men on the ground. For the boat jump, pull right alongside her boat.</p>
+<p class="note tip"><b>Tip</b>At the end, telling Lucia about Brian&#x27;s retirement improves your relationship.</p>
+<figure class="shot"><img src="shots/c1-22-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Rescue Lori"></figure>
+<button class="see" type="button" data-t="19078" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:17:58</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-23" aria-labelledby="c1-23-h">
+<div class="mhead"><div><p class="num">Mission 24</p><h2 id="c1-23-h">Don Gone</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~7 min</span></p></div><p class="count" data-group="c1-23"><b>0</b> / 6</p></div>
+<div class="brief"><p class="sum">Make Donnie's trailer look like he packed up and left town.</p><dl class="facts"><div><dt>Reward</dt><dd>Donnie's sunglasses and H&L .38</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">6 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-23-1">
+<input type="checkbox" class="ck" id="c-c1-23-1" data-id="c1-23-1" aria-labelledby="h-c1-23-1">
+<label class="box" for="c-c1-23-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-23-1"><span class="n">1</span>Collect Donnie&#x27;s bag</h4>
+<p>It's on the bed in the trailer.</p>
+<figure class="shot"><img src="shots/c1-23-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Collect Donnie&#x27;s bag"></figure>
+<button class="see" type="button" data-t="19543" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:25:43</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-23-2">
+<input type="checkbox" class="ck" id="c-c1-23-2" data-id="c1-23-2" aria-labelledby="h-c1-23-2">
+<label class="box" for="c-c1-23-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-23-2"><span class="n">2</span>Pack his belongings</h4>
+<p>Slow time (L3 + R3) to highlight what to pack.</p>
+<figure class="shot"><img src="shots/c1-23-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Pack his belongings"></figure>
+<button class="see" type="button" data-t="19600" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:26:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-23-3">
+<input type="checkbox" class="ck" id="c-c1-23-3" data-id="c1-23-3" aria-labelledby="h-c1-23-3">
+<label class="box" for="c-c1-23-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-23-3"><span class="n">3</span>Deal with the Aviators</h4>
+<p>Three of them confront you outside. Fight or drive off.</p>
+<figure class="shot"><img src="shots/c1-23-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Deal with the Aviators"></figure>
+<button class="see" type="button" data-t="19698" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:28:18</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-23-4">
+<input type="checkbox" class="ck" id="c-c1-23-4" data-id="c1-23-4" aria-labelledby="h-c1-23-4">
+<label class="box" for="c-c1-23-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-23-4"><span class="n">4</span>Take the revolver from the trunk</h4>
+<p>Donnie's H&L .38 is in the car's trunk.</p>
+<p class="note warn"><b>Watch out</b>Missable. Open the trunk before you destroy the car.</p>
+<figure class="shot"><img src="shots/c1-23-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Take the revolver from the trunk"></figure>
+<button class="see" type="button" data-t="19733" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:28:53</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-23-5">
+<input type="checkbox" class="ck" id="c-c1-23-5" data-id="c1-23-5" aria-labelledby="h-c1-23-5">
+<label class="box" for="c-c1-23-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-23-5"><span class="n">5</span>Leave Key Lento</h4>
+<p>Drive the car out.</p>
+<figure class="shot"><img src="shots/c1-23-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Leave Key Lento"></figure>
+<button class="see" type="button" data-t="19792" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:29:52</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-23-6">
+<input type="checkbox" class="ck" id="c-c1-23-6" data-id="c1-23-6" aria-labelledby="h-c1-23-6">
+<label class="box" for="c-c1-23-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-23-6"><span class="n">6</span>Destroy Donnie&#x27;s car</h4>
+<p>Burn it with the gas can from the trunk or drive it into the sea.</p>
+<figure class="shot"><img src="shots/c1-23-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Destroy Donnie&#x27;s car"></figure>
+<button class="see" type="button" data-t="19900" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:31:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-24" aria-labelledby="c1-24-h">
+<div class="mhead"><div><p class="num">Mission 25</p><h2 id="c1-24-h">Donnie&#x27;s Lost Drugs</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~3 min</span></p></div><p class="count" data-group="c1-24"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Donnie sank his boat off Corsair Key with the drugs aboard.</p><dl class="facts"><div><dt>Reward</dt><dd>$1,200</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-24-1">
+<input type="checkbox" class="ck" id="c-c1-24-1" data-id="c1-24-1" aria-labelledby="h-c1-24-1">
+<label class="box" for="c-c1-24-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-24-1"><span class="n">1</span>Search underwater for the cocaine</h4>
+<p>Bring a boat. Dive in the southeast of the search area; the bag is in the back of the sunken boat.</p>
+<figure class="shot"><img src="shots/c1-24-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Search underwater for the cocaine"></figure>
+<button class="see" type="button" data-t="19964" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:32:44</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-24-2">
+<input type="checkbox" class="ck" id="c-c1-24-2" data-id="c1-24-2" aria-labelledby="h-c1-24-2">
+<label class="box" for="c-c1-24-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-24-2"><span class="n">2</span>Sell it at Brian&#x27;s lockup</h4>
+<p>Code 7700.</p>
+<figure class="shot"><img src="shots/c1-24-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Sell it at Brian&#x27;s lockup"></figure>
+<button class="see" type="button" data-t="20044" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:34:04</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-25" aria-labelledby="c1-25-h">
+<div class="mhead"><div><p class="num">Mission 26</p><h2 id="c1-25-h">Recalibration</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~23 min</span></p></div><p class="count" data-group="c1-25"><b>0</b> / 7</p></div>
+<div class="brief"><p class="sum">Support Cal through his grief with beer, fishing and a cookout.</p><p class="note warn"><b>Watch out</b>This is the last free roam of Chapter 1. Make a manual save, and bank at least $5,000 in Family Savings first.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">7 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-25-1">
+<input type="checkbox" class="ck" id="c-c1-25-1" data-id="c1-25-1" aria-labelledby="h-c1-25-1">
+<label class="box" for="c-c1-25-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-25-1"><span class="n">1</span>Buy a 6-pack at the liquor store</h4>
+<p>Any 6-pack from the fridge works; taking it pays for it.</p>
+<figure class="shot"><img src="shots/c1-25-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Buy a 6-pack at the liquor store"></figure>
+<button class="see" type="button" data-t="20205" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:36:45</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-25-2">
+<input type="checkbox" class="ck" id="c-c1-25-2" data-id="c1-25-2" aria-labelledby="h-c1-25-2">
+<label class="box" for="c-c1-25-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-25-2"><span class="n">2</span>Go to Cal&#x27;s and talk to him</h4>
+<figure class="shot"><img src="shots/c1-25-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to Cal&#x27;s and talk to him"></figure>
+<button class="see" type="button" data-t="20419" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:40:19</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-25-3">
+<input type="checkbox" class="ck" id="c-c1-25-3" data-id="c1-25-3" aria-labelledby="h-c1-25-3">
+<label class="box" for="c-c1-25-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-25-3"><span class="n">3</span>Take the boat to the fishing spot</h4>
+<figure class="shot"><img src="shots/c1-25-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Take the boat to the fishing spot"></figure>
+<button class="see" type="button" data-t="20525" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:42:05</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-25-4">
+<input type="checkbox" class="ck" id="c-c1-25-4" data-id="c1-25-4" aria-labelledby="h-c1-25-4">
+<label class="box" for="c-c1-25-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-25-4"><span class="n">4</span>Catch fish</h4>
+<p>Cast with L2 + R2, press R2 on a bite, then steer opposite to the fish.</p>
+<figure class="shot"><img src="shots/c1-25-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Catch fish"></figure>
+<button class="see" type="button" data-t="20781" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:46:21</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-25-5">
+<input type="checkbox" class="ck" id="c-c1-25-5" data-id="c1-25-5" aria-labelledby="h-c1-25-5">
+<label class="box" for="c-c1-25-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-25-5"><span class="n">5</span>Pull up at Cal&#x27;s dock</h4>
+<figure class="shot"><img src="shots/c1-25-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Pull up at Cal&#x27;s dock"></figure>
+<button class="see" type="button" data-t="20893" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:48:13</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-25-6">
+<input type="checkbox" class="ck" id="c-c1-25-6" data-id="c1-25-6" aria-labelledby="h-c1-25-6">
+<label class="box" for="c-c1-25-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-25-6"><span class="n">6</span>Grill the fish</h4>
+<p>Cook all three until both sides are done.</p>
+<figure class="shot"><img src="shots/c1-25-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Grill the fish"></figure>
+<button class="see" type="button" data-t="20996" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:49:56</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-25-7">
+<input type="checkbox" class="ck" id="c-c1-25-7" data-id="c1-25-7" aria-labelledby="h-c1-25-7">
+<label class="box" for="c-c1-25-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-25-7"><span class="n">7</span>Walk home with Lucia</h4>
+<figure class="shot"><img src="shots/c1-25-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Walk home with Lucia"></figure>
+<button class="see" type="button" data-t="21209" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:53:29</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-26" aria-labelledby="c1-26-h">
+<div class="mhead"><div><p class="num">Mission 27<span class="chip opt">Optional</span><span class="chip miss">Missable</span></p><h2 id="c1-26-h">Ring the Bell!</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~12 min</span></p></div><p class="count" data-group="c1-26"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">Drinks with Cal at the Rusty Anchor, then getting him home in one piece.</p><dl class="facts"><div><dt>Reward</dt><dd>Rusty Anchor T-shirt and cap, then sold at the bar</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-26-1">
+<input type="checkbox" class="ck" id="c-c1-26-1" data-id="c1-26-1" aria-labelledby="h-c1-26-1">
+<label class="box" for="c-c1-26-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-26-1"><span class="n">1</span>Have a drink with Cal and Rhonda</h4>
+<p>They're out the back of the bar. Taking the shot is up to you.</p>
+<figure class="shot"><img src="shots/c1-26-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Have a drink with Cal and Rhonda"></figure>
+<button class="see" type="button" data-t="21480" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>5:58:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-26-2">
+<input type="checkbox" class="ck" id="c-c1-26-2" data-id="c1-26-2" aria-labelledby="h-c1-26-2">
+<label class="box" for="c-c1-26-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-26-2"><span class="n">2</span>Talk to Cal</h4>
+<p>He's very drunk. Agree to drive him home or you get no reward.</p>
+<figure class="shot"><img src="shots/c1-26-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Talk to Cal"></figure>
+<button class="see" type="button" data-t="21640" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:00:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-26-3">
+<input type="checkbox" class="ck" id="c-c1-26-3" data-id="c1-26-3" aria-labelledby="h-c1-26-3">
+<label class="box" for="c-c1-26-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-26-3"><span class="n">3</span>Drive Cal home</h4>
+<figure class="shot"><img src="shots/c1-26-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Drive Cal home"></figure>
+<button class="see" type="button" data-t="21828" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:03:48</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-26-4">
+<input type="checkbox" class="ck" id="c-c1-26-4" data-id="c1-26-4" aria-labelledby="h-c1-26-4">
+<label class="box" for="c-c1-26-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-26-4"><span class="n">4</span>Help Cal up to his house</h4>
+<figure class="shot"><img src="shots/c1-26-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Help Cal up to his house"></figure>
+<button class="see" type="button" data-t="22114" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:08:34</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-27" aria-labelledby="c1-27-h">
+<div class="mhead"><div><p class="num">Mission 28</p><h2 id="c1-27-h">Tourist Trap</h2>
+<p class="meta"><span class="who jason">Jason and Lucia</span><span>~20 min</span></p></div><p class="count" data-group="c1-27"><b>0</b> / 7</p></div>
+<div class="brief"><p class="sum">Mattia's job goes wrong at the docks and Lucia has to get a wounded Jason out.</p><p class="note warn"><b>Watch out</b>Point of no return. Save in a separate slot first. Cash in your pocket and Jason&#x27;s Key Lento house are lost for good.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">7 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-27-1">
+<input type="checkbox" class="ck" id="c-c1-27-1" data-id="c1-27-1" aria-labelledby="h-c1-27-1">
+<label class="box" for="c-c1-27-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-27-1"><span class="n">1</span>Get the bag from the Visitor Center locker</h4>
+<figure class="shot"><img src="shots/c1-27-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Get the bag from the Visitor Center locker"></figure>
+<button class="see" type="button" data-t="22182" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:09:42</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-27-2">
+<input type="checkbox" class="ck" id="c-c1-27-2" data-id="c1-27-2" aria-labelledby="h-c1-27-2">
+<label class="box" for="c-c1-27-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-27-2"><span class="n">2</span>Follow the cop</h4>
+<p>He walks you to the security office.</p>
+<figure class="shot"><img src="shots/c1-27-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Follow the cop"></figure>
+<button class="see" type="button" data-t="22570" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:16:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-27-3">
+<input type="checkbox" class="ck" id="c-c1-27-3" data-id="c1-27-3" aria-labelledby="h-c1-27-3">
+<label class="box" for="c-c1-27-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-27-3"><span class="n">3</span>Pick up the bag</h4>
+<figure class="shot"><img src="shots/c1-27-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Pick up the bag"></figure>
+<button class="see" type="button" data-t="22880" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:21:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-27-4">
+<input type="checkbox" class="ck" id="c-c1-27-4" data-id="c1-27-4" aria-labelledby="h-c1-27-4">
+<label class="box" for="c-c1-27-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-27-4"><span class="n">4</span>Protect Jason</h4>
+<p>As Lucia, hold off the police.</p>
+<figure class="shot"><img src="shots/c1-27-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Protect Jason"></figure>
+<button class="see" type="button" data-t="23000" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:23:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-27-5">
+<input type="checkbox" class="ck" id="c-c1-27-5" data-id="c1-27-5" aria-labelledby="h-c1-27-5">
+<label class="box" for="c-c1-27-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-27-5"><span class="n">5</span>Carry Jason to the boat</h4>
+<p>Shoot back with your free hand as you go. Cop kills here don't affect your profile.</p>
+<figure class="shot"><img src="shots/c1-27-5.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Carry Jason to the boat"></figure>
+<button class="see" type="button" data-t="23100" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:25:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-27-6">
+<input type="checkbox" class="ck" id="c-c1-27-6" data-id="c1-27-6" aria-labelledby="h-c1-27-6">
+<label class="box" for="c-c1-27-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-27-6"><span class="n">6</span>Escape to open water</h4>
+<figure class="shot"><img src="shots/c1-27-6.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Escape to open water"></figure>
+<button class="see" type="button" data-t="23150" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:25:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-27-7">
+<input type="checkbox" class="ck" id="c-c1-27-7" data-id="c1-27-7" aria-labelledby="h-c1-27-7">
+<label class="box" for="c-c1-27-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-27-7"><span class="n">7</span>Go to Cal&#x27;s house</h4>
+<figure class="shot"><img src="shots/c1-27-7.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to Cal&#x27;s house"></figure>
+<button class="see" type="button" data-t="23300" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:28:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-28" aria-labelledby="c1-28-h">
+<div class="mhead"><div><p class="num">Mission 29</p><h2 id="c1-28-h">Home Sweet Home</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~10 min</span></p></div><p class="count" data-group="c1-28"><b>0</b> / 3</p></div>
+<div class="brief"><p class="sum">Collect Jason's things from the house before you both skip town.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">3 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-28-1">
+<input type="checkbox" class="ck" id="c-c1-28-1" data-id="c1-28-1" aria-labelledby="h-c1-28-1">
+<label class="box" for="c-c1-28-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-28-1"><span class="n">1</span>Grab Jason&#x27;s stash</h4>
+<p>Two robbers attack and set the house on fire. After you fight them off, leave by the front door straight away.</p>
+<figure class="shot"><img src="shots/c1-28-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Grab Jason&#x27;s stash"></figure>
+<button class="see" type="button" data-t="23401" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:30:01</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-28-2">
+<input type="checkbox" class="ck" id="c-c1-28-2" data-id="c1-28-2" aria-labelledby="h-c1-28-2">
+<label class="box" for="c-c1-28-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-28-2"><span class="n">2</span>Escape the area</h4>
+<p>Stay crouched in the dark and keep away from police. You can steal a car.</p>
+<figure class="shot"><img src="shots/c1-28-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Escape the area"></figure>
+<button class="see" type="button" data-t="23540" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:32:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-28-3">
+<input type="checkbox" class="ck" id="c-c1-28-3" data-id="c1-28-3" aria-labelledby="h-c1-28-3">
+<label class="box" for="c-c1-28-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-28-3"><span class="n">3</span>Go to Andy</h4>
+<p>Reaching the edge of the search area ends the mission.</p>
+<figure class="shot"><img src="shots/c1-28-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Go to Andy"></figure>
+<button class="see" type="button" data-t="23669" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:34:29</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c1-29" aria-labelledby="c1-29-h">
+<div class="mhead"><div><p class="num">Mission 30</p><h2 id="c1-29-h">Discharge Time</h2>
+<p class="meta"><span class="who lucia">Lucia and Jason</span><span>~12 min</span></p></div><p class="count" data-group="c1-29"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">Corrupt cops and gunmen are waiting at the hospital. Lucia gets Jason out.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c1-29-1">
+<input type="checkbox" class="ck" id="c-c1-29-1" data-id="c1-29-1" aria-labelledby="h-c1-29-1">
+<label class="box" for="c-c1-29-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-29-1"><span class="n">1</span>Find Jason&#x27;s room</h4>
+<p>He's in room 203. Follow the pink line on the floor.</p>
+<figure class="shot"><img src="shots/c1-29-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Find Jason&#x27;s room"></figure>
+<button class="see" type="button" data-t="24002" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:40:02</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-29-2">
+<input type="checkbox" class="ck" id="c-c1-29-2" data-id="c1-29-2" aria-labelledby="h-c1-29-2">
+<label class="box" for="c-c1-29-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-29-2"><span class="n">2</span>Defend yourself</h4>
+<p>As Jason in the wheelchair, shoot attackers while Lucia pushes.</p>
+<figure class="shot"><img src="shots/c1-29-2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Defend yourself"></figure>
+<button class="see" type="button" data-t="24152" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:42:32</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-29-3">
+<input type="checkbox" class="ck" id="c-c1-29-3" data-id="c1-29-3" aria-labelledby="h-c1-29-3">
+<label class="box" for="c-c1-29-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-29-3"><span class="n">3</span>Crawl to the gun</h4>
+<p>After Jason is knocked down, reach the gun before Lucia arrives with the ambulance.</p>
+<figure class="shot"><img src="shots/c1-29-3.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Crawl to the gun"></figure>
+<button class="see" type="button" data-t="24530" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:48:50</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c1-29-4">
+<input type="checkbox" class="ck" id="c-c1-29-4" data-id="c1-29-4" aria-labelledby="h-c1-29-4">
+<label class="box" for="c-c1-29-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c1-29-4"><span class="n">4</span>Defend the ambulance</h4>
+<p>Shoot the chasing police cars until the cutscene.</p>
+<figure class="shot"><img src="shots/c1-29-4.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Screenshot: Defend the ambulance"></figure>
+<button class="see" type="button" data-t="24602" data-v="fF9Cmjjowjk" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>6:50:02</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+
+<div class="pnrow"><span class="pn soon">Chapter 2 coming soon</span></div>
+</div></main>
+<footer><div class="wrap">
+  <p>Screenshots are frames from <a href="https://www.youtube.com/watch?v=fF9Cmjjowjk">ZaFrostPet's Chapter 1 walkthrough</a>, and See it plays that video from the same step. Prologue uses <a href="https://www.youtube.com/watch?v=Zh6VrJuW_i8">GTA Series Videos's video</a> instead. Mission details are from <a href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">PowerPyx's mission walkthroughs</a>, checked against the video.</p>
+  <p>Ticks are saved in this browser only. <a href="./">Home</a> &middot; <a href="finale.html">Finale walkthrough</a> &middot; <a href="profiles.html">Two ways to play</a></p>
+</div></footer>
+<script>
+{
+  const KEY='gta6-ch1-v1';
+  const store={get(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
+  const boxes=[...document.querySelectorAll('.ck')];
+  const saved=new Set(store.get());
+  for(const b of boxes)b.checked=saved.has(b.dataset.id);
+  const doneN=document.getElementById('doneN'),fill=document.getElementById('fill'),track=fill.parentElement;
+  const missions=[...document.querySelectorAll('.mission')];
+  function refresh(first){
+    let n=0,next=null;
+    for(const b of boxes){const li=b.closest('.step');li.classList.toggle('done',b.checked);li.classList.remove('next');if(b.checked)n++;else if(!next)next=li;}
+    if(next)next.classList.add('next');
+    doneN.textContent=n;fill.style.width=(n/boxes.length*100)+'%';track.setAttribute('aria-valuenow',n);
+    for(const m of missions){
+      const list=[...m.querySelectorAll('.ck')],k=list.filter(b=>b.checked).length,all=k===list.length;
+      const c=m.querySelector('.count');c.querySelector('b').textContent=k;c.classList.toggle('all',all);
+      const was=m.classList.contains('complete');m.classList.toggle('complete',all);
+      if(all&&(first||!was))m.querySelector('.stepsbox').open=false;
+      if(!all&&first)m.querySelector('.stepsbox').open=true;
+      const j=document.querySelector('.jump a[href="#'+m.id+'"]');if(j)j.classList.toggle('alldone',all);
+    }
+    store.set(boxes.filter(b=>b.checked).map(b=>b.dataset.id));
+  }
+  document.addEventListener('change',e=>{if(e.target.classList.contains('ck'))refresh(false);});
+  document.getElementById('nextBtn').addEventListener('click',()=>{
+    const li=document.querySelector('.step.next');if(!li)return;
+    const box=li.closest('.stepsbox');if(box)box.open=true;
+    li.scrollIntoView({behavior:'smooth',block:'center'});
+    li.querySelector('.ck').focus({preventScroll:true});
+  });
+  const reset=document.getElementById('reset');let armT;
+  reset.addEventListener('click',()=>{
+    if(!reset.hasAttribute('data-armed')){reset.setAttribute('data-armed','');reset.textContent='Tap again to clear';clearTimeout(armT);armT=setTimeout(()=>{reset.removeAttribute('data-armed');reset.textContent='Reset';},4000);return;}
+    clearTimeout(armT);reset.removeAttribute('data-armed');reset.textContent='Reset';
+    for(const b of boxes)b.checked=false;refresh(true);
+  });
+  function closeAll(except){for(const s of document.querySelectorAll('.see[aria-expanded=true]'))if(s!==except){s.setAttribute('aria-expanded','false');const v=s.nextElementSibling;v.hidden=true;v.innerHTML='';}}
+  document.addEventListener('click',e=>{
+    const im=e.target.closest('.shot img');
+    const s=im?im.closest('.body').querySelector('button.see'):e.target.closest('button.see');if(!s)return;
+    const v=s.nextElementSibling,open=s.getAttribute('aria-expanded')==='true';
+    closeAll(s);
+    if(open){s.setAttribute('aria-expanded','false');v.hidden=true;v.innerHTML='';return;}
+    const title=s.closest('.step').querySelector('h4').childNodes[1].textContent.trim().replace(/"/g,'&quot;');
+    const vid=s.dataset.v,t=s.dataset.t;
+    v.innerHTML='<iframe title="'+title+' gameplay" src="https://www.youtube-nocookie.com/embed/'+vid+'?start='+t+'&autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p>'+s.dataset.c+'\'s walkthrough, from this step. <a href="https://www.youtube.com/watch?v='+vid+'&t='+t+'s">Open on YouTube</a></p>';
+    v.hidden=false;s.setAttribute('aria-expanded','true');
+    v.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+  refresh(true);
+}
+</script>
+</body>
+</html>

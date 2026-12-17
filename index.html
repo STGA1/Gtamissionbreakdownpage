@@ -86,6 +86,27 @@ a{color:inherit}
     </section>
   </div>
 </header>
+<!--HUB-->
+<style>
+.hub{border-bottom:1px solid var(--rule);padding:22px max(5vw,16px) 24px}
+.hub h2{font-size:clamp(24px,3.4vw,32px);margin:0}
+.hub p{margin:4px 0 12px;color:var(--soft);font-size:15.5px}
+.hubrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.hubrow a,.hubrow .soon{display:flex;flex-direction:column;gap:2px;min-height:64px;padding:10px 14px;border-radius:12px;background:var(--tint);text-decoration:none;color:var(--ink)}
+.hubrow b{font:800 20px/1.1 "Barlow Condensed",sans-serif}
+.hubrow span span,.hubrow a span{font-size:14px;color:var(--soft)}
+.hubrow a:hover,.hubrow a:focus-visible{background:var(--coral);color:#1d1326;outline:none}
+.hubrow a:hover span,.hubrow a:focus-visible span{color:#1d1326}
+.hubrow a.last{background:var(--ink);color:var(--bg)}
+.hubrow a.last span{color:inherit;opacity:.8}
+.hubrow .soon{background:none;border:1.5px dashed var(--rule);opacity:.7}
+</style>
+<section class="hub" aria-labelledby="hub-h"><div class="wrap">
+<h2 id="hub-h">Every chapter, step by step</h2>
+<p>Tick-off walkthroughs for the whole story, with a screenshot and a clip for every step.</p>
+<div class="hubrow"><a href="chapter-1.html"><b>Chapter 1</b><span>Just Like Paradise</span></a><span class="soon"><b>Chapter 2</b><span>Coming soon</span></span><span class="soon"><b>Chapter 3</b><span>Coming soon</span></span><span class="soon"><b>Chapter 4</b><span>Coming soon</span></span><span class="soon"><b>Chapter 5</b><span>Coming soon</span></span><a class="last" href="finale.html"><b>The finale</b><span>Protective Custody and The End of the Road</span></a></div>
+</div></section>
+<!--/HUB-->
 
 <style>
 .nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
