@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Chapter 2 Walkthrough: Paradise Lost</title>
+<meta name="description" content="Step-by-step GTA 6 Chapter 2 walkthrough with a tick box, screenshot and video clip for every step of every mission.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150e1b);--ink:light-dark(#1d1326,#f6edf1);--soft:light-dark(#5b4d63,#c4b3c4);--rule:light-dark(#eadde3,#33263b);--panel:light-dark(#ffffff,#1f1527);--tint:light-dark(#fff3ee,#211726);--coral:light-dark(#ff4d6d,#ff5f7c);--sea:light-dark(#08888d,#2cc4c4);--sun:light-dark(#f2a100,#ffc23d);--hot:light-dark(#d81f4a,#ff6f8b);--hero1:light-dark(#ff5a72,#7d1c3c);--hero2:light-dark(#ff9a4d,#9c3d22);--heroInk:light-dark(#1d1326,#fff3f5);--done:light-dark(#0a7a5a,#3ad69f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:820px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.hero{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:var(--heroInk);padding:16px 0 24px}
+.chnav{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;background:color-mix(in srgb,var(--panel) 25%,transparent)}
+.chnav a[aria-current]{background:var(--ink);color:var(--bg)}
+.chnav a.home{background:none;padding-left:0}
+.draft{display:inline-block;margin:10px 0 0;padding:6px 12px;border-radius:8px;background:color-mix(in srgb,var(--panel) 70%,transparent);font-weight:600;font-size:15px}
+.chnav .soon{display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:99px;font-weight:700;font-size:15px;opacity:.55;border:1.5px dashed currentColor}
+.pn.soon{background:var(--tint);color:var(--soft)}
+.hero h1{font-size:clamp(34px,7vw,54px);margin-top:12px}
+.hero .kick{font:800 18px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 0}
+.lede{font-size:18px;margin:10px 0 0;max-width:60ch}
+.facts0{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-weight:600}
+.facts0 b{font:800 22px/1 "Barlow Condensed",sans-serif;margin-right:4px}
+.bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:10px 14px;padding-top:10px;padding-bottom:10px}
+.prog{flex:1;display:grid;gap:5px}
+.prog p{margin:0;font-size:14px;color:var(--soft)}
+.prog p b{color:var(--ink);font-variant-numeric:tabular-nums}
+.track{height:10px;border-radius:99px;background:var(--rule);overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--coral),var(--sun));border-radius:99px;transition:width .3s}
+.btn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:999px;border:0;font:700 15px Barlow,sans-serif;cursor:pointer;background:var(--ink);color:var(--bg)}
+.btn.ghost{background:none;color:var(--soft);padding:8px 10px}
+.btn.ghost[data-armed]{color:var(--hot)}
+.btn:focus-visible,.see:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+@media(max-width:520px){.btn{padding:8px 12px}}
+.jump{border-bottom:1px solid var(--rule)}
+.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:thin}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:38px;padding:4px 12px;border-radius:99px;background:var(--tint);font-weight:600;font-size:14.5px;text-decoration:none}
+.jump a.alldone{background:color-mix(in srgb,var(--done) 18%,transparent);text-decoration:line-through}
+main{padding:8px 0 40px}
+.mission{margin-top:34px}
+.mhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:10px;border-bottom:3px solid var(--ink)}
+.num{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:800 15px/1 "Barlow Condensed",sans-serif;color:var(--soft);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.chip{font:700 12px/1 Barlow,sans-serif;padding:4px 8px;border-radius:99px;text-transform:none;letter-spacing:0}
+.chip.opt{background:color-mix(in srgb,var(--sea) 20%,transparent);color:var(--ink)}
+.chip.miss{background:var(--hot);color:#fff}
+.chip.quick{background:var(--rule);color:var(--ink)}
+.mhead h2{font-size:clamp(28px,5.5vw,40px)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:8px 0 0;font-size:15px;color:var(--soft)}
+.count{flex:none;margin:0;font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--soft);font-variant-numeric:tabular-nums}
+.count b{color:var(--ink);font-size:28px}
+.count.all,.count.all b{color:var(--done)}
+.who{font:700 13px/1 Barlow,sans-serif;padding:4px 9px;border-radius:99px;white-space:nowrap;color:var(--ink)}
+.who.lucia{background:color-mix(in srgb,var(--coral) 22%,transparent)}
+.who.jason{background:color-mix(in srgb,var(--sea) 22%,transparent)}
+.who.both{background:color-mix(in srgb,var(--sun) 28%,transparent)}
+h4 .who{vertical-align:3px;margin-left:4px}
+.brief{padding-top:10px}
+.sum{margin:0;font-size:17px;max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 16px;margin:10px 0 0}
+.facts dt{font:700 12px/1 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--soft)}
+.facts dd{margin:3px 0 0;font-size:15px}
+.note{display:flex;gap:8px;font-size:15px;padding:6px 10px;border-radius:8px;width:fit-content;max-width:100%;margin:8px 0 0}
+.note b{flex:none;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+.note.tip{background:color-mix(in srgb,var(--sea) 14%,transparent)}
+.note.tip b{color:var(--sea)}
+.note.warn{background:color-mix(in srgb,var(--sun) 20%,transparent)}
+.note.warn b{color:light-dark(#9a5b00,var(--sun))}
+.spoil{margin-top:8px;border:1px solid var(--rule);border-radius:10px;background:var(--tint);max-width:62ch}
+.spoil summary{cursor:pointer;font-weight:700;padding:11px 14px;min-height:44px}
+.spoil p{padding:0 14px 12px;margin:0}
+.stepsbox{margin-top:12px}
+.stepsbox>summary{cursor:pointer;display:flex;align-items:center;gap:10px;min-height:44px;font:800 20px/1 "Barlow Condensed",sans-serif;padding:6px 0;border-bottom:1px solid var(--rule)}
+.stepsbox>summary .sc{font:600 14px Barlow,sans-serif;color:var(--soft)}
+.steps{list-style:none;margin:0;padding:0}
+.step{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 10px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.ck{position:absolute;opacity:0;width:1px;height:1px}
+.box{grid-column:1;grid-row:1;display:grid;place-items:center;width:52px;height:52px;margin-top:-6px;cursor:pointer;border-radius:12px}
+.box::before{content:"";width:30px;height:30px;border:2.5px solid var(--ink);border-radius:9px;background:var(--panel);transition:background .15s,border-color .15s}
+.box::after{content:"";position:absolute;width:9px;height:17px;border:solid #fff;border-width:0 3.5px 3.5px 0;transform:translate(0,-2px) rotate(45deg) scale(0);transition:transform .15s}
+.box:hover::before{border-color:var(--coral)}
+.ck:focus-visible+.box{outline:2px solid var(--sea);outline-offset:-2px}
+.ck:checked+.box::before{background:var(--done);border-color:var(--done)}
+.ck:checked+.box::after{transform:translate(0,-2px) rotate(45deg) scale(1)}
+.body{grid-column:2}
+.step h4{font-size:21px;line-height:1.15}
+.n{display:inline-block;min-width:1.5em;color:var(--soft);font-weight:600}
+.step p{margin:4px 0 0;max-width:62ch}
+.step.done h4{color:var(--soft);text-decoration:line-through;text-decoration-thickness:2px}
+.step.done .body>p,.step.done .note,.step.done .see{opacity:.55}
+.step.next{background:linear-gradient(90deg,color-mix(in srgb,var(--coral) 12%,transparent),transparent 70%);border-radius:12px}
+.step.next::before{content:"Up next";position:absolute;right:0;top:10px;font:700 12px/1 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--hot)}
+.step.next .box::before{border-color:var(--coral)}
+.shot{margin:10px 0 0;max-width:560px}
+.shot img{display:block;width:100%;height:auto;border-radius:10px;background:var(--rule);cursor:pointer}
+.step.done .shot,.step:has(.see[aria-expanded=true]) .shot{display:none}
+.see{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:6px;padding:6px 14px 6px 10px;border-radius:99px;border:1.5px solid var(--rule);background:var(--panel);color:var(--ink);font:700 15px Barlow,sans-serif;cursor:pointer}
+.see:hover{border-color:var(--ink)}
+.see[aria-expanded=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.see .play{width:0;height:0;border-left:9px solid var(--coral);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.see time{font-weight:600;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+.see[aria-expanded=true] time{color:inherit;opacity:.75}
+.vid{margin-top:10px}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.vid p{font-size:13.5px;color:var(--soft);margin:6px 0 0}
+.mission.complete .mhead h2::after{content:" \2713";color:var(--done)}
+.after{margin:30px 0 0;padding:16px;border-radius:12px;background:var(--tint)}
+.after h2{font-size:26px;margin-bottom:6px}
+.pnrow{display:flex;justify-content:space-between;gap:10px;margin-top:30px}
+.pn{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+footer{border-top:1px solid var(--rule);padding:26px 0 40px;color:var(--soft);font-size:14.5px;margin-top:30px}
+footer p{margin:0 0 8px}
+@media(max-width:520px){.step{grid-template-columns:46px minmax(0,1fr);gap:0 6px}.box{width:46px;height:46px}.step h4{font-size:19.5px}.step.next::before{top:4px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav class="chnav" aria-label="Chapters"><a class="home" href="./">&larr; Home</a><a href="chapter-1.html">Ch 1</a><a href="chapter-2.html" aria-current="page">Ch 2</a><span class="soon" title="Coming soon">Ch 3</span><a href="chapter-4.html">Ch 4</a><a href="chapter-5.html">Ch 5</a><a href="finale.html">Finale</a></nav>
+    <p class="kick">Chapter 2</p>
+    <h1>Paradise Lost</h1>
+    <p class="lede">Hiding out at the Starlet Motel in Port Gellhorn, nursing Jason back to health and raising $15,000 for Vice City. Every mission, step by step.</p><p class="draft">Screenshots for this chapter are still being added. The steps and See it clips are ready to use.</p>
+    <ul class="facts0"><li><b>27</b>missions</li><li><b>91</b>steps</li><li><b>~4 hours</b>to play</li></ul>
+  </div>
+</header>
+<div class="bar"><div class="wrap">
+  <div class="prog"><p><b id="doneN">0</b> of 91 steps done</p>
+    <div class="track" role="progressbar" aria-label="Steps done" aria-valuemin="0" aria-valuemax="91" aria-valuenow="0"><div class="fill" id="fill"></div></div></div>
+  <button class="btn" type="button" id="nextBtn">Next step</button>
+  <button class="btn ghost" type="button" id="reset">Reset</button>
+</div></div>
+<nav class="jump" aria-label="Missions"><div class="wrap"><a href="#c2-01">The Bag</a><a href="#c2-02">Take Care of Jason</a><a href="#c2-03">Overnight Charges</a><a href="#c2-04">Just Moved In</a><a href="#c2-05">Girl&#x27;s Trip</a><a href="#c2-06">Pick Up A Gun</a><a href="#c2-07">Moses</a><a href="#c2-08">New Look</a><a href="#c2-09">How Do I Look?</a><a href="#c2-10">Supplier</a><a href="#c2-11">Ambulance</a><a href="#c2-12">McKittrick Farm</a><a href="#c2-13">Payments</a><a href="#c2-14">Slam Dunk</a><a href="#c2-15">Kyle&#x27;s Chemicals</a><a href="#c2-16">Daily Driver</a><a href="#c2-17">Breakfast Run</a><a href="#c2-18">Coffee Break</a><a href="#c2-19">Thrillbillies</a><a href="#c2-20">Twist Wrist</a><a href="#c2-21">Kingpin Bowling</a><a href="#c2-22">Avery Pawn</a><a href="#c2-23">Impound</a><a href="#c2-24">Veteran Hunted</a><a href="#c2-25">Afternoon Delight</a><a href="#c2-26">Prepare</a><a href="#c2-27">Checking Out</a></div></nav>
+<main><div class="wrap">
+<p class="note tip"><b>Order</b>Missions are in story order. After Coffee Break the jobs can be done in any order.</p>
+<section class="mission" id="c2-01" aria-labelledby="c2-01-h">
+<div class="mhead"><div><p class="num">Mission 1</p><h2 id="c2-01-h">What&#x27;s in the Bag?</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~4 min</span></p></div><p class="count" data-group="c2-01"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Jason and Lucia wake up in the Starlet Motel after the ambulance escape and go through the bag from the docks.</p><dl class="facts"><div><dt>Reward</dt><dd>Paradise Lost trophy</dd></div><div><dt>Unlocks</dt><dd>Lucia is playable in the open world</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-01-1">
+<input type="checkbox" class="ck" id="c-c2-01-1" data-id="c2-01-1" aria-labelledby="h-c2-01-1">
+<label class="box" for="c-c2-01-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-01-1"><span class="n">1</span>Read the note</h4>
+<p>Flip over the small statue of a woman. The note is taped underneath.</p>
+<button class="see" type="button" data-t="0" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>0:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-01-2">
+<input type="checkbox" class="ck" id="c-c2-01-2" data-id="c2-01-2" aria-labelledby="h-c2-01-2">
+<label class="box" for="c-c2-01-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-01-2"><span class="n">2</span>Look at the hard drive</h4>
+<p>There's no computer to plug it into yet, so it stays in the bag for now.</p>
+<button class="see" type="button" data-t="150" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-02" aria-labelledby="c2-02-h">
+<div class="mhead"><div><p class="num">Mission 2<span class="chip quick">Quick task</span></p><h2 id="c2-02-h">Take Care of Jason</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>Runs all chapter</span></p></div><p class="count" data-group="c2-02"><b>0</b> / 1</p></div>
+<div class="brief"><p class="sum">Jason is laid up with a gunshot wound, so Lucia checks on him between jobs.</p><dl class="facts"><div><dt>Reward</dt><dd>Relationship boost</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">1 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-02-1">
+<input type="checkbox" class="ck" id="c-c2-02-1" data-id="c2-02-1" aria-labelledby="h-c2-02-1">
+<label class="box" for="c-c2-02-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-02-1"><span class="n">1</span>Check in on Jason at the end of each day</h4>
+<p>Go back to the room whenever the motel has a pink marker. Each visit plays a short scene and raises your relationship.</p>
+<p class="note tip"><b>Tip</b>It can&#x27;t be failed. It finishes on its own after Breakfast Run.</p>
+<button class="see" type="button" data-t="265" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>4:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-03" aria-labelledby="c2-03-h">
+<div class="mhead"><div><p class="num">Mission 3<span class="chip quick">Quick task</span></p><h2 id="c2-03-h">Overnight Charges</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~2 min</span></p></div><p class="count" data-group="c2-03"><b>0</b> / 1</p></div>
+<div class="brief"><p class="sum">Linda at reception wants paying for the room.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">1 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-03-1">
+<input type="checkbox" class="ck" id="c-c2-03-1" data-id="c2-03-1" aria-labelledby="h-c2-03-1">
+<label class="box" for="c-c2-03-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-03-1"><span class="n">1</span>Talk to Linda at reception</h4>
+<p>Lucia hands over her necklace as collateral. You get it back when you pay the bill later.</p>
+<p class="note tip"><b>Tip</b>Look at the map on the reception wall to clear the fog over Port Gellhorn.</p>
+<button class="see" type="button" data-t="445" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>7:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-04" aria-labelledby="c2-04-h">
+<div class="mhead"><div><p class="num">Mission 4</p><h2 id="c2-04-h">Just Moved In</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~4 min</span></p></div><p class="count" data-group="c2-04"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Stock up the motel room with basics from the store across the road.</p><dl class="facts"><div><dt>Reward</dt><dd>Relationship boost</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-04-1">
+<input type="checkbox" class="ck" id="c-c2-04-1" data-id="c2-04-1" aria-labelledby="h-c2-04-1">
+<label class="box" for="c-c2-04-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-04-1"><span class="n">1</span>Buy supplies at the Alpha store</h4>
+<p>Pick up the eight marked items: soda, protein bars, fruit, soup, gauze, bandanas, hair clippers and a makeup bag. Each is paid for as you take it.</p>
+<button class="see" type="button" data-t="563" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>9:23</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-04-2">
+<input type="checkbox" class="ck" id="c-c2-04-2" data-id="c2-04-2" aria-labelledby="h-c2-04-2">
+<label class="box" for="c-c2-04-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-04-2"><span class="n">2</span>Take them back to your room</h4>
+<button class="see" type="button" data-t="646" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>10:46</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-05" aria-labelledby="c2-05-h">
+<div class="mhead"><div><p class="num">Mission 5</p><h2 id="c2-05-h">Girl&#x27;s Trip</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~24 min</span></p></div><p class="count" data-group="c2-05"><b>0</b> / 12</p></div>
+<div class="brief"><p class="sum">Jason needs real painkillers. Vicki from Room 10 knows people, and the trail leads to Dunk.</p><dl class="facts"><div><dt>Reward</dt><dd>Vicki pays back the $50 through BuckMe</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">12 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-05-1">
+<input type="checkbox" class="ck" id="c-c2-05-1" data-id="c2-05-1" aria-labelledby="h-c2-05-1">
+<label class="box" for="c-c2-05-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-1"><span class="n">1</span>Ask around the motel for painkillers</h4>
+<p>Zach by reception sends you to Vicki in Room 10.</p>
+<button class="see" type="button" data-t="700" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>11:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-2">
+<input type="checkbox" class="ck" id="c-c2-05-2" data-id="c2-05-2" aria-labelledby="h-c2-05-2">
+<label class="box" for="c-c2-05-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-2"><span class="n">2</span>Buy the pills from Vicki</h4>
+<p>Knock on Room 10 and pay her $50.</p>
+<button class="see" type="button" data-t="767" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>12:47</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-3">
+<input type="checkbox" class="ck" id="c-c2-05-3" data-id="c2-05-3" aria-labelledby="h-c2-05-3">
+<label class="box" for="c-c2-05-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-3"><span class="n">3</span>Bring the pills to Jason</h4>
+<p>They turn out to be Zombix, not painkillers.</p>
+<button class="see" type="button" data-t="904" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>15:04</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-4">
+<input type="checkbox" class="ck" id="c-c2-05-4" data-id="c2-05-4" aria-labelledby="h-c2-05-4">
+<label class="box" for="c-c2-05-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-4"><span class="n">4</span>Go back to Vicki and get in her car</h4>
+<p>She agrees to help find the real thing.</p>
+<button class="see" type="button" data-t="954" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>15:54</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-5">
+<input type="checkbox" class="ck" id="c-c2-05-5" data-id="c2-05-5" aria-labelledby="h-c2-05-5">
+<label class="box" for="c-c2-05-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-5"><span class="n">5</span>Drive to Delights</h4>
+<p>The strip club in Port Gellhorn.</p>
+<button class="see" type="button" data-t="1042" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>17:22</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-6">
+<input type="checkbox" class="ck" id="c-c2-05-6" data-id="c2-05-6" aria-labelledby="h-c2-05-6">
+<label class="box" for="c-c2-05-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-6"><span class="n">6</span>Follow Vicki, then Frankie</h4>
+<p>Through the club to her boss, Frankie Delight.</p>
+<button class="see" type="button" data-t="1237" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>20:37</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-7">
+<input type="checkbox" class="ck" id="c-c2-05-7" data-id="c2-05-7" aria-labelledby="h-c2-05-7">
+<label class="box" for="c-c2-05-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-7"><span class="n">7</span>Go to Dunk&#x27;s trailer</h4>
+<p>He isn't home.</p>
+<button class="see" type="button" data-t="1282" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>21:22</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-8">
+<input type="checkbox" class="ck" id="c-c2-05-8" data-id="c2-05-8" aria-labelledby="h-c2-05-8">
+<label class="box" for="c-c2-05-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-8"><span class="n">8</span>Check the boatyard</h4>
+<p>Pull up next to Dunk's friends. They send you to the car wash.</p>
+<button class="see" type="button" data-t="1341" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>22:21</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-9">
+<input type="checkbox" class="ck" id="c-c2-05-9" data-id="c2-05-9" aria-labelledby="h-c2-05-9">
+<label class="box" for="c-c2-05-9"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-9"><span class="n">9</span>Go to the car wash</h4>
+<button class="see" type="button" data-t="1536" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>25:36</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-10">
+<input type="checkbox" class="ck" id="c-c2-05-10" data-id="c2-05-10" aria-labelledby="h-c2-05-10">
+<label class="box" for="c-c2-05-10"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-10"><span class="n">10</span>Confront the Kolts and open the shutter</h4>
+<p>Pick Defuse twice to avoid a fight, then lift the shutter door.</p>
+<p class="note tip"><b>Tip</b>Provoking them or opening fire also works, but Defuse is the easy route.</p>
+<button class="see" type="button" data-t="1626" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>27:06</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-11">
+<input type="checkbox" class="ck" id="c-c2-05-11" data-id="c2-05-11" aria-labelledby="h-c2-05-11">
+<label class="box" for="c-c2-05-11"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-11"><span class="n">11</span>Chase down Dunk</h4>
+<p>He crashes at a farm.</p>
+<button class="see" type="button" data-t="1718" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>28:38</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-05-12">
+<input type="checkbox" class="ck" id="c-c2-05-12" data-id="c2-05-12" aria-labelledby="h-c2-05-12">
+<label class="box" for="c-c2-05-12"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-05-12"><span class="n">12</span>Drive Dunk back to his trailer</h4>
+<p>Vicki handles the rangers. Dunk is out of pills and names Doctor Bill as his supplier.</p>
+<button class="see" type="button" data-t="1810" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>30:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-06" aria-labelledby="c2-06-h">
+<div class="mhead"><div><p class="num">Mission 6<span class="chip opt">Optional</span><span class="chip quick">Quick task</span></p><h2 id="c2-06-h">Pick Up A Gun</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~2 min</span></p></div><p class="count" data-group="c2-06"><b>0</b> / 1</p></div>
+<div class="brief"><p class="sum">Lucia arms herself at the Port Gellhorn Ammu-Nation.</p><dl class="facts"><div><dt>Reward</dt><dd>A gun</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">1 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-06-1">
+<input type="checkbox" class="ck" id="c-c2-06-1" data-id="c2-06-1" aria-labelledby="h-c2-06-1">
+<label class="box" for="c-c2-06-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-06-1"><span class="n">1</span>Buy a gun at Gellhorn Outfitters</h4>
+<p>Buy any weapon, or take one you already own from the green gun locker.</p>
+<button class="see" type="button" data-t="2910" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>48:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-07" aria-labelledby="c2-07-h">
+<div class="mhead"><div><p class="num">Mission 7</p><h2 id="c2-07-h">Moses</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~9 min</span></p></div><p class="count" data-group="c2-07"><b>0</b> / 6</p></div>
+<div class="brief"><p class="sum">Moses in Port Gellhorn shows Lucia how to steal cars and register one of her own.</p><dl class="facts"><div><dt>Reward</dt><dd>Slim Jim, the Scooter Bros app and a free registered car</dd></div><div><dt>Unlocks</dt><dd>Selling untracked cars to Moses</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">6 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-07-1">
+<input type="checkbox" class="ck" id="c-c2-07-1" data-id="c2-07-1" aria-labelledby="h-c2-07-1">
+<label class="box" for="c-c2-07-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-07-1"><span class="n">1</span>Drive a car into Moses&#x27;s garage</h4>
+<button class="see" type="button" data-t="2125" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>35:25</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-07-2">
+<input type="checkbox" class="ck" id="c-c2-07-2" data-id="c2-07-2" aria-labelledby="h-c2-07-2">
+<label class="box" for="c-c2-07-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-07-2"><span class="n">2</span>Follow Moses to the yard</h4>
+<p>Three cars are parked behind the garage.</p>
+<button class="see" type="button" data-t="2259" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>37:39</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-07-3">
+<input type="checkbox" class="ck" id="c-c2-07-3" data-id="c2-07-3" aria-labelledby="h-c2-07-3">
+<label class="box" for="c-c2-07-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-07-3"><span class="n">3</span>Scan the cars with the Waink app</h4>
+<p>Hold Up on the d-pad to open Waink, then hold R1 to scan. Each car shows no tracker, standard or advanced.</p>
+<button class="see" type="button" data-t="2318" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>38:38</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-07-4">
+<input type="checkbox" class="ck" id="c-c2-07-4" data-id="c2-07-4" aria-labelledby="h-c2-07-4">
+<label class="box" for="c-c2-07-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-07-4"><span class="n">4</span>Break into the Montagne XL</h4>
+<p>Grab the Slim Jim by Moses, press Triangle at the door, then tilt the right stick until the bar turns pink.</p>
+<button class="see" type="button" data-t="2402" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>40:02</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-07-5">
+<input type="checkbox" class="ck" id="c-c2-07-5" data-id="c2-07-5" aria-labelledby="h-c2-07-5">
+<label class="box" for="c-c2-07-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-07-5"><span class="n">5</span>Steal a car with no tracker</h4>
+<p>Take one from the main road in town. Moses won't take a car stolen near his garage.</p>
+<p class="note tip"><b>Tip</b>Cheap cars usually have no tracker, mid-range ones have a standard tracker and supercars have an advanced one.</p>
+<button class="see" type="button" data-t="2539" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>42:19</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-07-6">
+<input type="checkbox" class="ck" id="c-c2-07-6" data-id="c2-07-6" aria-labelledby="h-c2-07-6">
+<label class="box" for="c-c2-07-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-07-6"><span class="n">6</span>Register it as Lucia&#x27;s car</h4>
+<p>Respray it a new colour, then register it.</p>
+<button class="see" type="button" data-t="2581" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>43:01</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-08" aria-labelledby="c2-08-h">
+<div class="mhead"><div><p class="num">Mission 8<span class="chip quick">Quick task</span></p><h2 id="c2-08-h">New Look</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~1 min</span></p></div><p class="count" data-group="c2-08"><b>0</b> / 1</p></div>
+<div class="brief"><p class="sum">A haircut at the salon in town.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">1 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-08-1">
+<input type="checkbox" class="ck" id="c-c2-08-1" data-id="c2-08-1" aria-labelledby="h-c2-08-1">
+<label class="box" for="c-c2-08-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-08-1"><span class="n">1</span>Buy a haircut at Pearl House Hair Salon</h4>
+<p>Any style finishes it. Short on cash? Mug someone or rob a till.</p>
+<button class="see" type="button" data-t="2661" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>44:21</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-09" aria-labelledby="c2-09-h">
+<div class="mhead"><div><p class="num">Mission 9<span class="chip quick">Quick task</span></p><h2 id="c2-09-h">How Do I Look?</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~2 min</span></p></div><p class="count" data-group="c2-09"><b>0</b> / 1</p></div>
+<div class="brief"><p class="sum">New clothes from the cheap store in town.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">1 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-09-1">
+<input type="checkbox" class="ck" id="c-c2-09-1" data-id="c2-09-1" aria-labelledby="h-c2-09-1">
+<label class="box" for="c-c2-09-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-09-1"><span class="n">1</span>Buy a top and pants at Bargain World</h4>
+<p>It's in south Port Gellhorn. Shorts count as pants.</p>
+<button class="see" type="button" data-t="2760" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>46:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-10" aria-labelledby="c2-10-h">
+<div class="mhead"><div><p class="num">Mission 10<span class="chip quick">Quick task</span></p><h2 id="c2-10-h">Painkiller Supplier</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>Waiting</span></p></div><p class="count" data-group="c2-10"><b>0</b> / 1</p></div>
+<div class="brief"><p class="sum">Dunk will call when he can reach Doctor Bill.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">1 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-10-1">
+<input type="checkbox" class="ck" id="c-c2-10-1" data-id="c2-10-1" aria-labelledby="h-c2-10-1">
+<label class="box" for="c-c2-10-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-10-1"><span class="n">1</span>Wait for Dunk&#x27;s two calls</h4>
+<p>Keep doing other missions. After the first call it's renamed Dunk Will Be in Touch; the second call opens Slam Dunk.</p>
+<button class="see" type="button" data-t="3416" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>56:56</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-11" aria-labelledby="c2-11-h">
+<div class="mhead"><div><p class="num">Mission 11</p><h2 id="c2-11-h">Ambulance Chaser</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~4 min</span></p></div><p class="count" data-group="c2-11"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Addicts have found the ambulance hidden in the barn and are driving off in it.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-11-1">
+<input type="checkbox" class="ck" id="c-c2-11-1" data-id="c2-11-1" aria-labelledby="h-c2-11-1">
+<label class="box" for="c-c2-11-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-11-1"><span class="n">1</span>Stop the ambulance</h4>
+<p>Take the ATV in the barn east of the motel and stay on its tail. It stops when it hits a tree.</p>
+<button class="see" type="button" data-t="3228" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>53:48</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-11-2">
+<input type="checkbox" class="ck" id="c-c2-11-2" data-id="c2-11-2" aria-labelledby="h-c2-11-2">
+<label class="box" for="c-c2-11-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-11-2"><span class="n">2</span>Destroy the ambulance</h4>
+<p>Pick up the gas can, hold R1 to pour, then press Triangle to light it. Leave right away; the blast draws police.</p>
+<button class="see" type="button" data-t="3363" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>56:03</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-12" aria-labelledby="c2-12-h">
+<div class="mhead"><div><p class="num">Mission 12<span class="chip opt">Optional</span></p><h2 id="c2-12-h">Check Out McKittrick Farm</h2>
+<p class="meta"><span class="who lucia">Lucia or Jason</span><span>~6 min</span></p></div><p class="count" data-group="c2-12"><b>0</b> / 5</p></div>
+<div class="brief"><p class="sum">Kyle hurt his hand and needs someone to fly his crop duster.</p><dl class="facts"><div><dt>Reward</dt><dd>$400</dd></div><div><dt>Unlocks</dt><dd>Kyle as a contact, with two more jobs later</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">5 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-12-1">
+<input type="checkbox" class="ck" id="c-c2-12-1" data-id="c2-12-1" aria-labelledby="h-c2-12-1">
+<label class="box" for="c-c2-12-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-12-1"><span class="n">1</span>Read Kyle&#x27;s flyer at reception</h4>
+<p>It's on the wall outside the motel office.</p>
+<button class="see" type="button" data-t="7164" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:59:24</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-12-2">
+<input type="checkbox" class="ck" id="c-c2-12-2" data-id="c2-12-2" aria-labelledby="h-c2-12-2">
+<label class="box" for="c-c2-12-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-12-2"><span class="n">2</span>Meet Kyle at the airstrip</h4>
+<p>He's east of the motel. Accept the job.</p>
+<button class="see" type="button" data-t="7191" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:59:51</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-12-3">
+<input type="checkbox" class="ck" id="c-c2-12-3" data-id="c2-12-3" aria-labelledby="h-c2-12-3">
+<label class="box" for="c-c2-12-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-12-3"><span class="n">3</span>Take off in the crop duster</h4>
+<p>Head straight down the strip and pull back.</p>
+<button class="see" type="button" data-t="7271" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:01:11</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-12-4">
+<input type="checkbox" class="ck" id="c-c2-12-4" data-id="c2-12-4" aria-labelledby="h-c2-12-4">
+<label class="box" for="c-c2-12-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-12-4"><span class="n">4</span>Spray Kyle&#x27;s crops</h4>
+<p>Pick Spray Chemicals on the weapon wheel and hold R1 over the marked field.</p>
+<button class="see" type="button" data-t="7308" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:01:48</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-12-5">
+<input type="checkbox" class="ck" id="c-c2-12-5" data-id="c2-12-5" aria-labelledby="h-c2-12-5">
+<label class="box" for="c-c2-12-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-12-5"><span class="n">5</span>Land and talk to Kyle</h4>
+<p>Park the plane where you found it.</p>
+<button class="see" type="button" data-t="7410" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:03:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-13" aria-labelledby="c2-13-h">
+<div class="mhead"><div><p class="num">Mission 13<span class="chip quick">Quick task</span></p><h2 id="c2-13-h">Behind on Payments</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~1 min</span></p></div><p class="count" data-group="c2-13"><b>0</b> / 1</p></div>
+<div class="brief"><p class="sum">Linda still has Lucia's necklace and wants $900.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">1 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-13-1">
+<input type="checkbox" class="ck" id="c-c2-13-1" data-id="c2-13-1" aria-labelledby="h-c2-13-1">
+<label class="box" for="c-c2-13-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-13-1"><span class="n">1</span>Pay Linda $900</h4>
+<p>Talk to her at reception and you get the necklace back.</p>
+<p class="note tip"><b>Tip</b>Selling untracked cars to Moses is the quickest way to raise it.</p>
+<button class="see" type="button" data-t="2844" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>47:24</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-14" aria-labelledby="c2-14-h">
+<div class="mhead"><div><p class="num">Mission 14</p><h2 id="c2-14-h">Slam Dunk</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~24 min</span></p></div><p class="count" data-group="c2-14"><b>0</b> / 8</p></div>
+<div class="brief"><p class="sum">Dunk grabs Doctor Bill, and the trip to his dealer turns into a shootout with the Kolts.</p><dl class="facts"><div><dt>Reward</dt><dd>$1,700 from Dunk the next day</dd></div><div><dt>Unlocks</dt><dd>Dunk as a fence, and two robbery targets</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">8 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-14-1">
+<input type="checkbox" class="ck" id="c-c2-14-1" data-id="c2-14-1" aria-labelledby="h-c2-14-1">
+<label class="box" for="c-c2-14-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-14-1"><span class="n">1</span>Follow Dunk</h4>
+<p>Wait behind the dumpster for Doctor Bill at the convenience store.</p>
+<button class="see" type="button" data-t="3451" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>57:31</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-14-2">
+<input type="checkbox" class="ck" id="c-c2-14-2" data-id="c2-14-2" aria-labelledby="h-c2-14-2">
+<label class="box" for="c-c2-14-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-14-2"><span class="n">2</span>Drive to the docks</h4>
+<button class="see" type="button" data-t="3783" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:03:03</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-14-3">
+<input type="checkbox" class="ck" id="c-c2-14-3" data-id="c2-14-3" aria-labelledby="h-c2-14-3">
+<label class="box" for="c-c2-14-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-14-3"><span class="n">3</span>Drive to the office</h4>
+<p>When the gate opens, follow the guard slowly. The Kolts open fire anyway.</p>
+<button class="see" type="button" data-t="3881" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:04:41</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-14-4">
+<input type="checkbox" class="ck" id="c-c2-14-4" data-id="c2-14-4" aria-labelledby="h-c2-14-4">
+<label class="box" for="c-c2-14-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-14-4"><span class="n">4</span>Escape the compound and lose the Kolts</h4>
+<p>Reverse out and keep going.</p>
+<button class="see" type="button" data-t="3991" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:06:31</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-14-5">
+<input type="checkbox" class="ck" id="c-c2-14-5" data-id="c2-14-5" aria-labelledby="h-c2-14-5">
+<label class="box" for="c-c2-14-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-14-5"><span class="n">5</span>Pick up Doctor Bill</h4>
+<p>He runs and knocks himself out.</p>
+<button class="see" type="button" data-t="4100" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:08:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-14-6">
+<input type="checkbox" class="ck" id="c-c2-14-6" data-id="c2-14-6" aria-labelledby="h-c2-14-6">
+<label class="box" for="c-c2-14-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-14-6"><span class="n">6</span>Go to the meeting spot</h4>
+<p>The airstrip southwest of Port Gellhorn.</p>
+<button class="see" type="button" data-t="4143" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:09:03</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-14-7">
+<input type="checkbox" class="ck" id="c-c2-14-7" data-id="c2-14-7" aria-labelledby="h-c2-14-7">
+<label class="box" for="c-c2-14-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-14-7"><span class="n">7</span>Defend yourself and find Dunk</h4>
+<p>Clear the Kolts, heal with Zombix, and find Dunk in the central building.</p>
+<p class="note tip"><b>Tip</b>Loot Doctor Bill&#x27;s body for about $1,000.</p>
+<button class="see" type="button" data-t="4462" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:14:22</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-14-8">
+<input type="checkbox" class="ck" id="c-c2-14-8" data-id="c2-14-8" aria-labelledby="h-c2-14-8">
+<label class="box" for="c-c2-14-8"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-14-8"><span class="n">8</span>Take Dunk to his trailer</h4>
+<p>Lucia brings the painkillers to Jason on her own.</p>
+<button class="see" type="button" data-t="4643" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:17:23</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-15" aria-labelledby="c2-15-h">
+<div class="mhead"><div><p class="num">Mission 15<span class="chip opt">Optional</span></p><h2 id="c2-15-h">Collect Chemicals for Kyle</h2>
+<p class="meta"><span class="who lucia">Lucia or Jason</span><span>~6 min</span></p></div><p class="count" data-group="c2-15"><b>0</b> / 3</p></div>
+<div class="brief"><p class="sum">Kyle's chemicals are with a gang in Leonard County who want $5,000 for them.</p><dl class="facts"><div><dt>Reward</dt><dd>$1,000</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">3 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-15-1">
+<input type="checkbox" class="ck" id="c-c2-15-1" data-id="c2-15-1" aria-labelledby="h-c2-15-1">
+<label class="box" for="c-c2-15-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-15-1"><span class="n">1</span>Get into the compound</h4>
+<p>Talk to the woman at the gate.</p>
+<button class="see" type="button" data-t="7816" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:10:16</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-15-2">
+<input type="checkbox" class="ck" id="c-c2-15-2" data-id="c2-15-2" aria-labelledby="h-c2-15-2">
+<label class="box" for="c-c2-15-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-15-2"><span class="n">2</span>Check the chemicals in the white van</h4>
+<p>They ask $5,000. Haggle too hard or refuse and it turns into a fight.</p>
+<button class="see" type="button" data-t="7880" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:11:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-15-3">
+<input type="checkbox" class="ck" id="c-c2-15-3" data-id="c2-15-3" aria-labelledby="h-c2-15-3">
+<label class="box" for="c-c2-15-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-15-3"><span class="n">3</span>Steal the van and take it to Kyle&#x27;s barn</h4>
+<p>Leave the van on foot at the gate so it opens. Expect a 2-star wanted level.</p>
+<p class="note tip"><b>Tip</b>Stealing it is easier than paying. Kyle&#x27;s mutated strawberries boost your stats for a while if you eat one.</p>
+<button class="see" type="button" data-t="8000" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:13:20</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-16" aria-labelledby="c2-16-h">
+<div class="mhead"><div><p class="num">Mission 16</p><h2 id="c2-16-h">Daily Driver</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~4 min</span></p></div><p class="count" data-group="c2-16"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Moses wants a white '82 Canis Crawler from a guarded spot nearby.</p><dl class="facts"><div><dt>Reward</dt><dd>$1,250, plus $500 if it's undamaged</dd></div><div><dt>Unlocks</dt><dd>Port Gellhorn garage and the Vice City Real Estate app</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-16-1">
+<input type="checkbox" class="ck" id="c-c2-16-1" data-id="c2-16-1" aria-labelledby="h-c2-16-1">
+<label class="box" for="c-c2-16-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-16-1"><span class="n">1</span>Find the &#x27;82 Crawler</h4>
+<p>It's in the middle of the search area. Fight the guards or just drive off.</p>
+<button class="see" type="button" data-t="2968" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>49:28</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-16-2">
+<input type="checkbox" class="ck" id="c-c2-16-2" data-id="c2-16-2" aria-labelledby="h-c2-16-2">
+<label class="box" for="c-c2-16-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-16-2"><span class="n">2</span>Deliver it to Moses</h4>
+<p>His garage is close by.</p>
+<p class="note tip"><b>Tip</b>Deliver it without damage for an extra $500.</p>
+<button class="see" type="button" data-t="3017" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>50:17</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-17" aria-labelledby="c2-17-h">
+<div class="mhead"><div><p class="num">Mission 17</p><h2 id="c2-17-h">Breakfast Run</h2>
+<p class="meta"><span class="who lucia">Lucia and Jason</span><span>~17 min</span></p></div><p class="count" data-group="c2-17"><b>0</b> / 5</p></div>
+<div class="brief"><p class="sum">Jason's back on his feet, and the two of them hit every till on the way home from waffles.</p><dl class="facts"><div><dt>Reward</dt><dd>Trust trophy, and a car each for Jason and Lucia</dd></div><div><dt>Unlocks</dt><dd>Jason is playable again</dd></div></dl><p class="note warn"><b>Watch out</b>Lucia&#x27;s car ends up in the impound after this. Impounded Vehicle gets it back.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">5 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-17-1">
+<input type="checkbox" class="ck" id="c-c2-17-1" data-id="c2-17-1" aria-labelledby="h-c2-17-1">
+<label class="box" for="c-c2-17-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-17-1"><span class="n">1</span>Drive to Hank&#x27;s Waffles</h4>
+<button class="see" type="button" data-t="5064" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:24:24</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-17-2">
+<input type="checkbox" class="ck" id="c-c2-17-2" data-id="c2-17-2" aria-labelledby="h-c2-17-2">
+<label class="box" for="c-c2-17-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-17-2"><span class="n">2</span>Rob the diner</h4>
+<p>Aim at the staff, press Square to threaten them, then grab the cash.</p>
+<p class="note tip"><b>Tip</b>Each robbery has a one-minute timer. That&#x27;s plenty.</p>
+<button class="see" type="button" data-t="5280" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:28:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-17-3">
+<input type="checkbox" class="ck" id="c-c2-17-3" data-id="c2-17-3" aria-labelledby="h-c2-17-3">
+<label class="box" for="c-c2-17-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-17-3"><span class="n">3</span>Rob the liquor store</h4>
+<p>Get back in the car to skip to the next one.</p>
+<button class="see" type="button" data-t="5381" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:29:41</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-17-4">
+<input type="checkbox" class="ck" id="c-c2-17-4" data-id="c2-17-4" aria-labelledby="h-c2-17-4">
+<label class="box" for="c-c2-17-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-17-4"><span class="n">4</span>Rob the thrift store</h4>
+<button class="see" type="button" data-t="5434" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:30:34</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-17-5">
+<input type="checkbox" class="ck" id="c-c2-17-5" data-id="c2-17-5" aria-labelledby="h-c2-17-5">
+<label class="box" for="c-c2-17-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-17-5"><span class="n">5</span>Lose the cops</h4>
+<p>Two stars. The off-road tracks help.</p>
+<button class="see" type="button" data-t="5588" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:33:08</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-18" aria-labelledby="c2-18-h">
+<div class="mhead"><div><p class="num">Mission 18</p><h2 id="c2-18-h">Coffee Break</h2>
+<p class="meta"><span class="who jason">Jason and Lucia</span><span>~5 min</span></p></div><p class="count" data-group="c2-18"><b>0</b> / 3</p></div>
+<div class="brief"><p class="sum">Over motel coffee, Jason and Lucia plan how to raise money for Vice City.</p><dl class="facts"><div><dt>Unlocks</dt><dd>Switching between Jason and Lucia with R1, and four new jobs on the map</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">3 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-18-1">
+<input type="checkbox" class="ck" id="c-c2-18-1" data-id="c2-18-1" aria-labelledby="h-c2-18-1">
+<label class="box" for="c-c2-18-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-18-1"><span class="n">1</span>Go to the motel kitchen with Lucia</h4>
+<p>It's in the south corner of the motel.</p>
+<button class="see" type="button" data-t="5908" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:38:28</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-18-2">
+<input type="checkbox" class="ck" id="c-c2-18-2" data-id="c2-18-2" aria-labelledby="h-c2-18-2">
+<label class="box" for="c-c2-18-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-18-2"><span class="n">2</span>Buy Lucia a coffee</h4>
+<p>$2 from the machine.</p>
+<button class="see" type="button" data-t="6014" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:40:14</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-18-3">
+<input type="checkbox" class="ck" id="c-c2-18-3" data-id="c2-18-3" aria-labelledby="h-c2-18-3">
+<label class="box" for="c-c2-18-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-18-3"><span class="n">3</span>Go to your car and talk to Lucia</h4>
+<p>Hold Right on the d-pad to talk to your partner.</p>
+<button class="see" type="button" data-t="6147" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>1:42:27</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-19" aria-labelledby="c2-19-h">
+<div class="mhead"><div><p class="num">Mission 19<span class="chip opt">Optional</span></p><h2 id="c2-19-h">Thrillbillies</h2>
+<p class="meta"><span class="who lucia">Lucia or Jason</span><span>~10 min</span></p></div><p class="count" data-group="c2-19"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">A dirt race at the Thrillbilly Mud Club, where Billy and his crew hang out.</p><dl class="facts"><div><dt>Reward</dt><dd>Up to $2,500 depending on your place</dd></div><div><dt>Unlocks</dt><dd>Billy's jobs</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-19-1">
+<input type="checkbox" class="ck" id="c-c2-19-1" data-id="c2-19-1" aria-labelledby="h-c2-19-1">
+<label class="box" for="c-c2-19-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-19-1"><span class="n">1</span>Buy outfits at the merch stall</h4>
+<p>It's at the Mud Club entrance. Billy and his crew show up after.</p>
+<button class="see" type="button" data-t="8195" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:16:35</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-19-2">
+<input type="checkbox" class="ck" id="c-c2-19-2" data-id="c2-19-2" aria-labelledby="h-c2-19-2">
+<label class="box" for="c-c2-19-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-19-2"><span class="n">2</span>Rent a bike at Rooster&#x27;s Rentals</h4>
+<p>The Sanchez is faster than the Manchez and worth the extra cost.</p>
+<button class="see" type="button" data-t="8451" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:20:51</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-19-3">
+<input type="checkbox" class="ck" id="c-c2-19-3" data-id="c2-19-3" aria-labelledby="h-c2-19-3">
+<label class="box" for="c-c2-19-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-19-3"><span class="n">3</span>Talk to the race organizer</h4>
+<button class="see" type="button" data-t="8490" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:21:30</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-19-4">
+<input type="checkbox" class="ck" id="c-c2-19-4" data-id="c2-19-4" aria-labelledby="h-c2-19-4">
+<label class="box" for="c-c2-19-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-19-4"><span class="n">4</span>Race</h4>
+<p>You don't have to win, just don't finish last. Ramming cars throws you off the bike.</p>
+<button class="see" type="button" data-t="8530" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:22:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-20" aria-labelledby="c2-20-h">
+<div class="mhead"><div><p class="num">Mission 20<span class="chip opt">Optional</span></p><h2 id="c2-20-h">Twist Wrist, Smash, Grab</h2>
+<p class="meta"><span class="who lucia">Lucia or Jason</span><span>~9 min</span></p></div><p class="count" data-group="c2-20"><b>0</b> / 5</p></div>
+<div class="brief"><p class="sum">Billy's crew takes down an armoured truck on dirt bikes.</p><dl class="facts"><div><dt>Reward</dt><dd>$2,000</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">5 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-20-1">
+<input type="checkbox" class="ck" id="c-c2-20-1" data-id="c2-20-1" aria-labelledby="h-c2-20-1">
+<label class="box" for="c-c2-20-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-20-1"><span class="n">1</span>Get on the dirt bike</h4>
+<p>Meet Billy at the Port Gellhorn bench.</p>
+<button class="see" type="button" data-t="9326" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:35:26</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-20-2">
+<input type="checkbox" class="ck" id="c-c2-20-2" data-id="c2-20-2" aria-labelledby="h-c2-20-2">
+<label class="box" for="c-c2-20-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-20-2"><span class="n">2</span>Follow Billy</h4>
+<button class="see" type="button" data-t="9409" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:36:49</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-20-3">
+<input type="checkbox" class="ck" id="c-c2-20-3" data-id="c2-20-3" aria-labelledby="h-c2-20-3">
+<label class="box" for="c-c2-20-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-20-3"><span class="n">3</span>Stop the truck and plant the bomb</h4>
+<p>Don't shoot it; it crashes into a tree. Press Triangle at the back door, then Right to detonate.</p>
+<button class="see" type="button" data-t="9547" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:39:07</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-20-4">
+<input type="checkbox" class="ck" id="c-c2-20-4" data-id="c2-20-4" aria-labelledby="h-c2-20-4">
+<label class="box" for="c-c2-20-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-20-4"><span class="n">4</span>Handle the guard and grab the bag</h4>
+<button class="see" type="button" data-t="9635" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:40:35</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-20-5">
+<input type="checkbox" class="ck" id="c-c2-20-5" data-id="c2-20-5" aria-labelledby="h-c2-20-5">
+<label class="box" for="c-c2-20-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-20-5"><span class="n">5</span>Follow Billy up the mountain</h4>
+<button class="see" type="button" data-t="9659" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:40:59</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-21" aria-labelledby="c2-21-h">
+<div class="mhead"><div><p class="num">Mission 21<span class="chip opt">Optional</span></p><h2 id="c2-21-h">Hit Kingpin Bowling</h2>
+<p class="meta"><span class="who lucia">Lucia or Jason</span><span>~5 min</span></p></div><p class="count" data-group="c2-21"><b>0</b> / 3</p></div>
+<div class="brief"><p class="sum">Rob the Kolts' bowling alley.</p><dl class="facts"><div><dt>Reward</dt><dd>Loot to fence, the Gutterball shotgun and the Luxury Watch</dd></div></dl><p class="note tip"><b>Tip</b>Taking all three valuables earns the Let&#x27;s Go Bowling trophy. Miss one and the alley opens again later in Chapter 3.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">3 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-21-1">
+<input type="checkbox" class="ck" id="c-c2-21-1" data-id="c2-21-1" aria-labelledby="h-c2-21-1">
+<label class="box" for="c-c2-21-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-21-1"><span class="n">1</span>Rob the bowling alley</h4>
+<p>Many Kolts are inside. Hold Right and Triangle to call your partner in.</p>
+<p class="note tip"><b>Tip</b>Bring Zombix and sticky bombs, and top up armour at Ammu-Nation first.</p>
+<button class="see" type="button" data-t="9874" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:44:34</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-21-2">
+<input type="checkbox" class="ck" id="c-c2-21-2" data-id="c2-21-2" aria-labelledby="h-c2-21-2">
+<label class="box" for="c-c2-21-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-21-2"><span class="n">2</span>Grab the three valuables</h4>
+<p>Luxury Watch in the southeast room, the Gutterball Moreland 850 shotgun on the pool table in the northeast, and the safe in the small northeast office.</p>
+<p class="note tip"><b>Tip</b>The safe can be blown with a sticky bomb. ZaFrostPet&#x27;s run used the code 0300.</p>
+<button class="see" type="button" data-t="9960" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:46:00</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-21-3">
+<input type="checkbox" class="ck" id="c-c2-21-3" data-id="c2-21-3" aria-labelledby="h-c2-21-3">
+<label class="box" for="c-c2-21-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-21-3"><span class="n">3</span>Flee and lose the cops</h4>
+<p>Two stars.</p>
+<button class="see" type="button" data-t="10090" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:48:10</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-22" aria-labelledby="c2-22-h">
+<div class="mhead"><div><p class="num">Mission 22<span class="chip opt">Optional</span></p><h2 id="c2-22-h">Hit Avery Pawn</h2>
+<p class="meta"><span class="who lucia">Lucia or Jason</span><span>~4 min</span></p></div><p class="count" data-group="c2-22"><b>0</b> / 3</p></div>
+<div class="brief"><p class="sum">Clean out the Port Gellhorn pawn shop.</p><dl class="facts"><div><dt>Reward</dt><dd>Cash, depending on what you take</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">3 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-22-1">
+<input type="checkbox" class="ck" id="c-c2-22-1" data-id="c2-22-1" aria-labelledby="h-c2-22-1">
+<label class="box" for="c-c2-22-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-22-1"><span class="n">1</span>Rob the pawn shop</h4>
+<p>Threaten the staff and smash the cases. Staff can give you the back safe's code, which changes each game.</p>
+<button class="see" type="button" data-t="10137" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:48:57</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-22-2">
+<input type="checkbox" class="ck" id="c-c2-22-2" data-id="c2-22-2" aria-labelledby="h-c2-22-2">
+<label class="box" for="c-c2-22-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-22-2"><span class="n">2</span>Lose the cops</h4>
+<p>Two stars once a case breaks.</p>
+<button class="see" type="button" data-t="10240" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:50:40</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-22-3">
+<input type="checkbox" class="ck" id="c-c2-22-3" data-id="c2-22-3" aria-labelledby="h-c2-22-3">
+<label class="box" for="c-c2-22-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-22-3"><span class="n">3</span>Fence the goods at Dunk&#x27;s trailer</h4>
+<button class="see" type="button" data-t="10308" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:51:48</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-23" aria-labelledby="c2-23-h">
+<div class="mhead"><div><p class="num">Mission 23<span class="chip opt">Optional</span></p><h2 id="c2-23-h">Impounded Vehicle</h2>
+<p class="meta"><span class="who lucia">Lucia</span><span>~3 min</span></p></div><p class="count" data-group="c2-23"><b>0</b> / 2</p></div>
+<div class="brief"><p class="sum">Lucia's car was towed after Breakfast Run. Break it out of the Port Gellhorn impound.</p><dl class="facts"><div><dt>Reward</dt><dd>Lucia's car back</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">2 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-23-1">
+<input type="checkbox" class="ck" id="c-c2-23-1" data-id="c2-23-1" aria-labelledby="h-c2-23-1">
+<label class="box" for="c-c2-23-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-23-1"><span class="n">1</span>Drive through the impound fence</h4>
+<p>It's by the police station. Two cops spot you and you get two stars.</p>
+</div></li>
+<li class="step" id="c2-23-2">
+<input type="checkbox" class="ck" id="c-c2-23-2" data-id="c2-23-2" aria-labelledby="h-c2-23-2">
+<label class="box" for="c-c2-23-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-23-2"><span class="n">2</span>Take Lucia&#x27;s car and lose the cops</h4>
+<p class="note tip"><b>Tip</b>Later, the Scooter Bros app can get impounded cars back for a fee.</p>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-24" aria-labelledby="c2-24-h">
+<div class="mhead"><div><p class="num">Mission 24<span class="chip opt">Optional</span></p><h2 id="c2-24-h">Veteran Hunted</h2>
+<p class="meta"><span class="who jason">Jason</span><span>~9 min</span></p></div><p class="count" data-group="c2-24"><b>0</b> / 4</p></div>
+<div class="brief"><p class="sum">Bret Vogel takes Jason hunting in Lummox County.</p><dl class="facts"><div><dt>Reward</dt><dd>$500 and the Killtelligence SM-69 hunting rifle</dd></div><div><dt>Unlocks</dt><dd>Bret's hunting jobs</dd></div></dl></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">4 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-24-1">
+<input type="checkbox" class="ck" id="c-c2-24-1" data-id="c2-24-1" aria-labelledby="h-c2-24-1">
+<label class="box" for="c-c2-24-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-24-1"><span class="n">1</span>Meet Bret and get in his truck</h4>
+<p>Jason has to go alone.</p>
+<button class="see" type="button" data-t="10447" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:54:07</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-24-2">
+<input type="checkbox" class="ck" id="c-c2-24-2" data-id="c2-24-2" aria-labelledby="h-c2-24-2">
+<label class="box" for="c-c2-24-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-24-2"><span class="n">2</span>Track and shoot the deer</h4>
+<p>Press L3 + R3 to see the scent trail, study the deer with R1, then take one clean shot to the head or heart.</p>
+<p class="note tip"><b>Tip</b>Extra shots lower the carcass quality.</p>
+<button class="see" type="button" data-t="10527" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:55:27</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-24-3">
+<input type="checkbox" class="ck" id="c-c2-24-3" data-id="c2-24-3" aria-labelledby="h-c2-24-3">
+<label class="box" for="c-c2-24-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-24-3"><span class="n">3</span>Stow the carcass in Bret&#x27;s truck</h4>
+<button class="see" type="button" data-t="10628" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:57:08</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-24-4">
+<input type="checkbox" class="ck" id="c-c2-24-4" data-id="c2-24-4" aria-labelledby="h-c2-24-4">
+<label class="box" for="c-c2-24-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-24-4"><span class="n">4</span>Drop the deer at the cabin</h4>
+<p>Carry it into the processing area.</p>
+<button class="see" type="button" data-t="10727" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>2:58:47</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-25" aria-labelledby="c2-25-h">
+<div class="mhead"><div><p class="num">Mission 25</p><h2 id="c2-25-h">Afternoon Delight</h2>
+<p class="meta"><span class="who jason">Jason and Lucia</span><span>~20 min</span></p></div><p class="count" data-group="c2-25"><b>0</b> / 7</p></div>
+<div class="brief"><p class="sum">Vicki wants to rob her boss at Delights on ladies' night.</p><dl class="facts"><div><dt>Reward</dt><dd>$10,000 from Vicki the next day</dd></div></dl><details class="spoil"><summary>What Help and Don&#x27;t Help change</summary><p>Don't Help: Jason fires into the ceiling and the robbery starts at once. You open the safe together, and the bikers chase harder. Help: Jason dances, Lucia is caught at the safe and Jason gets her out, then you buy him clothes before meeting Vicki. Helping is longer but has more scenes.</p></details></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">7 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-25-1">
+<input type="checkbox" class="ck" id="c-c2-25-1" data-id="c2-25-1" aria-labelledby="h-c2-25-1">
+<label class="box" for="c-c2-25-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-25-1"><span class="n">1</span>Find a way backstage</h4>
+<p>Lucia walks in the front. Jason climbs the fence round the back once the bouncers move, and goes into the dressing room.</p>
+</div></li>
+<li class="step" id="c2-25-2">
+<input type="checkbox" class="ck" id="c-c2-25-2" data-id="c2-25-2" aria-labelledby="h-c2-25-2">
+<label class="box" for="c-c2-25-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-25-2"><span class="n">2</span>Choose Help or Don&#x27;t Help</h4>
+<p>The rest of the mission changes, but the reward doesn't.</p>
+</div></li>
+<li class="step" id="c2-25-3">
+<input type="checkbox" class="ck" id="c-c2-25-3" data-id="c2-25-3" aria-labelledby="h-c2-25-3">
+<label class="box" for="c-c2-25-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-25-3"><span class="n">3</span>Watch the show</h4>
+<p>A short walk as Lucia from the bar to the stage.</p>
+</div></li>
+<li class="step" id="c2-25-4">
+<input type="checkbox" class="ck" id="c-c2-25-4" data-id="c2-25-4" aria-labelledby="h-c2-25-4">
+<label class="box" for="c-c2-25-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-25-4"><span class="n">4</span>Rob the Delights safe</h4>
+<p>The code is 2008.</p>
+</div></li>
+<li class="step" id="c2-25-5">
+<input type="checkbox" class="ck" id="c-c2-25-5" data-id="c2-25-5" aria-labelledby="h-c2-25-5">
+<label class="box" for="c-c2-25-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-25-5"><span class="n">5</span>Leave Delights</h4>
+<p>Shoot your way out.</p>
+</div></li>
+<li class="step" id="c2-25-6">
+<input type="checkbox" class="ck" id="c-c2-25-6" data-id="c2-25-6" aria-labelledby="h-c2-25-6">
+<label class="box" for="c-c2-25-6"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-25-6"><span class="n">6</span>Escape the bikers</h4>
+</div></li>
+<li class="step" id="c2-25-7">
+<input type="checkbox" class="ck" id="c-c2-25-7" data-id="c2-25-7" aria-labelledby="h-c2-25-7">
+<label class="box" for="c-c2-25-7"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-25-7"><span class="n">7</span>Meet Vicki</h4>
+<p>On the Help path, buy Jason new clothes first.</p>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-26" aria-labelledby="c2-26-h">
+<div class="mhead"><div><p class="num">Mission 26<span class="chip quick">Quick task</span></p><h2 id="c2-26-h">Prepare for Vice City</h2>
+<p class="meta"><span class="who lucia">Lucia or Jason</span><span>Ongoing</span></p></div><p class="count" data-group="c2-26"><b>0</b> / 1</p></div>
+<div class="brief"><p class="sum">Save $15,000 for the move to Vice City.</p><p class="note tip"><b>Tip</b>Veteran Hunted is Jason only, so play it as him.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">1 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-26-1">
+<input type="checkbox" class="ck" id="c-c2-26-1" data-id="c2-26-1" aria-labelledby="h-c2-26-1">
+<label class="box" for="c-c2-26-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-26-1"><span class="n">1</span>Save at least $15,000</h4>
+<p>Any of the jobs above count, and Afternoon Delight pays $10,000. Bank it in BuckMe to keep it safe.</p>
+</div></li>
+</ol></details>
+</section>
+<section class="mission" id="c2-27" aria-labelledby="c2-27-h">
+<div class="mhead"><div><p class="num">Mission 27</p><h2 id="c2-27-h">Checking Out</h2>
+<p class="meta"><span class="who jason">Jason and Lucia</span><span>~10 min</span></p></div><p class="count" data-group="c2-27"><b>0</b> / 5</p></div>
+<div class="brief"><p class="sum">Cal calls about a newspaper story, and corrupt cops hit the motel as the couple pack up.</p></div>
+<details class="stepsbox" open><summary><span>Walkthrough</span> <span class="sc">5 steps</span></summary>
+<ol class="steps">
+<li class="step" id="c2-27-1">
+<input type="checkbox" class="ck" id="c-c2-27-1" data-id="c2-27-1" aria-labelledby="h-c2-27-1">
+<label class="box" for="c-c2-27-1"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-27-1"><span class="n">1</span>Open the bathroom door in your room</h4>
+<p>The motel room is marked once you have $15,000 and the other main jobs are done.</p>
+<p class="note warn"><b>Watch out</b>This ends Chapter 2 and the motel stops being your home.</p>
+<button class="see" type="button" data-t="10909" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:01:49</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-27-2">
+<input type="checkbox" class="ck" id="c-c2-27-2" data-id="c2-27-2" aria-labelledby="h-c2-27-2">
+<label class="box" for="c-c2-27-2"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-27-2"><span class="n">2</span>Regroup with Lucia</h4>
+<p>Take the shotgun off the bed, deal with the cops, then head to the cafeteria.</p>
+<button class="see" type="button" data-t="11037" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:03:57</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-27-3">
+<input type="checkbox" class="ck" id="c-c2-27-3" data-id="c2-27-3" aria-labelledby="h-c2-27-3">
+<label class="box" for="c-c2-27-3"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-27-3"><span class="n">3</span>Defend yourself</h4>
+<p>You switch to Lucia. Keep shooting.</p>
+<button class="see" type="button" data-t="11167" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:06:07</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-27-4">
+<input type="checkbox" class="ck" id="c-c2-27-4" data-id="c2-27-4" aria-labelledby="h-c2-27-4">
+<label class="box" for="c-c2-27-4"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-27-4"><span class="n">4</span>Follow Jason and jump to his car</h4>
+<p>Shoot the biker coming at Lucia, take his bike, then hold Square beside Jason's car.</p>
+<p class="note tip"><b>Tip</b>If you die on the bike and Jason vanishes from the map, restart the mission.</p>
+<button class="see" type="button" data-t="11254" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:07:34</time></button>
+<div class="vid" hidden></div>
+</div></li>
+<li class="step" id="c2-27-5">
+<input type="checkbox" class="ck" id="c-c2-27-5" data-id="c2-27-5" aria-labelledby="h-c2-27-5">
+<label class="box" for="c-c2-27-5"><span class="sr">Done:</span></label>
+<div class="body">
+<h4 id="h-c2-27-5"><span class="n">5</span>Escape with Jason</h4>
+<p>Jason drives. Shoot the police cars' tyres.</p>
+<button class="see" type="button" data-t="11359" data-v="3sRLqm9wDJw" data-c="ZaFrostPet" aria-expanded="false"><span class="play" aria-hidden="true"></span>See it<time>3:09:19</time></button>
+<div class="vid" hidden></div>
+</div></li>
+</ol></details>
+</section>
+
+<div class="pnrow"><a class="pn" href="chapter-1.html">&larr; Chapter 1</a><span class="pn soon">Chapter 3 coming soon</span></div>
+</div></main>
+<footer><div class="wrap">
+  <p>Screenshots are frames from <a href="https://www.youtube.com/watch?v=3sRLqm9wDJw">ZaFrostPet's Chapter 2 walkthrough</a>, and See it plays that video from the same step. Mission details are from <a href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">PowerPyx's mission walkthroughs</a>, checked against the video.</p>
+  <p>Ticks are saved in this browser only. <a href="./">Home</a> &middot; <a href="finale.html">Finale walkthrough</a> &middot; <a href="profiles.html">Two ways to play</a></p>
+</div></footer>
+<script>
+{
+  const KEY='gta6-ch2-v1';
+  const store={get(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
+  const boxes=[...document.querySelectorAll('.ck')];
+  const saved=new Set(store.get());
+  for(const b of boxes)b.checked=saved.has(b.dataset.id);
+  const doneN=document.getElementById('doneN'),fill=document.getElementById('fill'),track=fill.parentElement;
+  const missions=[...document.querySelectorAll('.mission')];
+  function refresh(first){
+    let n=0,next=null;
+    for(const b of boxes){const li=b.closest('.step');li.classList.toggle('done',b.checked);li.classList.remove('next');if(b.checked)n++;else if(!next)next=li;}
+    if(next)next.classList.add('next');
+    doneN.textContent=n;fill.style.width=(n/boxes.length*100)+'%';track.setAttribute('aria-valuenow',n);
+    for(const m of missions){
+      const list=[...m.querySelectorAll('.ck')],k=list.filter(b=>b.checked).length,all=k===list.length;
+      const c=m.querySelector('.count');c.querySelector('b').textContent=k;c.classList.toggle('all',all);
+      const was=m.classList.contains('complete');m.classList.toggle('complete',all);
+      if(all&&(first||!was))m.querySelector('.stepsbox').open=false;
+      if(!all&&first)m.querySelector('.stepsbox').open=true;
+      const j=document.querySelector('.jump a[href="#'+m.id+'"]');if(j)j.classList.toggle('alldone',all);
+    }
+    store.set(boxes.filter(b=>b.checked).map(b=>b.dataset.id));
+  }
+  document.addEventListener('change',e=>{if(e.target.classList.contains('ck'))refresh(false);});
+  document.getElementById('nextBtn').addEventListener('click',()=>{
+    const li=document.querySelector('.step.next');if(!li)return;
+    const box=li.closest('.stepsbox');if(box)box.open=true;
+    li.scrollIntoView({behavior:'smooth',block:'center'});
+    li.querySelector('.ck').focus({preventScroll:true});
+  });
+  const reset=document.getElementById('reset');let armT;
+  reset.addEventListener('click',()=>{
+    if(!reset.hasAttribute('data-armed')){reset.setAttribute('data-armed','');reset.textContent='Tap again to clear';clearTimeout(armT);armT=setTimeout(()=>{reset.removeAttribute('data-armed');reset.textContent='Reset';},4000);return;}
+    clearTimeout(armT);reset.removeAttribute('data-armed');reset.textContent='Reset';
+    for(const b of boxes)b.checked=false;refresh(true);
+  });
+  function closeAll(except){for(const s of document.querySelectorAll('.see[aria-expanded=true]'))if(s!==except){s.setAttribute('aria-expanded','false');const v=s.nextElementSibling;v.hidden=true;v.innerHTML='';}}
+  document.addEventListener('click',e=>{
+    const im=e.target.closest('.shot img');
+    const s=im?im.closest('.body').querySelector('button.see'):e.target.closest('button.see');if(!s)return;
+    const v=s.nextElementSibling,open=s.getAttribute('aria-expanded')==='true';
+    closeAll(s);
+    if(open){s.setAttribute('aria-expanded','false');v.hidden=true;v.innerHTML='';return;}
+    const title=s.closest('.step').querySelector('h4').childNodes[1].textContent.trim().replace(/"/g,'&quot;');
+    const vid=s.dataset.v,t=s.dataset.t;
+    v.innerHTML='<iframe title="'+title+' gameplay" src="https://www.youtube-nocookie.com/embed/'+vid+'?start='+t+'&autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p>'+s.dataset.c+'\'s walkthrough, from this step. <a href="https://www.youtube.com/watch?v='+vid+'&t='+t+'s">Open on YouTube</a></p>';
+    v.hidden=false;s.setAttribute('aria-expanded','true');
+    v.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+  refresh(true);
+}
+</script>
+</body>
+</html>
